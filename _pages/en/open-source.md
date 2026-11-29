@@ -26,7 +26,7 @@ translation_url: /zh/open-source/
     <p class="soar-open-card__tag">SOARLAB · Open Source Late 2026 · Perception / Simulation / Design</p>
     <img class="soar-open-card__image" src="{{ '/assets/img/space-stack/soarspacelab-overview.jpg' | relative_url }}" alt="SOARLAB Space Open-Source Stack overview">
     <h3>SOARLAB Space Open-Source Stack (Late 2026)</h3>
-    <p>SOARLAB's full-stack open-source robotics suite covering decentralized collaborative visual-inertial-GNSS SLAM (<strong>D<sup>2</sup>SLAM 2.0</strong>), space-robot orbital physics simulation and VR teleoperation (<strong>SOARSpaceLab</strong>), and agent-oriented parametric mechanical design (<strong>SOARWorkBench</strong>). Public repositories are live ahead of the late-2026 release.</p>
+    <p>SOARLAB's full-stack open-source robotics suite covering aerial-swarm collaborative SLAM &amp; planetary/lunar landing VIO (<strong>D<sup>2</sup>SLAM 2.0</strong>), space-robot orbital physics simulation and VR teleoperation (<strong>SOARSpaceLab</strong>), and agent-oriented parametric mechanical design (<strong>SOARWorkBench</strong>). Public repositories are live ahead of the late-2026 release.</p>
     <div class="soar-open-card__links">
       <a href="{{ '/space-stack/' | relative_url }}">Stack Overview Page</a>
       <a href="https://github.com/NJU-SOARLAB/D2SLAM2.0" rel="external nofollow noopener" target="_blank">D²SLAM 2.0</a>

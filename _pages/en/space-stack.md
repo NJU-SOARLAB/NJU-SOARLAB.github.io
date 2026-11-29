@@ -41,7 +41,7 @@ Each system works standalone and connects cleanly into a unified **Design → Si
   <div class="soar-stack-step">
     <p class="soar-stack-step__num">03 · Autonomous Perception</p>
     <h3>D²SLAM 2.0</h3>
-    <p>ROS 2 Jazzy decentralized visual-inertial-GNSS SLAM with a native TensorRT GPU front-end, delivering real-time near-field relative accuracy and globally consistent swarm trajectories.</p>
+    <p>ROS 2 Jazzy visual-inertial-GNSS swarm SLAM with dedicated planetary/lunar powered-descent VIO optimizations (central gravity, star-tracker fusion, online extrinsic priors).</p>
   </div>
 </div>
 
@@ -56,13 +56,13 @@ Each system works standalone and connects cleanly into a unified **Design → Si
     </div>
     <h3>D<sup>2</sup>SLAM 2.0</h3>
     <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/D2SLAM2.0" data-star-label="stars" data-star-fallback="★ NJU-SOARLAB/D2SLAM2.0">Stars loading...</p>
-    <p>The next-generation ROS 2 successor to D<sup>2</sup>SLAM (<em>IEEE Transactions on Robotics, 2024</em>), rebuilt for single-robot autonomy and decentralized multi-robot aerial swarms with tightly-coupled GNSS-VIO and native TensorRT acceleration.</p>
+    <p>The next-generation ROS 2 successor to D<sup>2</sup>SLAM (<em>IEEE Transactions on Robotics, 2024</em>), combining decentralized aerial-swarm visual-inertial-GNSS SLAM with dedicated planetary-navigation optimizations for map-free lunar powered-descent VIO.</p>
     <img class="soar-stack-pillar__img" src="{{ '/assets/img/space-stack/d2slam2-overview.png' | relative_url }}" alt="D2SLAM 2.0 system architecture overview">
     <ul class="soar-stack-list">
-      <li><strong>Native ROS 2 Jazzy (Ubuntu 24.04):</strong> Full migration off ROS 1 and LCM, with single-packet, packet-loss-tolerant <code>/swarm</code> topics over CycloneDDS / FastDDS multicast.</li>
-      <li><strong>Tightly-Coupled GNSS-Visual-Inertial Fusion:</strong> Fuses raw GNSS pseudorange and Doppler observations with receiver clock states, GNSS-VIO anchor initialization, and PPS camera-receiver synchronization in the sliding window.</li>
-      <li><strong>Native TensorRT GPU Front-End:</strong> SuperPoint / XFeat, NetVLAD, and optional LighterGlue run on native TensorRT with a single per-frame GPU upload, on-GPU sparse decoding (~5 MB → 155 KB/frame), and a dedicated CUDA stream.</li>
-      <li><strong>Faster &amp; Multi-Platform:</strong> Deterministic feature selection and hot-path refactoring cut EuRoC estimator runtime (37 ms → 25 ms/frame, CPU 51% → 40%); ships with Docker images for x86_64 GPUs, Jetson Orin/Thor, and CPU-only VIO.</li>
+      <li><strong>Planetary &amp; Lunar Powered-Descent VIO:</strong> Replaces flat-Earth gravity with central-body spherical gravity and planetary rotation, tightly fusing star-tracker attitude (<code>StarTrackerFactor</code>) with a 3-DoF alignment state, velocity-mode marginalization, nadir gating, online camera-IMU extrinsic estimation with calibration priors (<code>ExtrinsicPriorFactor</code>), and optional Doppler radar velocity factors. Across 8 SOARSpaceLab Tranquility Base descent trajectories (10 km → touchdown, ~113 km track, industrial MEMS IMU + star tracker, map-free / no loop closure), touchdown drift reaches <strong>56 ± 16 m</strong> and <strong>0.02 m/s</strong> vs. 309 ± 39 m / 0.87 m/s for star-tracker + pure INS under the same sensor error model.</li>
+      <li><strong>High-Altitude Downward EIS &amp; Adaptive Keyframes:</strong> Supports downward monocular fisheye cameras with GPU-accelerated electronic image stabilization (EIS), landmark-based ground-height estimation, altitude-adaptive keyframe selection, and height-aware loop filtering.</li>
+      <li><strong>Native ROS 2 Jazzy &amp; Tightly-Coupled GNSS-VIO:</strong> Full migration off ROS 1 / LCM with single-packet, packet-loss-tolerant wireless multicast <code>/swarm</code> topics, plus sliding-window raw GNSS pseudorange/Doppler fusion and PPS synchronization for terrestrial missions.</li>
+      <li><strong>Native TensorRT Front-End &amp; Multi-Platform Docker:</strong> SuperPoint / XFeat, NetVLAD, and optional LighterGlue on native TensorRT with single-upload GPU processing and sparse on-GPU decoding (5 MB → 155 KB/frame), cutting EuRoC runtime (37 → 25 ms/frame) across x86_64 GPU, Jetson Orin/Thor, and CPU-only VIO images.</li>
     </ul>
     <div class="soar-open-card__links">
       <a href="https://github.com/NJU-SOARLAB/D2SLAM2.0" rel="external nofollow noopener" target="_blank">GitHub · NJU-SOARLAB/D2SLAM2.0</a>

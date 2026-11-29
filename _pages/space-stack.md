@@ -41,7 +41,7 @@ translation_url: /space-stack/
   <div class="soar-stack-step">
     <p class="soar-stack-step__num">03 · 自主协同感知</p>
     <h3>D²SLAM 2.0</h3>
-    <p>ROS 2 Jazzy 与原生 TensorRT GPU 前端加持的去中心化视觉-惯性-GNSS 协同 SLAM，在无线丢包环境下提供实时近场相对与远场全局状态估计。</p>
+    <p>ROS 2 Jazzy 与原生 TensorRT 前端加持的视觉-惯性-GNSS 协同 SLAM，并专项优化行星/月面动力下降单目 VIO（中心引力、星敏融合、在线安装角估计）。</p>
   </div>
 </div>
 
@@ -56,13 +56,13 @@ translation_url: /space-stack/
     </div>
     <h3>D<sup>2</sup>SLAM 2.0</h3>
     <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/D2SLAM2.0" data-star-label="stars" data-star-fallback="★ NJU-SOARLAB/D2SLAM2.0">Loading stars...</p>
-    <p>承接发表于 <em>IEEE Transactions on Robotics (2024)</em> 的 D<sup>2</sup>SLAM 架构，全面重构面向 ROS 2 与新一代机载算力平台的去中心化分布式视觉-惯性-GNSS 协同 SLAM 系统，同时兼顾单机自主与多机集群协同。</p>
+    <p>承接发表于 <em>IEEE Transactions on Robotics (2024)</em> 的 D<sup>2</sup>SLAM 架构，全面重构面向 ROS 2 的去中心化分布式视觉-惯性-GNSS 协同 SLAM 系统，并针对<strong>行星/月面动力下降着陆</strong>等深空高空场景进行了专项导航优化。</p>
     <img class="soar-stack-pillar__img" src="{{ '/assets/img/space-stack/d2slam2-overview.png' | relative_url }}" alt="D2SLAM 2.0 system architecture overview">
     <ul class="soar-stack-list">
-      <li><strong>原生 ROS 2 Jazzy（Ubuntu 24.04）</strong>：彻底移除 ROS 1 与 LCM 依赖，机间 <code>/swarm</code> 广播针对有损无线链路设计（单消息单包、容忍丢包，支持 CycloneDDS / FastDDS 组播）。</li>
-      <li><strong>GNSS-视觉-惯性紧耦合</strong>：在滑动窗口内直接融合原始 GNSS 伪距与多普勒观测，内置接收机钟差状态、GNSS-VIO 锚点初始化及 PPS 相机时间同步（单机模式已在 GVINS 数据集与 RTK 真值对比验证）。</li>
-      <li><strong>原生 TensorRT GPU 前端</strong>：SuperPoint / XFeat、NetVLAD 及可选 LighterGlue 直接运行于原生 TensorRT，每帧图像单次上传共享给直方图均衡、网络推理、LK 光流与 FAST，GPU 端稀疏解码（约 5 MB → 155 KB/帧）并采用独立 CUDA 流。</li>
-      <li><strong>确定性与多平台支持</strong>：热路径优化后 EuRoC 估计耗时由 37 ms 降至 25 ms/帧（CPU 占用 51% → 40%）；提供 x86_64 NVIDIA GPU、Jetson Orin/Thor 与纯 CPU VIO Docker 环境。</li>
+      <li><strong>行星与月面动力下降 VIO 专项优化</strong>：升级为天体中心引力与自转科氏项建模，紧耦合星敏感器姿态（<code>StarTrackerFactor</code>）与三自由度星敏-IMU 对准状态，结合速度模态边缘化、天底角门限、在线相机安装角标定先验（<code>ExtrinsicPriorFactor</code>）及可选多普勒雷达测速因子；在 SOARSpaceLab 月面静海 8 条下降轨迹（10 km 至触地、约 113 km 航程、工业 MEMS IMU + 星敏、无地图无回环）仿真中，触地位置漂移 <strong>56 ± 16 m</strong>、速度误差 <strong>0.02 m/s</strong>（同误差模型下星敏 + 纯惯导为 309 ± 39 m / 0.87 m/s）。</li>
+      <li><strong>高空下视稳像与自适应关键帧</strong>：支持下视单目鱼眼相机 GPU 电子稳像（EIS）虚拟视角、基于路标的对地高度估计、高度自适应关键帧选择与高度感知回环过滤。</li>
+      <li><strong>原生 ROS 2 Jazzy 与 GNSS 紧耦合</strong>：移除全部 ROS 1 / LCM 依赖，提供单包容丢包的无线广播 <code>/swarm</code> 组播通信；地球场景支持滑动窗口原始 GNSS 伪距/多普勒紧耦合与 PPS 时间同步。</li>
+      <li><strong>原生 TensorRT GPU 前端与多平台支持</strong>：SuperPoint / XFeat、NetVLAD 及 LighterGlue 原生 TensorRT 推理，单次上传 GPU 稀疏解码（5 MB → 155 KB/帧），EuRoC 估计耗时 37 → 25 ms/帧，提供 x86_64 GPU、Jetson Orin/Thor 与纯 CPU VIO 容器环境。</li>
     </ul>
     <div class="soar-open-card__links">
       <a href="https://github.com/NJU-SOARLAB/D2SLAM2.0" rel="external nofollow noopener" target="_blank">GitHub · NJU-SOARLAB/D2SLAM2.0</a>
