@@ -25,6 +25,11 @@ translation_url: /zh/space-stack/
 
 ## End-to-End Engineering Loop
 
+<figure class="soar-stack-arch">
+  <img src="{{ '/assets/img/space-stack/space-stack-architecture-en.png' | relative_url }}" alt="AI-Agent-Driven Space-Robot Stack Architecture: Design, Simulation, Autonomy, Benchmark, and Open Source">
+  <figcaption>AI-Agent-Driven Space-Robot Stack Architecture (Design · Simulation · Autonomy · Benchmark · Open Source) · <a href="{{ '/zh/space-stack/' | relative_url }}">Chinese version</a></figcaption>
+</figure>
+
 Each system works standalone and connects cleanly into a unified **Design → Simulation → Onboard Perception** workflow:
 
 <div class="soar-stack-flow">

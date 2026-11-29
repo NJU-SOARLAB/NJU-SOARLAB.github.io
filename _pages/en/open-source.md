@@ -24,7 +24,7 @@ translation_url: /zh/open-source/
 <div class="soar-open-grid">
   <article class="soar-open-card soar-open-card--featured">
     <p class="soar-open-card__tag">SOARLAB · Open Source Late 2026 · Perception / Simulation / Design</p>
-    <img class="soar-open-card__image" src="{{ '/assets/img/space-stack/soarspacelab-overview.jpg' | relative_url }}" alt="SOARLAB Space Open-Source Stack overview">
+    <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/space-stack/space-stack-architecture-en.png' | relative_url }}" alt="AI-Agent-Driven Space-Robot Stack Architecture">
     <h3>SOARLAB Space Open-Source Stack (Late 2026)</h3>
     <p>SOARLAB's full-stack open-source robotics suite covering aerial-swarm collaborative SLAM &amp; planetary/lunar landing VIO (<strong>D<sup>2</sup>SLAM 2.0</strong>), space-robot orbital physics simulation and VR teleoperation (<strong>SOARSpaceLab</strong>), and agent-oriented parametric mechanical design (<strong>SOARWorkBench</strong>). Public repositories are live ahead of the late-2026 release.</p>
     <div class="soar-open-card__links">

@@ -24,7 +24,7 @@ translation_url: /open-source/
 <div class="soar-open-grid">
   <article class="soar-open-card soar-open-card--featured">
     <p class="soar-open-card__tag">SOARLAB · 2026 年底开源 · 感知 / 仿真 / 机械设计构建</p>
-    <img class="soar-open-card__image" src="{{ '/assets/img/space-stack/soarspacelab-overview.jpg' | relative_url }}" alt="SOARLAB Space Open-Source Stack overview">
+    <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/space-stack/space-stack-architecture-zh.png' | relative_url }}" alt="AI Agent 驱动的空间机器人全栈闭环架构图">
     <h3>SOARLAB Space Open-Source Stack (Late 2026)</h3>
     <p>SOARLAB 面向空间机器人与自主飞行集群的全栈开源计划：覆盖去中心化集群 SLAM 与行星/月面着陆 VIO（<strong>D<sup>2</sup>SLAM 2.0</strong>）、空间机器人轨道物理仿真与 VR 遥操作平台（<strong>SOARSpaceLab</strong>）以及面向 Agent 的大型机器人参数化机械设计工作台（<strong>SOARWorkBench</strong>），三大仓库已开放公开占位页，预计 2026 年底正式开源。</p>
     <div class="soar-open-card__links">

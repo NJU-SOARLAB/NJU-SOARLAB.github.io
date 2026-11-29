@@ -25,6 +25,11 @@ translation_url: /space-stack/
 
 ## 全链路协同闭环
 
+<figure class="soar-stack-arch">
+  <img src="{{ '/assets/img/space-stack/space-stack-architecture-zh.png' | relative_url }}" alt="AI Agent 驱动的空间机器人全栈闭环架构图：平台 · 仿真 · 算法 · 评测 · 开源">
+  <figcaption>AI Agent 驱动的空间机器人全栈闭环架构（平台 · 仿真 · 算法 · 评测 · 开源）· <a href="{{ '/space-stack/' | relative_url }}">查看英文版架构图</a></figcaption>
+</figure>
+
 三套系统既可独立使用，也可首尾相接形成「**结构设计 → 高保真物理仿真 → 机载自主感知**」的工程研发闭环：
 
 <div class="soar-stack-flow">
