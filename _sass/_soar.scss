@@ -2355,7 +2355,9 @@ html[data-theme="dark"] .soar-stack-badge {
     border: 1px solid var(--global-theme-color);
     color: var(--soar-teal-strong);
     background: var(--soar-chip-bg);
-    transition: transform 0.16s ease, background 0.16s ease;
+    transition:
+      transform 0.16s ease,
+      background 0.16s ease;
 
     &:hover {
       transform: translateY(-2px);
