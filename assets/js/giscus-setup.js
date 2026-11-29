@@ -18,7 +18,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "NJU-SOARLAB/soar-robotics-lab.github.io",
+    "data-repo": "NJU-SOARLAB/NJU-SOARLAB.github.io",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
