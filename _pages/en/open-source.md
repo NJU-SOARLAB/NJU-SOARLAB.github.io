@@ -40,7 +40,7 @@ translation_url: /zh/open-source/
     <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/oh-my-beni/architecture-en.png' | relative_url }}" alt="OhMyBeni full-stack architecture diagram">
     <h3><a class="soar-open-card__title-link" href="https://www.soar-lab.org/oh-my-beni/">OhMyBeni</a></h3>
     <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/oh-my-beni" data-star-label="stars" data-star-fallback="★ stars unavailable">Stars loading...</p>
-    <p>Open-source macOS and Linux Rust toolkit for the MONDO Beni wheel-legged robot: one resident daemon handles LAN SDK auth, 60 fps H.265 video with an attitude HUD, pure-Rust echo-cancelled voice, 15-state ESKF odometry, a 3D web cockpit, DeepSeek Harness / ClawSpine embodied agents, and a zero-C++ native ROS 2 DDS bridge.</p>
+    <p>Open-source macOS and Linux Rust toolkit for the Mondo Beni wheel-legged robot: one resident daemon handles LAN SDK auth, 60 fps H.265 video with an attitude HUD, pure-Rust echo-cancelled voice, 15-state ESKF odometry, a 3D web cockpit, DeepSeek Harness / ClawSpine embodied agents, and a zero-C++ native ROS 2 DDS bridge.</p>
     <div class="soar-open-card__links">
       <a href="https://www.soar-lab.org/oh-my-beni/">Website</a>
       <a href="https://www.soar-lab.org/oh-my-beni/docs/en/">Docs</a>
