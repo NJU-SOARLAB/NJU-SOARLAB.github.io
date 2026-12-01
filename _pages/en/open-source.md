@@ -35,17 +35,17 @@ translation_url: /zh/open-source/
     </div>
   </article>
 
-  <article class="soar-open-card">
+  <article class="soar-open-card" data-card-href="https://www.soar-lab.org/oh-my-beni/">
     <p class="soar-open-card__tag">SOARLAB · Wheel-Legged Robot · LGPL-3.0</p>
     <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/oh-my-beni/architecture-en.png' | relative_url }}" alt="OhMyBeni full-stack architecture diagram">
-    <h3>OhMyBeni</h3>
+    <h3><a class="soar-open-card__title-link" href="https://www.soar-lab.org/oh-my-beni/">OhMyBeni</a></h3>
     <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/oh-my-beni" data-star-label="stars" data-star-fallback="★ stars unavailable">Stars loading...</p>
     <p>Cross-platform Rust real-time engineering stack for the MONDO Beni wheel-legged companion robot: single-daemon TLS 1.3 PSK / Zenoh / WebRTC H.265 transport, pure-Rust dual-mode DSP AEC full-duplex voice, 15-state ESKF odometry, Three.js 3D digital twin cockpit, ClawSpine v2.1 / DeepSeek Harness embodied agent plugin, and a zero-C++ native ROS 2 DDS bridge.</p>
     <div class="soar-open-card__links">
-      <a href="https://www.soar-lab.org/oh-my-beni/en/" rel="external nofollow noopener" target="_blank">Docs</a>
+      <a href="https://www.soar-lab.org/oh-my-beni/">Website</a>
+      <a href="https://www.soar-lab.org/oh-my-beni/docs/en/">Docs</a>
       <a href="https://github.com/NJU-SOARLAB/oh-my-beni" rel="external nofollow noopener" target="_blank">GitHub</a>
-      <a href="https://www.soar-lab.org/oh-my-beni/en/guide/quickstart.html" rel="external nofollow noopener" target="_blank">Bring-Up</a>
-      <a href="https://www.soar-lab.org/oh-my-beni/en/guide/ros2.html" rel="external nofollow noopener" target="_blank">ROS 2</a>
+      <a href="https://www.soar-lab.org/oh-my-beni/docs/en/guide/ros2.html">ROS 2</a>
     </div>
   </article>
 

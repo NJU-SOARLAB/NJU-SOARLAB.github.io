@@ -47,6 +47,22 @@
     });
   };
 
+  const setupCardLinks = () => {
+    document.querySelectorAll(".soar-open-card[data-card-href]").forEach((card) => {
+      card.addEventListener("click", (event) => {
+        if (event.target.closest("a, button")) return;
+        if (window.getSelection()?.toString()) return;
+        const href = card.dataset.cardHref;
+        if (!href) return;
+        if (event.metaKey || event.ctrlKey || event.shiftKey) {
+          window.open(href, "_blank", "noopener,noreferrer");
+        } else {
+          window.location.assign(href);
+        }
+      });
+    });
+  };
+
   const setupGitHubStars = () => {
     document.querySelectorAll("[data-github-repo]").forEach(async (element) => {
       const repo = element.dataset.githubRepo;
@@ -161,6 +177,7 @@
     createMascot();
     setupHeroTilt();
     setupCardGlow();
+    setupCardLinks();
     setupGitHubStars();
     setupQRCodeShare();
   };
