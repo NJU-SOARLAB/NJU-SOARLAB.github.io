@@ -40,7 +40,7 @@ translation_url: /open-source/
     <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/oh-my-beni/architecture-zh.png' | relative_url }}" alt="OhMyBeni 全栈系统架构图">
     <h3><a class="soar-open-card__title-link" href="https://www.soar-lab.org/oh-my-beni/zh/">OhMyBeni</a></h3>
     <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/oh-my-beni" data-star-label="stars" data-star-fallback="★ stars unavailable">Loading stars...</p>
-    <p>面向 MONDO Beni 轮足陪伴机器人的跨平台 Rust 实时工程栈：单守护进程承载 TLS 1.3 PSK / Zenoh / WebRTC H.265、纯 Rust 双模 DSP 回声消除与全双工语音、15 维 ESKF 轮足里程计、3D 数字孪生驾驶台、DeepSeek Harness / ClawSpine v2.1 具身接入与零 C++ 依赖原生 ROS 2 DDS 桥接。</p>
+    <p>为 MONDO Beni 轮足机器人打造的开源跨平台 Rust 开发套件（macOS / Linux）：用单个后台服务统一管好加密通信、主摄 H.265 视频与姿态 HUD、全双工语音回声消除、15 维 ESKF 轮足里程计、3D 驾驶舱、DeepSeek Harness / ClawSpine 具身智能体，以及免安装 C++ ROS 2 的原生 DDS 桥接。</p>
     <div class="soar-open-card__links">
       <a href="https://www.soar-lab.org/oh-my-beni/zh/">项目主页</a>
       <a href="https://www.soar-lab.org/oh-my-beni/docs/">文档站</a>
