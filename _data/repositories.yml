@@ -2,6 +2,7 @@ github_users:
   - xuhao1
 
 github_repos:
+  - NJU-SOARLAB/oh-my-beni
   - NJU-SOARLAB/ECHO-G
   - NJU-SOARLAB/OpenPrism
   - HKUST-Aerial-Robotics/D2SLAM

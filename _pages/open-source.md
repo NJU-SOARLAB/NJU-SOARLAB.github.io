@@ -36,6 +36,20 @@ translation_url: /open-source/
   </article>
 
   <article class="soar-open-card">
+    <p class="soar-open-card__tag">SOARLAB · 轮足机器人 · LGPL-3.0 开源</p>
+    <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/oh-my-beni/architecture-zh.png' | relative_url }}" alt="OhMyBeni 全栈系统架构图">
+    <h3>OhMyBeni</h3>
+    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/oh-my-beni" data-star-label="stars" data-star-fallback="★ stars unavailable">Loading stars...</p>
+    <p>面向 MONDO Beni 轮足陪伴机器人的跨平台 Rust 实时工程栈：单守护进程承载 TLS 1.3 PSK / Zenoh / WebRTC H.265、纯 Rust 双模 DSP 回声消除与全双工语音、15 维 ESKF 轮足里程计、3D 数字孪生驾驶台、DeepSeek Harness / ClawSpine v2.1 具身接入与零 C++ 依赖原生 ROS 2 DDS 桥接。</p>
+    <div class="soar-open-card__links">
+      <a href="https://www.soar-lab.org/oh-my-beni/" rel="external nofollow noopener" target="_blank">文档站</a>
+      <a href="https://github.com/NJU-SOARLAB/oh-my-beni" rel="external nofollow noopener" target="_blank">GitHub</a>
+      <a href="https://www.soar-lab.org/oh-my-beni/guide/quickstart.html" rel="external nofollow noopener" target="_blank">真机指南</a>
+      <a href="https://www.soar-lab.org/oh-my-beni/guide/ros2.html" rel="external nofollow noopener" target="_blank">ROS 2</a>
+    </div>
+  </article>
+
+  <article class="soar-open-card">
     <p class="soar-open-card__tag">SOARLAB · 人形机器人 · 开源</p>
     <img class="soar-open-card__image" src="{{ '/assets/img/publication_preview/echo-g.jpg' | relative_url }}" alt="ECHO-G overview: speech and text conditioning, dataset, benchmark, and real-robot execution">
     <h3>ECHO-G</h3>
