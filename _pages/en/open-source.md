@@ -26,12 +26,26 @@ translation_url: /zh/open-source/
     <p class="soar-open-card__tag">SOARLAB · Open Source Late 2026 · Perception / Simulation / Design</p>
     <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/space-stack/space-stack-architecture-en.png' | relative_url }}" alt="AI-Agent-Driven Space-Robot Stack Architecture">
     <h3>SOARLAB Space Open-Source Stack (Late 2026)</h3>
-    <p>SOARLAB's full-stack open-source robotics suite covering aerial-swarm collaborative SLAM &amp; planetary/lunar landing VIO (<strong>D<sup>2</sup>SLAM 2.0</strong>), space-robot orbital physics simulation and VR teleoperation (<strong>SOARSpaceLab</strong>), and agent-oriented parametric mechanical design (<strong>SOARWorkBench</strong>). Public repositories are live ahead of the late-2026 release.</p>
+    <p>SOARLAB's full-stack open-source robotics suite covering aerial-swarm collaborative SLAM &amp; planetary/lunar landing VIO (<strong>D<sup>2</sup>SLAM 2.0</strong>), space-robot orbital physics simulation and VR teleoperation (<strong>SOARSpaceLab</strong>), and agent-oriented parametric mechanical design (<strong>SOAR Workbench</strong>). Public repositories are live ahead of the late-2026 release.</p>
     <div class="soar-open-card__links">
       <a href="{{ '/space-stack/' | relative_url }}">Stack Overview Page</a>
       <a href="https://github.com/NJU-SOARLAB/D2SLAM2.0" rel="external nofollow noopener" target="_blank">D²SLAM 2.0</a>
       <a href="https://github.com/NJU-SOARLAB/SOARSpaceLab" rel="external nofollow noopener" target="_blank">SOARSpaceLab</a>
-      <a href="https://github.com/NJU-SOARLAB/SOARWorkBench" rel="external nofollow noopener" target="_blank">SOARWorkBench</a>
+      <a href="https://www.soar-lab.org/soar-workbench/">SOAR Workbench</a>
+    </div>
+  </article>
+
+  <article class="soar-open-card" data-card-href="https://www.soar-lab.org/soar-workbench/">
+    <p class="soar-open-card__tag">SOARLAB · Mechanical Design · Website live, source in late 2026</p>
+    <img class="soar-open-card__image" src="{{ '/assets/img/soar-workbench/showcase.jpg' | relative_url }}" alt="Built with SOAR Workbench: the Apollo 11 lunar module, the biped25 robot and the SR-100 reaction-wheel mount">
+    <h3><a class="soar-open-card__title-link" href="https://www.soar-lab.org/soar-workbench/">SOAR Workbench</a></h3>
+    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/soar-workbench" data-star-label="stars" data-star-fallback="★ stars unavailable">Stars loading...</p>
+    <p>A mechanical design workbench for Coding Agents building large robots and spacecraft: a design tree on disk, 11 deterministic checks on every build, FEM, and export for the shop floor and the simulator. The website shows the Apollo 11 lunar module, a desktop biped and a reaction-wheel mount as interactive 3D models, next to the prompts the Agent was given.</p>
+    <div class="soar-open-card__links">
+      <a href="https://www.soar-lab.org/soar-workbench/">Website</a>
+      <a href="https://www.soar-lab.org/soar-workbench/#showcase">3D Showcase</a>
+      <a href="https://www.soar-lab.org/soar-workbench/docs/en/">Docs</a>
+      <a href="https://github.com/NJU-SOARLAB/soar-workbench" rel="external nofollow noopener" target="_blank">GitHub</a>
     </div>
   </article>
 

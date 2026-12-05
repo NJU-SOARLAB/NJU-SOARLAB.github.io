@@ -2,7 +2,7 @@
 layout: page
 permalink: /zh/space-stack/
 title: SOARLAB Space Open-Source Stack (Late 2026)
-description: 南京大学 SOARLAB 面向空间与飞行机器人的开源技术栈：感知（D²SLAM 2.0）、仿真（SOARSpaceLab）与机械设计构建（SOARWorkBench），预计 2026 年底正式开源。
+description: 南京大学 SOARLAB 面向空间与飞行机器人的开源技术栈：感知（D²SLAM 2.0）、仿真（SOARSpaceLab）与机械设计构建（SOAR Workbench），预计 2026 年底正式开源。
 nav: false
 lang: zh
 translation_url: /space-stack/
@@ -18,7 +18,7 @@ translation_url: /space-stack/
       <a class="soar-stack-btn-primary" href="https://github.com/NJU-SOARLAB" rel="external nofollow noopener" target="_blank">SOARLAB GitHub</a>
       <a href="#pillar-perception">01 感知 · D²SLAM 2.0</a>
       <a href="#pillar-simulation">02 仿真 · SOARSpaceLab</a>
-      <a href="#pillar-design">03 机械设计 · SOARWorkBench</a>
+      <a href="#pillar-design">03 机械设计 · SOAR Workbench</a>
     </div>
   </div>
 </div>
@@ -35,7 +35,7 @@ translation_url: /space-stack/
 <div class="soar-stack-flow">
   <div class="soar-stack-step">
     <p class="soar-stack-step__num">01 · 机械设计构建</p>
-    <h3>SOARWorkBench</h3>
+    <h3>SOAR Workbench</h3>
     <p>以自有设计树、AIGC 视觉定型与 OCCT 确定性校验驱动多百零件级复杂机器人建模，直接导出加工包与完整物理 / 刚体 LoD 仿真资产。</p>
   </div>
   <div class="soar-stack-step">
@@ -100,18 +100,21 @@ translation_url: /space-stack/
       <p class="soar-open-card__tag">Pillar 03 · 机械设计构建 / Mechanical Design</p>
       <span class="soar-stack-badge">Open Source · Late 2026</span>
     </div>
-    <h3>SOARWorkBench</h3>
-    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/SOARWorkBench" data-star-label="stars" data-star-fallback="★ NJU-SOARLAB/SOARWorkBench">Loading stars...</p>
+    <h3><a href="https://www.soar-lab.org/soar-workbench/zh/">SOAR Workbench</a></h3>
+    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/soar-workbench" data-star-label="stars" data-star-fallback="★ NJU-SOARLAB/soar-workbench">Loading stars...</p>
     <p>面向 Coding Agent 与工程师协作的大型机器人参数化机械设计工作台。以自有落盘设计树为核心，将 AIGC 概念探索、单轨参数化 CAD 建模、确定性工程 Harness 与三维交互把关串联成可装配、可加工、可仿真的完整流程。</p>
-    <img class="soar-stack-pillar__img" src="{{ '/assets/img/space-stack/soarworkbench-overview.jpg' | relative_url }}" alt="SOARWorkBench Apollo 11 LM-5 AIGC-to-CAD review sheet">
+    <img class="soar-stack-pillar__img" src="{{ '/assets/img/space-stack/soarworkbench-overview.jpg' | relative_url }}" alt="SOAR Workbench Apollo 11 LM-5 AIGC-to-CAD review sheet">
     <ul class="soar-stack-list">
       <li><strong>自有设计树与 L1–L4 分层门禁</strong>：按「整机 → 子系统 → 子装配 → 零件」隔离上下文，统一管理多级相对坐标骨架、质量包络预算、BREP/STEP 缓存与由概念到制造放行的四档成熟度门禁。</li>
       <li><strong>三层嵌套设计循环</strong>：融合 AIGC 视觉定型循环（含外购件保护蒙版与同视角对照）、子装配 Agent Harness 闭环（改码 → 构建 → 测量 → 检查）以及整机分层集成校验。</li>
-      <li><strong>8 项 OCCT 确定性检查与工程校核</strong>：单命令 <code>swb go</code> 完成水密性、质量预算、精确布尔干涉、装配连通、禁区、包络接口、需求验收与外购锁定件校验，并支持静态 FEM、运动扫掠与简化热网络分析。</li>
+      <li><strong>11 项确定性检查与工程校核</strong>：单命令 <code>swb go</code> 完成水密性、质量预算、OCCT 精确布尔干涉、装配连通、禁区、包络与接口、需求验收、外购锁定件等校验，并支持静态 FEM、运动扫掠与简化热网络分析。</li>
       <li><strong>制造与仿真双导出</strong>：一键输出单件 <code>.step</code>、消隐三视图（SVG / DXF / PDF）、切片 <code>.stl</code>、树状 BOM、GPU Cycles 影棚审阅板，以及完整关节版 + 刚体 LoD 版仿真包。</li>
     </ul>
     <div class="soar-open-card__links">
-      <a href="https://github.com/NJU-SOARLAB/SOARWorkBench" rel="external nofollow noopener" target="_blank">GitHub · NJU-SOARLAB/SOARWorkBench</a>
+      <a href="https://www.soar-lab.org/soar-workbench/zh/">项目主页</a>
+      <a href="https://www.soar-lab.org/soar-workbench/zh/#showcase">三维作品展示</a>
+      <a href="https://www.soar-lab.org/soar-workbench/docs/">文档站</a>
+      <a href="https://github.com/NJU-SOARLAB/soar-workbench" rel="external nofollow noopener" target="_blank">GitHub · NJU-SOARLAB/soar-workbench</a>
     </div>
   </article>
 

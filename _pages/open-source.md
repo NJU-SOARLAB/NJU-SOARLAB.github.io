@@ -26,12 +26,26 @@ translation_url: /open-source/
     <p class="soar-open-card__tag">SOARLAB · 2026 年底开源 · 感知 / 仿真 / 机械设计构建</p>
     <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/space-stack/space-stack-architecture-zh.png' | relative_url }}" alt="AI Agent 驱动的空间机器人全栈闭环架构图">
     <h3>SOARLAB Space Open-Source Stack (Late 2026)</h3>
-    <p>SOARLAB 面向空间机器人与自主飞行集群的全栈开源计划：覆盖去中心化集群 SLAM 与行星/月面着陆 VIO（<strong>D<sup>2</sup>SLAM 2.0</strong>）、空间机器人轨道物理仿真与 VR 遥操作平台（<strong>SOARSpaceLab</strong>）以及面向 Agent 的大型机器人参数化机械设计工作台（<strong>SOARWorkBench</strong>），三大仓库已开放公开占位页，预计 2026 年底正式开源。</p>
+    <p>SOARLAB 面向空间机器人与自主飞行集群的全栈开源计划：覆盖去中心化集群 SLAM 与行星/月面着陆 VIO（<strong>D<sup>2</sup>SLAM 2.0</strong>）、空间机器人轨道物理仿真与 VR 遥操作平台（<strong>SOARSpaceLab</strong>）以及面向 Agent 的大型机器人参数化机械设计工作台（<strong>SOAR Workbench</strong>），三大仓库已开放公开占位页，预计 2026 年底正式开源。</p>
     <div class="soar-open-card__links">
       <a href="{{ '/zh/space-stack/' | relative_url }}">专题介绍页</a>
       <a href="https://github.com/NJU-SOARLAB/D2SLAM2.0" rel="external nofollow noopener" target="_blank">D²SLAM 2.0</a>
       <a href="https://github.com/NJU-SOARLAB/SOARSpaceLab" rel="external nofollow noopener" target="_blank">SOARSpaceLab</a>
-      <a href="https://github.com/NJU-SOARLAB/SOARWorkBench" rel="external nofollow noopener" target="_blank">SOARWorkBench</a>
+      <a href="https://www.soar-lab.org/soar-workbench/zh/">SOAR Workbench</a>
+    </div>
+  </article>
+
+  <article class="soar-open-card" data-card-href="https://www.soar-lab.org/soar-workbench/zh/">
+    <p class="soar-open-card__tag">SOARLAB · 机械设计 · 官网已上线，源码 2026 年底开源</p>
+    <img class="soar-open-card__image" src="{{ '/assets/img/soar-workbench/showcase.jpg' | relative_url }}" alt="SOAR Workbench 作品：Apollo 11 登月舱、biped25 双足机器人与 SR-100 动量轮支架">
+    <h3><a class="soar-open-card__title-link" href="https://www.soar-lab.org/soar-workbench/zh/">SOAR Workbench</a></h3>
+    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/soar-workbench" data-star-label="stars" data-star-fallback="★ stars unavailable">Loading stars...</p>
+    <p>面向 Coding Agent 的大型机器人与航天器机械设计工作台：落盘的设计树、每次构建都跑的 11 项确定性检查、有限元，以及面向加工和仿真的导出。官网上可以直接转着看 Apollo 11 登月舱、桌面双足和动量轮支架的三维模型，旁边附有当时交给 Agent 的提示词。</p>
+    <div class="soar-open-card__links">
+      <a href="https://www.soar-lab.org/soar-workbench/zh/">项目主页</a>
+      <a href="https://www.soar-lab.org/soar-workbench/zh/#showcase">三维作品展示</a>
+      <a href="https://www.soar-lab.org/soar-workbench/docs/">文档站</a>
+      <a href="https://github.com/NJU-SOARLAB/soar-workbench" rel="external nofollow noopener" target="_blank">GitHub</a>
     </div>
   </article>
 

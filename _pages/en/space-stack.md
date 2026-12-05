@@ -2,7 +2,7 @@
 layout: page
 permalink: /space-stack/
 title: SOARLAB Space Open-Source Stack (Late 2026)
-description: SOARLAB's open-source robotics stack spanning perception (D²SLAM 2.0), orbital physics simulation (SOARSpaceLab), and agent-oriented mechanical design (SOARWorkBench), planned for release in late 2026.
+description: SOARLAB's open-source robotics stack spanning perception (D²SLAM 2.0), orbital physics simulation (SOARSpaceLab), and agent-oriented mechanical design (SOAR Workbench), planned for release in late 2026.
 nav: false
 lang: en
 translation_url: /zh/space-stack/
@@ -18,7 +18,7 @@ translation_url: /zh/space-stack/
       <a class="soar-stack-btn-primary" href="https://github.com/NJU-SOARLAB" rel="external nofollow noopener" target="_blank">SOARLAB GitHub</a>
       <a href="#pillar-perception">01 Perception · D²SLAM 2.0</a>
       <a href="#pillar-simulation">02 Simulation · SOARSpaceLab</a>
-      <a href="#pillar-design">03 Design · SOARWorkBench</a>
+      <a href="#pillar-design">03 Design · SOAR Workbench</a>
     </div>
   </div>
 </div>
@@ -35,7 +35,7 @@ Each system works standalone and connects cleanly into a unified **Design → Si
 <div class="soar-stack-flow">
   <div class="soar-stack-step">
     <p class="soar-stack-step__num">01 · Mechanical Design</p>
-    <h3>SOARWorkBench</h3>
+    <h3>SOAR Workbench</h3>
     <p>Persistent Design Tree, AIGC concept iteration, parametric CAD, and deterministic OCCT checks—exporting both manufacturing packs and paired full-joint / rigid-body LoD simulation models.</p>
   </div>
   <div class="soar-stack-step">
@@ -100,18 +100,21 @@ Each system works standalone and connects cleanly into a unified **Design → Si
       <p class="soar-open-card__tag">Pillar 03 · Mechanical Design</p>
       <span class="soar-stack-badge">Open Source · Late 2026</span>
     </div>
-    <h3>SOARWorkBench</h3>
-    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/SOARWorkBench" data-star-label="stars" data-star-fallback="★ NJU-SOARLAB/SOARWorkBench">Stars loading...</p>
+    <h3><a href="https://www.soar-lab.org/soar-workbench/">SOAR Workbench</a></h3>
+    <p class="soar-live-stars" data-github-repo="NJU-SOARLAB/soar-workbench" data-star-label="stars" data-star-fallback="★ NJU-SOARLAB/soar-workbench">Stars loading...</p>
     <p>An agent-oriented parametric CAD and mechanical design workbench for complex multi-hundred-part robots. Built around a persistent Design Tree, it couples AIGC concept exploration, single-track parametric CAD, a deterministic engineering Harness, and human-in-the-loop 3D review.</p>
-    <img class="soar-stack-pillar__img" src="{{ '/assets/img/space-stack/soarworkbench-overview.jpg' | relative_url }}" alt="SOARWorkBench Apollo 11 LM-5 AIGC-to-CAD review sheet">
+    <img class="soar-stack-pillar__img" src="{{ '/assets/img/space-stack/soarworkbench-overview.jpg' | relative_url }}" alt="SOAR Workbench Apollo 11 LM-5 AIGC-to-CAD review sheet">
     <ul class="soar-stack-list">
       <li><strong>Persistent Design Tree &amp; L1–L4 Stage Gating:</strong> Organizes whole robot → subsystems → sub-assemblies → parts with multi-level relative coordinate skeletons, mass/envelope budgets, BREP/STEP caches, and progressive maturity gates.</li>
       <li><strong>Three Nested Design Loops:</strong> Integrates an AIGC visual concept loop (with locked COTS masks and matched-viewpoint review boards), a sub-assembly Agent Harness loop, and whole-robot integration rounds.</li>
-      <li><strong>Deterministic OCCT Verification (<code>swb go</code>):</strong> Single-command feedback combining GLB build, mass/CoM summary, and 8 deterministic checks (watertight solids, mass budget, exact OCCT Boolean interference, contact connectivity, keep-out zones, datums, requirements, and COTS protection), plus static FEM, motion sweeps, and simplified thermal networks.</li>
+      <li><strong>Deterministic OCCT Verification (<code>swb go</code>):</strong> Single-command feedback combining GLB build, mass/CoM summary, and 11 deterministic checks (among them watertight solids, mass budget, exact OCCT Boolean interference, contact connectivity, keep-out zones, envelopes and interfaces, requirements, and COTS protection), plus static FEM, motion sweeps, and simplified thermal networks.</li>
       <li><strong>Manufacturing &amp; Simulation Export:</strong> Exports per-part <code>.step</code>, hidden-line orthographic drawings (SVG / DXF / PDF), print-ready <code>.stl</code>, hierarchical BOMs, Cycles studio review sheets, and paired full-joint + rigid-body LoD simulation packages.</li>
     </ul>
     <div class="soar-open-card__links">
-      <a href="https://github.com/NJU-SOARLAB/SOARWorkBench" rel="external nofollow noopener" target="_blank">GitHub · NJU-SOARLAB/SOARWorkBench</a>
+      <a href="https://www.soar-lab.org/soar-workbench/">Website</a>
+      <a href="https://www.soar-lab.org/soar-workbench/#showcase">3D Showcase</a>
+      <a href="https://www.soar-lab.org/soar-workbench/docs/en/">Docs</a>
+      <a href="https://github.com/NJU-SOARLAB/soar-workbench" rel="external nofollow noopener" target="_blank">GitHub · NJU-SOARLAB/soar-workbench</a>
     </div>
   </article>
 
