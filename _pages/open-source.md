@@ -53,10 +53,11 @@ translation_url: /open-source/
     <p class="soar-open-card__tag">SOARLAB · 浏览器演示 · 计算机视觉</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox 在骑行照片中框出人和自行车" loading="lazy">
     <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
-    <p>打开相机或选择照片，体验无神经网络的本机目标检测。默认使用精细档。另有 568 × 320 压缩实验版，含参数的 C 源码共 733 字节。</p>
+    <p>手机本地识别照片和视频，不用神经网络。默认高精度档综合十个视图。也可以试试 353 字节至 5 KiB 的 C 检测器，源码已包含全部参数。</p>
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">在浏览器中试用</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=c320">试用 733 B 的 C 程序</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=seed">353 B 压缩实验</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">5 KiB 多目标版</a>
     </div>
   </article>
 

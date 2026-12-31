@@ -1047,3 +1047,98 @@ html[lang="en"] #stage.over::after {
     padding: 4px 0;
   }
 }
+
+#quick {
+  max-width: 100%;
+}
+#sourceSize {
+  font:
+    650 25px/1.35 ui-monospace,
+    monospace;
+  letter-spacing: -0.7px;
+}
+#modeNote {
+  margin: -7px 0 15px;
+}
+#sourceFiles {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  color: var(--strong);
+}
+#sourceFiles a {
+  font-weight: 550;
+}
+#rasterLine {
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+#raster {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1180px) {
+  #footprint .parts {
+    flex: 1 0 100%;
+    margin-top: 3px;
+  }
+}
+@media (max-width: 600px) {
+  #footprint {
+    padding: 10px 12px 6px;
+  }
+  #footprint .bytes + .bytes {
+    padding-left: 10px;
+  }
+  #modelSize,
+  #engineSize,
+  #sourceSize {
+    font-size: clamp(14px, 4.65vw, 21px);
+    white-space: nowrap;
+  }
+  #footprint small {
+    font-size: clamp(10px, 2.95vw, 12px);
+    white-space: nowrap;
+  }
+  .modes button {
+    padding: 5px 3px;
+  }
+}
+@media (max-width: 365px) {
+  #footprint {
+    padding: 9px 8px 4px;
+  }
+  #footprint .bytes + .bytes {
+    padding-left: 6px;
+  }
+  .modes button {
+    font-size: 13px;
+  }
+}
+
+.tiny #modelSize {
+  color: var(--ink);
+}
+.tiny #sourceSize {
+  color: var(--strong);
+}
+#sourceSize,
+#modelSize,
+#engineSize {
+  font-variant-numeric: tabular-nums;
+}
+#modeNote {
+  line-height: 1.45;
+}
+#about p {
+  overflow-wrap: anywhere;
+}
+.modes button:nth-child(2) {
+  flex: 1.35;
+}
+.modes button:last-child {
+  flex: 1.1;
+}
+#rasterLine {
+  flex-wrap: nowrap;
+}
