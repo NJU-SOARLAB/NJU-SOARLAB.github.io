@@ -49,13 +49,13 @@ translation_url: /zh/open-source/
     </div>
   </article>
 
-  <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}?lang=en">
+  <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}">
     <p class="soar-open-card__tag">SOARLAB · Browser demo · Computer vision</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox detects a cyclist and a bicycle in a street photo" loading="lazy">
-    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}?lang=en">SwiftBox</a></h3>
+    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
     <p>Try multi-object detection without neural networks. Open your phone camera or choose a photo. The smallest 20-class model uses 32 KiB of parameters. Images stay on your device.</p>
     <div class="soar-open-card__links">
-      <a href="{{ '/swiftbox/' | relative_url }}?lang=en">Try it in your browser</a>
+      <a href="{{ '/swiftbox/' | relative_url }}">Try it in your browser</a>
     </div>
   </article>
 

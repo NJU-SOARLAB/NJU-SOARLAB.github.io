@@ -49,13 +49,13 @@ translation_url: /open-source/
     </div>
   </article>
 
-  <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}?lang=zh">
+  <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}">
     <p class="soar-open-card__tag">SOARLAB · 浏览器演示 · 计算机视觉</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox 在骑行照片中框出人和自行车" loading="lazy">
-    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}?lang=zh">SwiftBox</a></h3>
+    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
     <p>在手机上打开相机，或选择一张照片，试试不用神经网络的多目标检测。最小的 20 类模型参数为 32 KiB。所有图像都在设备上处理。</p>
     <div class="soar-open-card__links">
-      <a href="{{ '/swiftbox/' | relative_url }}?lang=zh">在浏览器中试用</a>
+      <a href="{{ '/swiftbox/' | relative_url }}">在浏览器中试用</a>
     </div>
   </article>
 

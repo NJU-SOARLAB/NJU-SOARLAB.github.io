@@ -164,7 +164,7 @@ const variants = {
     ],
   },
 };
-const sample = "./cyclist.jpg?v=3f8cd2a18d1c";
+const sample = "./cyclist.webp?v=1c88aae40c80";
 async function startEngine(bytes, model) {
   let wasm;
   const env = {
@@ -303,7 +303,17 @@ const variant = byId("variant");
 const base64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 const palette = ["#7bf6c6", "#ffce67", "#96cffd", "#f7a6ce", "#d2b5ff", "#8df0ff"];
 const options = new URLSearchParams(location.search);
-let en = options.has("lang") ? options.get("lang") === "en" : remote && !navigator.language.toLowerCase().startsWith("zh");
+// The device preference wins even when a visitor follows an old shared link.
+function systemEnglish() {
+  const locales = navigator.languages?.length ? navigator.languages : [navigator.language];
+  for (const locale of locales) {
+    const primary = String(locale).toLowerCase().split(/[-_]/)[0];
+    if (primary === "zh" || primary === "yue" || primary === "cmn") return false;
+    if (primary === "en") return true;
+  }
+  return true;
+}
+let en = systemEnglish();
 const t = (zh, eng) => (en ? eng : zh);
 const state = {
   mode: 1,
@@ -343,12 +353,14 @@ function error(msg = "", canCapture = false) {
 function title() {
   if (state.example) return t("骑行者 · 示例照片", "Cyclist · Example");
   if (state.kind === "camera") return t("实时相机", "Live camera");
+  if (state.still) return t("相机快照", "Camera still");
   return state.title || t("准备画面…", "Preparing…");
 }
 function labels() {
   document.documentElement.lang = en ? "en" : "zh-CN";
   document.title = t("SwiftBox · 本地目标检测", "SwiftBox · Object detection") + " | SOARLAB";
   byId("language").textContent = t("EN", "中文");
+  byId("language").setAttribute("aria-label", t("Switch to English", "切换到中文"));
   byId("home").href = "https://www.soar-lab.org/" + (en ? "" : "zh/") + "open-source/";
   document.querySelectorAll("[data-en]").forEach((el) => {
     if (!el.dataset.zh) el.dataset.zh = el.textContent;
@@ -367,7 +379,8 @@ function labels() {
     const v = variants[modelName],
       count = v.count;
     english = engine.labels;
-    names = en ? english.map((s) => s.replaceAll("_", " ")) : kernels[count].labels;
+    const spaced = { pottedplant: "potted plant", tvmonitor: "TV monitor", diningtable: "dining table" };
+    names = en ? english.map((s) => spaced[s] || s.replace(/_/g, " ")) : kernels[count].labels;
     byId("categoryCount").textContent = t("支持 " + count + " 类物体 · 原理与限制", count + " classes · How it works and limits");
     byId("weight").textContent = v.kib + " KiB";
     byId("classes").textContent = names.join(t("、", ", "));
@@ -465,11 +478,14 @@ variant.onchange = async () => {
     error(t("该模型载入失败。请检查网络后重试。", "Could not load this model. Check your connection and try again."));
   }
 };
-byId("language").onclick = () => {
-  en = !en;
+function changeLanguage(english) {
+  en = english;
   labels();
   if (state.ready) results(true);
-};
+}
+// A manual switch is local to this visit. Do not save a sticky override.
+byId("language").onclick = () => changeLanguage(!en);
+window.addEventListener("languagechange", () => changeLanguage(systemEnglish()));
 function stop() {
   state.token++;
   state.rerun = false;
@@ -499,6 +515,7 @@ function setSize(w, h, name) {
   state.hover = -1;
   canvas.width = source.width = Math.max(1, Math.round(w * f));
   canvas.height = source.height = Math.max(1, Math.round(h * f));
+  state.still = false;
   state.title = name;
   byId("name").textContent = title();
   byId("dims").textContent = w + " × " + h;
@@ -790,7 +807,8 @@ function freeze() {
   if (video.readyState >= 2 && video.videoWidth && state.width) sourceCtx.drawImage(video, 0, 0, source.width, source.height);
   stop();
   if (cam) {
-    state.title = t("相机快照", "Camera still");
+    state.title = "";
+    state.still = true;
     byId("name").textContent = title();
   }
   if (state.width) {
