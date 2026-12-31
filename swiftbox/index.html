@@ -13,7 +13,7 @@
       content="SwiftBox 是在手机和电脑浏览器里本地运行的紧凑目标检测器，无神经网络。Try fast, private object detection with your camera, photos and videos."
     />
     <title>SwiftBox · 本地目标检测 | SOARLAB</title>
-    <link rel="stylesheet" href="./theme.css?v=78e328aa75e8" />
+    <link rel="stylesheet" href="./theme.css?v=827545f75103" />
     <link rel="preload" as="image" href="./cyclist.webp?v=1c88aae40c80" />
     <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
   </head>
@@ -106,6 +106,7 @@
               <div id="compact" hidden>
                 <p id="compactNote"></p>
                 <div class="line"><a id="downloadCode"></a><a id="downloadWasm"></a></div>
+                <div class="line" id="asmLine" hidden><a id="downloadAsm"></a><span id="nativeBytes"></span></div>
               </div>
             </div>
             <div id="presetControls">
@@ -135,6 +136,15 @@
           </div>
         </aside>
       </div>
+      <section id="tinyPages" hidden>
+        <div>
+          <h2 id="tinyTitle"></h2>
+          <small data-en="One file with the camera, interface and detector. Experimental accuracy."
+            >相机、界面和检测器装进一个文件。实验版容易漏检。</small
+          >
+        </div>
+        <a id="pinPage"></a><a id="seedPage"></a><a id="weavePage"></a>
+      </section>
       <details id="about">
         <summary id="categoryCount" data-en="Categories and method">类别与检测原理</summary>
         <p id="classes"></p>
@@ -157,6 +167,6 @@
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=d6863128a463" defer></script>
+    <script src="./app.js?v=37bf126f4f75" defer></script>
   </body>
 </html>
