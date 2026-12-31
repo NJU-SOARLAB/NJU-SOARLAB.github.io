@@ -1184,3 +1184,97 @@ html[lang="en"] #stage.over::after {
     flex-basis: 100%;
   }
 }
+
+/* The model chooser compares the same 20 categories on the same split. */
+#compare {
+  flex: 1 0 100%;
+  min-width: 0;
+  margin: 6px 0 -2px;
+  padding: 0;
+  border: 0;
+}
+#compare summary {
+  color: var(--strong);
+  width: max-content;
+  max-width: 100%;
+  padding: 5px 0;
+}
+#compare[open] {
+  padding-bottom: 10px;
+}
+#compare .columns {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr 1fr 1.15fr;
+  gap: 6px;
+  width: 100%;
+  align-items: center;
+  text-align: right;
+  font:
+    500 13px/1.55 ui-monospace,
+    monospace;
+  font-variant-numeric: tabular-nums;
+  border: 0;
+  border-radius: 0;
+  padding: 8px 10px;
+}
+#compare .columns span:first-child {
+  font:
+    600 14px/1.5 system-ui,
+    sans-serif;
+  text-align: left;
+}
+#compare .columns span {
+  white-space: nowrap;
+}
+#compare > div.columns {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 5px;
+}
+#compare button {
+  border-bottom: 1px solid var(--line);
+}
+#compare button[aria-pressed="true"] {
+  color: var(--strong);
+  background: var(--hover);
+  box-shadow: inset 3px 0 var(--strong);
+}
+#compare button:hover {
+  background: var(--hover);
+}
+#compare button span:last-child {
+  position: relative;
+  padding-bottom: 3px;
+  font-weight: 650;
+}
+#compare button span:last-child:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(to right, var(--strong) var(--ap), var(--line) var(--ap));
+}
+#compare p {
+  font-size: 12px;
+  line-height: 1.5;
+}
+@media (max-width: 600px) {
+  #compare {
+    margin: 0;
+  }
+  #compare summary {
+    padding: 5px 0;
+    font-size: 12px;
+  }
+  #compare .columns {
+    padding: 9px 3px;
+    gap: 3px;
+    font-size: clamp(11px, 3vw, 13px);
+  }
+  #compare .columns span:first-child {
+    font-size: clamp(11px, 3.25vw, 14px);
+    padding-left: 4px;
+  }
+}

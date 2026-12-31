@@ -53,11 +53,11 @@ translation_url: /open-source/
     <p class="soar-open-card__tag">SOARLAB · 浏览器演示 · 计算机视觉</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox 在骑行照片中框出人和自行车" loading="lazy">
     <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
-    <p>手机本地识别照片和视频，不用神经网络。默认高精度档综合十个视图。压缩实验 Pin 含参数的 C 源码只有 249 字节，对应的 x86-64 机器码为 100 字节。</p>
+    <p>标准版模型参数 42,990 字节。手机本地识别照片和视频，不用神经网络。默认高精度档综合 18 个视图。Pin 压缩实验的 C 源码含参数共 249 字节，x86-64 机器码为 100 字节。</p>
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">在浏览器中试用</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=pin">249 B 压缩实验</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">5 KiB 多目标版</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,851 B 多目标版</a>
     </div>
   </article>
 
