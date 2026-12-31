@@ -49,6 +49,16 @@ translation_url: /zh/open-source/
     </div>
   </article>
 
+  <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}?lang=en">
+    <p class="soar-open-card__tag">SOARLAB · Browser demo · Computer vision</p>
+    <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox detects a cyclist and a bicycle in a street photo" loading="lazy">
+    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}?lang=en">SwiftBox</a></h3>
+    <p>Try multi-object detection without neural networks. Open your phone camera or choose a photo. The smallest 20-class model uses 32 KiB of parameters. Images stay on your device.</p>
+    <div class="soar-open-card__links">
+      <a href="{{ '/swiftbox/' | relative_url }}?lang=en">Try it in your browser</a>
+    </div>
+  </article>
+
   <article class="soar-open-card" data-card-href="https://www.soar-lab.org/oh-my-beni/">
     <p class="soar-open-card__tag">SOARLAB · Wheel-Legged Robot · LGPL-3.0</p>
     <img class="soar-open-card__image soar-open-card__image--contain" src="{{ '/assets/img/oh-my-beni/architecture-en.png' | relative_url }}" alt="OhMyBeni full-stack architecture diagram">
