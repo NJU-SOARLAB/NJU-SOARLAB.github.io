@@ -1133,6 +1133,13 @@ html[lang="en"] #stage.over::after {
 #about p {
   overflow-wrap: anywhere;
 }
+#pr {
+  color: var(--strong);
+  font-size: 12px;
+  margin-top: 5px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
 .modes button:nth-child(2) {
   flex: 1.35;
 }

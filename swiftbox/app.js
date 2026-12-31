@@ -2,10 +2,10 @@
 const remote = true;
 const kernels = {
   20: {
-    code: "./swiftbox.cpp?v=eb9900ecc325",
-    cppbytes: 31603,
-    wbytes: 43533,
-    wasm: "./swiftbox.wasm?v=8e482c614a2e",
+    code: "./swiftbox.cpp?v=08c8e08ad0e0",
+    cppbytes: 26720,
+    wbytes: 38039,
+    wasm: "./swiftbox.wasm?v=5926c8757904",
     labels: [
       "飞机",
       "自行车",
@@ -28,7 +28,7 @@ const kernels = {
       "火车",
       "电视或显示器",
     ],
-    scalar: "./swiftbox-scalar.wasm?v=5ffe8bf97bda",
+    scalar: "./swiftbox-scalar.wasm?v=31ef1cacb66a",
     names: [
       "aeroplane",
       "bicycle",
@@ -53,10 +53,10 @@ const kernels = {
     ],
   },
   80: {
-    code: "./swiftbox80.cpp?v=ba8f674fb243",
-    cppbytes: 32209,
-    wbytes: 43922,
-    wasm: "./swiftbox80.wasm?v=8d3dff68df17",
+    code: "./swiftbox80.cpp?v=c254bb631b09",
+    cppbytes: 27326,
+    wbytes: 38513,
+    wasm: "./swiftbox80.wasm?v=7ff61e74307f",
     labels: [
       "人",
       "自行车",
@@ -139,7 +139,7 @@ const kernels = {
       "吹风机",
       "牙刷",
     ],
-    scalar: "./swiftbox80-scalar.wasm?v=65db4be9ef9d",
+    scalar: "./swiftbox80-scalar.wasm?v=b3ac1bf2133d",
   },
 };
 const variants = {
@@ -147,64 +147,74 @@ const variants = {
     title: "标准",
     en: "Standard",
     count: 20,
-    source: 74593,
-    pbytes: 42990,
-    kib: "42.0",
-    params: "./swiftbox.sbx?v=edc41b51cd11",
+    source: 64802,
+    pbytes: 38082,
+    kib: "37.2",
+    params: "./swiftbox.sbx?v=412c7610f302",
     metric: [
-      "VOC 2007 test · mAP@50 (11 pt) 28.49% · P 70.3% / R 15.2% @ 0.40",
-      "VOC 2007 test · mAP@50 (11 pt) 31.88% · P 66.5% / R 20.6% @ 0.40",
-      "VOC 2007 test · mAP@50 (11 pt) 36.09% · P 65.4% / R 25.4% @ 0.40",
-      "VOC 2007 test · mAP@50 (11 pt) 41.01% · P 66.2% / R 29.9% @ 0.40",
+      "VOC 2007 test · mAP@50 (11 pt) 28.32% · P 67.1% / R 17.2% @ 0.38",
+      "VOC 2007 test · mAP@50 (11 pt) 31.88% · P 66.1% / R 21.8% @ 0.38",
+      "VOC 2007 test · mAP@50 (11 pt) 36.62% · P 66.7% / R 25.5% @ 0.38",
+      "VOC 2007 test · mAP@50 (11 pt) 42.07% · P 67.5% / R 31.6% @ 0.38",
     ],
-    ap: 41.0139,
-    web: "VOC 2007 test · mAP@50 (11 pt) 41.11% · P 65.7% / R 30.1% @ 0.40",
+    ap: 42.0665,
+    archive: "./SwiftBox-Core.zip?v=3d778d79444b",
+    archiveBytes: 52392,
+    web: "VOC 2007 test · mAP@50 (11 pt) 42.13% · P 67.5% / R 31.7% @ 0.38",
+    curve: [
+      218, 540, 245, 527, 269, 515, 292, 504, 313, 494, 335, 484, 355, 474, 375, 466, 393, 457, 411, 450, 428, 442, 443, 434, 457, 426, 471, 419, 483,
+      412, 497, 405, 510, 399, 523, 394, 534, 388, 547, 384, 558, 379, 568, 374, 581, 369, 593, 364, 603, 360, 612, 354, 621, 350, 630, 346, 638, 340,
+      646, 336, 654, 331, 660, 325, 667, 322, 675, 317, 683, 312, 689, 307, 697, 303, 704, 298, 711, 293, 716, 290, 719, 285, 727, 281, 732, 276, 736,
+      272, 743, 268, 748, 264, 754, 260, 760, 256, 765, 252, 770, 248, 774, 243, 781, 238, 785, 234, 792, 231, 799, 228, 801, 223, 805, 217, 808, 212,
+      813, 208, 818, 204, 822, 198, 825, 195, 828, 191, 831, 186, 836, 182, 841, 177, 846, 172, 852, 168, 855, 161, 861, 155, 868, 151, 871, 145, 874,
+      140, 877, 136, 882, 130, 884, 124, 889, 119, 894, 115, 903, 109, 909, 103, 915, 97, 919, 92, 923, 87, 926, 82, 931, 76, 940, 71,
+    ],
   },
   pocket: {
     title: "Pocket",
     en: "Pocket",
     count: 20,
-    source: 58337,
-    pbytes: 26734,
-    kib: "26.1",
-    params: "./pocket.sbx?v=a7a4fbf7ada4",
+    source: 53271,
+    pbytes: 26551,
+    kib: "25.9",
+    params: "./pocket.sbx?v=adca9250cf3e",
     metric: [
-      "VOC 2007 test · mAP@50 (11 pt) 26.66% · P 59.0% / R 19.0% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 30.27% · P 54.6% / R 24.5% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 33.58% · P 49.7% / R 30.2% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 38.26% · P 53.8% / R 33.5% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 26.88% · P 58.2% / R 20.1% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 30.72% · P 56.7% / R 24.1% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 34.20% · P 56.3% / R 28.7% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 39.61% · P 58.0% / R 34.1% @ 0.28",
     ],
-    ap: 38.2588,
+    ap: 39.61,
   },
   nano: {
     title: "Nano",
     en: "Nano",
     count: 20,
-    source: 47962,
-    pbytes: 16359,
+    source: 43084,
+    pbytes: 16364,
     kib: "16.0",
-    params: "./nano.sbx?v=54c390cfbc58",
+    params: "./nano.sbx?v=37f46641e02f",
     metric: [
-      "VOC 2007 test · mAP@50 (11 pt) 24.20% · P 62.1% / R 15.6% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 25.49% · P 56.7% / R 18.0% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 31.25% · P 53.9% / R 25.6% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 35.52% · P 53.0% / R 30.4% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 23.33% · P 56.0% / R 16.2% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 24.72% · P 56.3% / R 17.7% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 30.36% · P 55.1% / R 24.5% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 36.04% · P 56.3% / R 30.1% @ 0.28",
     ],
-    ap: 35.5196,
+    ap: 36.0374,
   },
   coco80: {
     title: "扩展实验版",
     en: "Experimental",
     count: 80,
-    source: 117781,
-    pbytes: 85572,
-    kib: "83.6",
-    params: "./coco80.sbx?v=f0f6c092993f",
+    source: 106907,
+    pbytes: 79581,
+    kib: "77.7",
+    params: "./coco80.sbx?v=f6957793acd3",
     metric: [
-      "COCO val2017 · AP50 7.03% · P 57.2% / R 4.8% @ 0.28",
-      "COCO val2017 · AP50 8.59% · P 52.1% / R 6.7% @ 0.28",
-      "COCO val2017 · AP50 10.30% · P 53.6% / R 8.6% @ 0.28",
-      "COCO val2017 · AP50 12.49% · P 52.4% / R 10.9% @ 0.28",
+      "COCO val2017 · AP50 7.14% · P 54.5% / R 5.2% @ 0.28",
+      "COCO val2017 · AP50 8.87% · P 55.2% / R 7.0% @ 0.28",
+      "COCO val2017 · AP50 10.62% · P 56.3% / R 8.5% @ 0.28",
+      "COCO val2017 · AP50 13.07% · P 55.8% / R 11.2% @ 0.28",
     ],
   },
   pin: {
@@ -216,10 +226,10 @@ const variants = {
     height: 512,
     slots: 1,
     pbytes: 20,
-    cbytes: 249,
-    wbytes: 373,
-    wasm: "./pin.wasm?v=ee840689d5e5",
-    code: "./pin.c?v=e10ffacd6478",
+    cbytes: 196,
+    wbytes: 319,
+    wasm: "./pin.wasm?v=9ca3a8f75e11",
+    code: "./pin.c?v=a587430eee0a",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 3.2% / R 0.8% @ 0.60",
       "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 3.2% / R 0.8% @ 0.60",
@@ -228,9 +238,10 @@ const variants = {
     ],
     asm: "./pin.S?v=d6ebbad709ce",
     abytes: 1067,
+    native: "./pin-x64.bin?v=6fde3146fac3",
     x64: 100,
-    tiny: "./pin.html?v=6014b95d15f1",
-    pageSize: 3881,
+    tiny: "./pin.html?v=8e4861de2b70",
+    pageSize: 3856,
     ap: 2.2204,
   },
   seed: {
@@ -254,9 +265,10 @@ const variants = {
     ],
     asm: "./seed.S?v=7bea8e72ebd2",
     abytes: 1903,
+    native: "./seed-x64.bin?v=2ed84670c36e",
     x64: 255,
-    tiny: "./seed.html?v=02619e8a8d37",
-    pageSize: 4093,
+    tiny: "./seed.html?v=62860493a5a4",
+    pageSize: 4059,
     ap: 2.2453,
   },
   c320: {
@@ -310,10 +322,10 @@ const variants = {
     height: 320,
     slots: 1,
     pbytes: 240,
-    cbytes: 1013,
+    cbytes: 997,
     wbytes: 1309,
     wasm: "./grain.wasm?v=3988c201dadf",
-    code: "./grain.c?v=dcffb674102b",
+    code: "./grain.c?v=12a9ff0bb51f",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 3.66% · P 13.4% / R 3.3% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 3.66% · P 13.4% / R 3.3% @ 0.28",
@@ -331,10 +343,10 @@ const variants = {
     height: 320,
     slots: 1,
     pbytes: 808,
-    cbytes: 1804,
+    cbytes: 1791,
     wbytes: 2106,
     wasm: "./fold.wasm?v=dda37dcb4360",
-    code: "./fold.c?v=c14b6e29af6e",
+    code: "./fold.c?v=33d9be8f510d",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 10.94% · P 24.5% / R 8.5% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 10.94% · P 24.5% / R 8.5% @ 0.28",
@@ -352,10 +364,10 @@ const variants = {
     height: 320,
     slots: 1,
     pbytes: 942,
-    cbytes: 2640,
+    cbytes: 2559,
     wbytes: 3693,
     wasm: "./trit.wasm?v=0b87c3e231fe",
-    code: "./trit.c?v=947d886428b2",
+    code: "./trit.c?v=20dde1bc79a0",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 7.23% · P 19.6% / R 7.2% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 7.23% · P 19.6% / R 7.2% @ 0.28",
@@ -373,10 +385,10 @@ const variants = {
     height: 320,
     slots: 1,
     pbytes: 1802,
-    cbytes: 3531,
+    cbytes: 3450,
     wbytes: 4553,
     wasm: "./lite.wasm?v=c4c349041f2d",
-    code: "./lite.c?v=61c3746b37a0",
+    code: "./lite.c?v=b54c6e5b26fb",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 8.62% · P 20.7% / R 8.3% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 8.62% · P 20.7% / R 8.3% @ 0.28",
@@ -394,10 +406,10 @@ const variants = {
     height: 320,
     slots: 3,
     pbytes: 1203,
-    cbytes: 3606,
+    cbytes: 3512,
     wbytes: 4755,
     wasm: "./sweep.wasm?v=60713fcb4648",
-    code: "./sweep.c?v=854f6e533469",
+    code: "./sweep.c?v=87b0d657a78d",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 16.54% · P 32.6% / R 14.1% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 16.54% · P 32.6% / R 14.1% @ 0.28",
@@ -414,20 +426,20 @@ const variants = {
     fixed: 576,
     height: 320,
     slots: 3,
-    pbytes: 2440,
-    cbytes: 4851,
-    wbytes: 5983,
-    wasm: "./weave.wasm?v=edc9b82ab38a",
-    code: "./weave.c?v=04222a6c8846",
+    pbytes: 2276,
+    cbytes: 4593,
+    wbytes: 5819,
+    wasm: "./weave.wasm?v=ae1e09e9cd71",
+    code: "./weave.c?v=d5849c947b2d",
     metric: [
-      "VOC 2007 test · mAP@50 (11 pt) 19.03% · P 36.1% / R 15.0% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 19.03% · P 36.1% / R 15.0% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 19.03% · P 36.1% / R 15.0% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 19.03% · P 36.1% / R 15.0% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 18.67% · P 35.8% / R 14.9% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 18.67% · P 35.8% / R 14.9% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 18.67% · P 35.8% / R 14.9% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 18.67% · P 35.8% / R 14.9% @ 0.28",
     ],
-    tiny: "./weave.html?v=97c717d56368",
-    pageSize: 11366,
-    ap: 19.0327,
+    tiny: "./weave.html?v=0136b50a15a6",
+    pageSize: 11112,
+    ap: 18.6716,
   },
 };
 const sample = "./cyclist.webp?v=1c88aae40c80";
@@ -435,7 +447,7 @@ async function startEngine(bytes, model) {
   let wasm;
   if (model.compact) {
     // The C file owns the complete scoring and box decoding path. In this
-    // branch the host only moves RGBA pixels and reads 20 output records.
+    // branch the host only moves RGBA pixels and reads output records.
     wasm = (await WebAssembly.instantiate(bytes, {})).instance.exports;
     const base = wasm.memory.buffer.byteLength;
     const call = (rgba, w, h, mode, overlap, threshold) => {
@@ -443,19 +455,39 @@ async function startEngine(bytes, model) {
         throw new Error("Unsupported image dimensions");
       const output = base + rgba.length;
       const slots = 20 * model.slots;
-      const diff = output + slots * 20 - wasm.memory.buffer.byteLength;
+      const diff = output + slots * (model.packed ? 8 : 20) - wasm.memory.buffer.byteLength;
       if (diff > 0) wasm.memory.grow(Math.ceil(diff / 65536));
       new Uint8Array(wasm.memory.buffer, base, rgba.length).set(rgba);
       const t0 = performance.now();
-      if (model.fixed) wasm.d(base, output);
+      if (model.packed) wasm.d(output, base);
+      else if (model.fixed) wasm.d(base, output);
       else wasm.d(base, w, h, output);
       const ms = performance.now() - t0;
-      const raw = new Float32Array(wasm.memory.buffer, output, slots * 5),
-        boxes = [];
-      for (let i = 0; i < slots; i++) {
-        const j = i * 5,
-          label = i % 20;
-        if (raw[j + 4] >= threshold) boxes.push({ x0: raw[j], y0: raw[j + 1], x1: raw[j + 2], y1: raw[j + 3], score: raw[j + 4], label });
+      const boxes = [];
+      if (model.packed) {
+        // Pin and its x86-64 implementation use the same 8-byte records.
+        // Coordinates are in 1/256 image units and the contrast in 1/(64² × 255).
+        const raw = new DataView(wasm.memory.buffer, output, slots * 8);
+        for (let label = 0; label < slots; label++) {
+          const j = label * 8,
+            score = Math.fround(raw.getUint32(j + 4, true) / 1044480);
+          if (score >= threshold)
+            boxes.push({
+              x0: raw.getUint8(j) * 2,
+              y0: raw.getUint8(j + 1) * 2,
+              x1: raw.getUint8(j + 2) * 2,
+              y1: raw.getUint8(j + 3) * 2,
+              score,
+              label,
+            });
+        }
+      } else {
+        const raw = new Float32Array(wasm.memory.buffer, output, slots * 5);
+        for (let i = 0; i < slots; i++) {
+          const j = i * 5,
+            label = i % 20;
+          if (raw[j + 4] >= threshold) boxes.push({ x0: raw[j], y0: raw[j + 1], x1: raw[j + 2], y1: raw[j + 3], score: raw[j + 4], label });
+        }
       }
       boxes.sort((a, b) => b.score - a.score);
       return { boxes, ms, rasters: [[Math.max(320, w), Math.max(320, h)]] };
@@ -611,7 +643,7 @@ const t = (zh, eng) => (en ? eng : zh);
 const state = {
   mode: 3,
   kind: "idle",
-  cut: 0.4,
+  cut: 0.38,
   token: 0,
   url: null,
   stream: null,
@@ -687,22 +719,29 @@ function showComparisons() {
 function showBytes(v) {
   const compact = !!v.compact;
   const size = (n) => n.toLocaleString(en ? "en-US" : "zh-CN") + " B";
-  const kib = (n) => (n / 1024).toFixed(1) + " KiB";
+  const exact = (n) => size(n) + " · " + (n / 1024).toFixed(3) + " KiB";
   const w = engine.codeBytes,
     p = engine.paramBytes;
   byId("footprint").hidden = false;
   showComparisons();
   byId("sizeLabel").textContent = v.x64 ? t("x86-64 含参数", "x86-64 + data") : compact ? t("内嵌参数表", "Data table") : t("模型大小", "Model size");
-  byId("modelSize").textContent = compact ? size(v.x64 || v.pbytes) : kib(p);
-  byId("modelSize").title = size(v.x64 || v.pbytes);
+  byId("modelSize").textContent = size(v.x64 || v.pbytes);
+  byId("modelSize").title = exact(v.x64 || v.pbytes);
   byId("sourceLabel").textContent = compact ? t("C 源码含参数", "C + data") : t("C++ 源码＋参数", "C++ + model");
-  byId("sourceSize").textContent = compact ? size(v.cbytes) : kib(v.source);
-  byId("sourceSize").title = size(compact ? v.cbytes : v.source);
+  byId("sourceSize").textContent = size(compact ? v.cbytes : v.source);
+  byId("sourceSize").title = exact(compact ? v.cbytes : v.source);
   byId("footprint").classList.toggle("tiny", compact);
   byId("sourceFiles").hidden = compact;
   if (!compact) {
     const k = kernels[v.count],
       base = v.count === 20 ? "swiftbox" : "swiftbox80";
+    const archive = byId("getArchive");
+    archive.hidden = !v.archive;
+    if (v.archive) {
+      archive.href = v.archive;
+      archive.download = "SwiftBox-Core.zip";
+      archive.textContent = t("源码与参数 ZIP", "Source and model ZIP") + " · " + size(v.archiveBytes);
+    }
     for (const [id, file, url, caption] of [
       ["getSource", base + ".cpp", k.code, t("下载 C++ 源码", "C++ source") + " · " + size(k.cppbytes)],
       ["getModel", modelName + ".sbx", v.params, t("模型参数", "Model weights") + " · " + size(p)],
@@ -715,8 +754,8 @@ function showBytes(v) {
     }
   }
   byId("engineLabel").textContent = compact ? t("Wasm 含参数", "Wasm + data") : t("Wasm 含参数", "Wasm + model");
-  byId("engineSize").textContent = compact ? size(w) : kib(w + p);
-  byId("engineSize").title = size(w + p);
+  byId("engineSize").textContent = size(w + p);
+  byId("engineSize").title = exact(w + p);
   byId("byteDetails").textContent = v.x64
     ? t("浏览器使用 Wasm · 内嵌表 ", "Browser runs Wasm · Table ") + size(v.pbytes)
     : compact
@@ -800,7 +839,11 @@ function labels() {
         a.href = remote ? v.asm : "data:application/octet-stream;base64," + v.asm;
         a.download = modelName + ".S";
         a.textContent = t("汇编源码", "Assembly") + " · " + v.abytes + " B";
-        byId("nativeBytes").textContent = ".text · " + v.x64 + " B";
+        const raw = byId("nativeBytes");
+        raw.textContent = ".text · " + v.x64 + " B";
+        raw.title = t("下载 x86-64 机器码段，需由程序调用", "Download the x86-64 code section for use with a host program");
+        raw.href = remote ? v.native : "data:application/octet-stream;base64," + v.native;
+        raw.download = modelName + "-x64.bin";
       }
       byId("compactNote").textContent =
         v.slots === 3
@@ -841,8 +884,8 @@ function labels() {
       );
       if (modelName === "pin")
         byId("method").textContent += t(
-          " Pin 为每类比较两个区域的颜色，按明暗方向在两个框中选一个。仅适合研究压缩，容易误报和漏检。",
-          " Pin compares two color regions per class. The sign of the difference selects one of two boxes. It is a compression experiment with frequent misses and false alarms."
+          " Pin 为每类比较两个区域的颜色，按明暗方向在两个框中选一个。C 和汇编都为每类输出 8 字节的整数坐标和对比度。仅适合研究压缩，容易误报和漏检。",
+          " Pin compares two color regions per class. The sign of the difference selects one of two boxes. Both C and assembly return eight bytes of coordinates and contrast per class. Expect frequent misses and false alarms."
         );
     }
     byId("scores").textContent = v.metric
@@ -860,7 +903,17 @@ function labels() {
       "Frame time measures WebAssembly inference only. Every pass analyzes a raster at least 320 pixels on its short edge. Large previews are scaled down. Smaller originals are marked as upscaled. Image exports use the canvas resolution. JSON uses the original pixel coordinates. Video exports save the current frame."
     );
   }
+  updateMetrics();
   control();
+}
+function updateMetrics() {
+  const point = byId("pr"),
+    series = variants[modelName]?.curve;
+  point.hidden = !series || state.mode !== 3 || !!engine?.scalar;
+  if (point.hidden) return;
+  const k = 2 * (Math.round(state.cut * 100) - 5);
+  const val = (j) => (series[j] / 10).toFixed(1) + "%";
+  point.textContent = t("VOC 2007 测试集 · 精确率 ", "VOC 2007 test · Precision ") + val(k) + t(" · 召回率 ", " · Recall ") + val(k + 1);
 }
 function updateRaster() {
   const mark = Math.min(state.width, state.height) < 320 ? t(" · 放大", " · upscaled") : "";
@@ -929,7 +982,7 @@ async function switchModel(id) {
   control();
   try {
     const [wasm, params] = m.compact
-      ? [await bytes(m.wasm), { compact: true, names: k.names, fixed: m.fixed, height: m.height, slots: m.slots }]
+      ? [await bytes(m.wasm), { compact: true, packed: id === "pin", names: k.names, fixed: m.fixed, height: m.height, slots: m.slots }]
       : await Promise.all([bytes(k.wasm), bytes(m.params)]);
     let runtime = wasm;
     if (!m.compact && k.scalar && !WebAssembly.validate(wasm)) runtime = await bytes(k.scalar);
@@ -946,7 +999,7 @@ async function switchModel(id) {
     modelName = id;
     variant.value = id;
     if (!state.manualThreshold) {
-      state.cut = id === "c320" || id === "byte" || id === "seed" || id === "pin" ? 0.6 : id === "swiftbox" ? 0.4 : 0.28;
+      state.cut = id === "c320" || id === "byte" || id === "seed" || id === "pin" ? 0.6 : id === "swiftbox" ? 0.38 : 0.28;
       byId("cut").value = Math.round(state.cut * 100);
       byId("val").textContent = state.cut.toFixed(2);
     }
@@ -1401,6 +1454,7 @@ byId("cut").oninput = (e) => {
   state.manualThreshold = true;
   state.cut = Number(e.target.value) / 100;
   byId("val").textContent = state.cut.toFixed(2);
+  updateMetrics();
   if (state.ready) results(true);
 };
 document.querySelectorAll("[data-mode]").forEach((btn) => (btn.onclick = () => mode(Number(btn.dataset.mode))));
