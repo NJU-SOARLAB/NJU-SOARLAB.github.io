@@ -1142,3 +1142,45 @@ html[lang="en"] #stage.over::after {
 #rasterLine {
   flex-wrap: nowrap;
 }
+#tinyPages {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 16px 0 4px;
+  padding: 14px 18px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+#tinyPages div {
+  flex: 1 1 310px;
+}
+#tinyPages small {
+  color: var(--soft);
+  font-size: 13px;
+}
+#tinyPages a {
+  color: var(--strong);
+  font-size: 14px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  padding: 10px 0;
+}
+@media (max-width: 600px) {
+  #tinyPages {
+    gap: 4px 10px;
+    padding: 12px 10px 6px;
+    justify-content: space-between;
+  }
+  #tinyPages a {
+    font-size: 14px;
+    width: 100%;
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+  }
+  #tinyPages div {
+    flex-basis: 100%;
+  }
+}

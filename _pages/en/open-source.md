@@ -53,10 +53,10 @@ translation_url: /zh/open-source/
     <p class="soar-open-card__tag">SOARLAB · Browser demo · Computer vision</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox detects a cyclist and a bicycle in a street photo" loading="lazy">
     <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
-    <p>Detect objects locally on your phone without neural networks. Max mode combines ten views. Compare complete C detectors from 353 bytes to 5 KiB, including their parameters.</p>
+    <p>Detect objects locally on your phone without neural networks. Max mode combines ten views. The experimental Pin detector fits in 249 bytes of C or 100 bytes of x86-64 machine code, including parameters.</p>
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">Try it in your browser</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=seed">353 B C experiment</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=pin">249 B C experiment</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=weave">5 KiB detector</a>
     </div>
   </article>

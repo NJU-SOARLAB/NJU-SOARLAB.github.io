@@ -2,9 +2,9 @@
 const remote = true;
 const kernels = {
   20: {
-    code: "./swiftbox.cpp?v=98fb43c37cf9",
-    cppbytes: 37555,
-    wasm: "./swiftbox.wasm?v=52b60ba2ac87",
+    code: "./swiftbox.cpp?v=6dd432f03ab5",
+    cppbytes: 40171,
+    wasm: "./swiftbox.wasm?v=fd64dd768f4e",
     labels: [
       "飞机",
       "自行车",
@@ -27,7 +27,7 @@ const kernels = {
       "火车",
       "电视或显示器",
     ],
-    scalar: "./swiftbox-scalar.wasm?v=cfd4c2201953",
+    scalar: "./swiftbox-scalar.wasm?v=38ee38a875fe",
     names: [
       "aeroplane",
       "bicycle",
@@ -52,9 +52,9 @@ const kernels = {
     ],
   },
   80: {
-    code: "./swiftbox80.cpp?v=79f5938ce635",
-    cppbytes: 38161,
-    wasm: "./swiftbox80.wasm?v=9d1c57cc774b",
+    code: "./swiftbox80.cpp?v=30a6b21ac6a3",
+    cppbytes: 40777,
+    wasm: "./swiftbox80.wasm?v=14913fece78a",
     labels: [
       "人",
       "自行车",
@@ -137,7 +137,7 @@ const kernels = {
       "吹风机",
       "牙刷",
     ],
-    scalar: "./swiftbox80-scalar.wasm?v=eae88141d696",
+    scalar: "./swiftbox80-scalar.wasm?v=f991a6ed6c35",
   },
 };
 const variants = {
@@ -145,62 +145,87 @@ const variants = {
     title: "标准",
     en: "Standard",
     count: 20,
-    source: 113063,
-    pbytes: 75508,
-    kib: "73.7",
-    params: "./swiftbox.sbx?v=293bed440486",
+    source: 112194,
+    pbytes: 72023,
+    kib: "70.3",
+    params: "./swiftbox.sbx?v=f720ed5b815f",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 27.63% · P 59.3% / R 20.1% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 30.77% · P 53.6% / R 26.1% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 35.03% · P 49.7% / R 32.1% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 38.22% · P 58.7% / R 30.5% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 39.37% · P 57.6% / R 33.2% @ 0.28",
     ],
-    web: "VOC 2007 test · mAP@50 (11 pt) 38.35% · P 69.5% / R 24.2% @ 0.40",
+    web: "VOC 2007 test · mAP@50 (11 pt) 39.61% · P 67.0% / R 28.1% @ 0.40",
   },
   pocket: {
     title: "Pocket",
     en: "Pocket",
     count: 20,
-    source: 98851,
-    pbytes: 61296,
-    kib: "59.9",
-    params: "./pocket.sbx?v=5721169707ea",
+    source: 97002,
+    pbytes: 56831,
+    kib: "55.5",
+    params: "./pocket.sbx?v=72a42282476c",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 27.64% · P 59.6% / R 19.4% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 30.53% · P 55.3% / R 24.6% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 34.67% · P 51.3% / R 30.4% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 37.71% · P 59.3% / R 28.9% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 38.75% · P 57.6% / R 32.5% @ 0.28",
     ],
   },
   nano: {
     title: "Nano",
     en: "Nano",
     count: 20,
-    source: 67309,
-    pbytes: 29754,
-    kib: "29.1",
-    params: "./nano.sbx?v=d6283af1f14e",
+    source: 67505,
+    pbytes: 27334,
+    kib: "26.7",
+    params: "./nano.sbx?v=2abeef8cf0ef",
     metric: [
       "VOC 2007 test · mAP@50 (11 pt) 22.13% · P 55.6% / R 14.6% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 24.10% · P 52.2% / R 17.8% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 27.45% · P 50.2% / R 22.7% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 28.77% · P 51.4% / R 22.3% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 30.05% · P 52.4% / R 24.1% @ 0.28",
     ],
   },
   coco80: {
     title: "扩展实验版",
     en: "Experimental",
     count: 80,
-    source: 167201,
-    pbytes: 129040,
-    kib: "126.0",
-    params: "./coco80.sbx?v=9b0bda5f73d5",
+    source: 161653,
+    pbytes: 120876,
+    kib: "118.0",
+    params: "./coco80.sbx?v=a7d74e8425ef",
     metric: [
       "COCO val2017 · AP50 6.78% · P 55.8% / R 4.7% @ 0.28",
       "COCO val2017 · AP50 8.32% · P 52.5% / R 6.2% @ 0.28",
       "COCO val2017 · AP50 10.04% · P 53.0% / R 7.9% @ 0.28",
-      "COCO val2017 · AP50 11.46% · P 57.5% / R 7.5% @ 0.28",
+      "COCO val2017 · AP50 11.48% · P 52.9% / R 9.8% @ 0.28",
     ],
+  },
+  pin: {
+    title: "Pin",
+    en: "Pin",
+    count: 20,
+    compact: true,
+    fixed: 512,
+    height: 512,
+    slots: 1,
+    pbytes: 20,
+    cbytes: 249,
+    wbytes: 373,
+    wasm: "./pin.wasm?v=ee840689d5e5",
+    code: "./pin.c?v=e10ffacd6478",
+    metric: [
+      "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 3.2% / R 0.8% @ 0.60",
+      "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 3.2% / R 0.8% @ 0.60",
+      "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 3.2% / R 0.8% @ 0.60",
+      "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 3.2% / R 0.8% @ 0.60",
+    ],
+    asm: "./pin.S?v=d6ebbad709ce",
+    abytes: 1067,
+    x64: 100,
+    tiny: "./pin.html?v=6014b95d15f1",
+    pageSize: 3881,
   },
   seed: {
     title: "Seed",
@@ -208,6 +233,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: 576,
+    height: 320,
     slots: 1,
     pbytes: 40,
     cbytes: 353,
@@ -220,6 +246,11 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 2.25% · P 4.2% / R 2.4% @ 0.60",
       "VOC 2007 test · mAP@50 (11 pt) 2.25% · P 4.2% / R 2.4% @ 0.60",
     ],
+    asm: "./seed.S?v=7bea8e72ebd2",
+    abytes: 1903,
+    x64: 255,
+    tiny: "./seed.html?v=02619e8a8d37",
+    pageSize: 4093,
   },
   c320: {
     title: "C 568",
@@ -227,6 +258,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: 568,
+    height: 320,
     slots: 1,
     pbytes: 60,
     cbytes: 733,
@@ -246,6 +278,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: null,
+    height: 320,
     slots: 1,
     pbytes: 60,
     cbytes: 824,
@@ -265,6 +298,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: 576,
+    height: 320,
     slots: 1,
     pbytes: 240,
     cbytes: 1013,
@@ -284,6 +318,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: 576,
+    height: 320,
     slots: 1,
     pbytes: 808,
     cbytes: 1804,
@@ -303,6 +338,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: null,
+    height: 320,
     slots: 1,
     pbytes: 942,
     cbytes: 2640,
@@ -322,6 +358,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: null,
+    height: 320,
     slots: 1,
     pbytes: 1802,
     cbytes: 3531,
@@ -341,6 +378,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: 576,
+    height: 320,
     slots: 3,
     pbytes: 1362,
     cbytes: 3612,
@@ -360,6 +398,7 @@ const variants = {
     count: 20,
     compact: true,
     fixed: 576,
+    height: 320,
     slots: 3,
     pbytes: 2862,
     cbytes: 5120,
@@ -372,6 +411,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 17.36% · P 31.4% / R 14.5% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 17.36% · P 31.4% / R 14.5% @ 0.28",
     ],
+    tiny: "./weave.html?v=5610c59ced5c",
+    pageSize: 11366,
   },
 };
 const sample = "./cyclist.webp?v=1c88aae40c80";
@@ -383,7 +424,7 @@ async function startEngine(bytes, model) {
     wasm = (await WebAssembly.instantiate(bytes, {})).instance.exports;
     const base = wasm.memory.buffer.byteLength;
     const call = (rgba, w, h, mode, overlap, threshold) => {
-      if (w < 1 || h < 1 || w > 8192 || h > 8192 || rgba.length !== 4 * w * h || (model.fixed && (w !== model.fixed || h !== 320)))
+      if (w < 1 || h < 1 || w > 4096 || h > 4096 || rgba.length !== 4 * w * h || (model.fixed && (w !== model.fixed || h !== model.height)))
         throw new Error("Unsupported image dimensions");
       const output = base + rgba.length;
       const slots = 20 * model.slots;
@@ -605,8 +646,9 @@ function showBytes(v) {
   const w = engine.codeBytes,
     p = engine.paramBytes;
   byId("footprint").hidden = false;
-  byId("sizeLabel").textContent = compact ? t("内嵌参数表", "Model data") : t("模型参数", "Model size");
-  byId("modelSize").textContent = compact ? size(v.pbytes) : kib(p);
+  byId("sizeLabel").textContent = v.x64 ? t("x86-64 含参数", "x86-64 + data") : compact ? t("内嵌参数表", "Data table") : t("模型大小", "Model size");
+  byId("modelSize").textContent = compact ? size(v.x64 || v.pbytes) : kib(p);
+  byId("modelSize").title = size(v.x64 || v.pbytes);
   byId("sourceLabel").textContent = compact ? t("C 源码含参数", "C + data") : t("C++ 源码含参数", "C++ + model");
   byId("sourceSize").textContent = compact ? size(v.cbytes) : kib(v.source);
   byId("sourceSize").title = size(compact ? v.cbytes : v.source);
@@ -627,9 +669,11 @@ function showBytes(v) {
   byId("engineLabel").textContent = compact ? t("Wasm 含参数", "Wasm + data") : t("Wasm 含参数", "Wasm + model");
   byId("engineSize").textContent = compact ? size(w) : kib(w + p);
   byId("engineSize").title = size(w + p);
-  byId("byteDetails").textContent = compact
-    ? t("参数已内嵌 · 无外部导入", "Embedded data · Zero imports")
-    : size(w) + t(" 程序 + ", " code + ") + size(p) + t(" 参数", " data");
+  byId("byteDetails").textContent = v.x64
+    ? t("浏览器使用 Wasm · 内嵌表 ", "Browser runs Wasm · Table ") + size(v.pbytes)
+    : compact
+      ? t("参数已内嵌 · 无外部导入", "Embedded data · Zero imports")
+      : size(w) + t(" 程序 + ", " code + ") + size(p) + t(" 参数", " data");
   byId("measure").textContent =
     (compact
       ? t("C 文件和 Wasm 是同一算法的两种形式，大小分别计算。", "C and Wasm are two representations of one detector, measured separately.")
@@ -643,10 +687,25 @@ function showBytes(v) {
       " Sizes are file bytes, excluding the page, image decoding, UI and browser runtime. 1 KiB equals 1,024 B."
     );
   const link = byId("quick");
-  link.hidden = !variants.seed;
+  link.hidden = !variants.pin;
   link.disabled = state.loading && !engine;
-  if (variants.seed)
-    link.textContent = compact ? t("返回标准版 →", "Try Standard →") : t("试试 ", "Try ") + size(variants.seed.cbytes) + t(" 源码版 →", " C →");
+  if (variants.pin)
+    link.textContent = compact
+      ? t("返回标准版 →", "Try Standard →")
+      : t("试试 Pin · ", "Try Pin · ") + size(variants.pin.cbytes) + t(" C 源码 →", " C →");
+  if (variants.pin?.tiny && variants.seed?.tiny && variants.weave?.tiny) {
+    byId("tinyPages").hidden = false;
+    byId("tinyTitle").textContent = remote
+      ? t("极简相机 · 整页大小", "Mini camera · Full page size")
+      : t("下载极简相机 · 整页大小", "Download mini camera · Full page size");
+    for (const key of ["pin", "seed", "weave"]) {
+      const m = variants[key],
+        a = byId(key + "Page");
+      a.href = remote ? m.tiny : "data:application/octet-stream;base64," + m.tiny;
+      if (!remote) a.download = key + ".html";
+      a.textContent = m.en + " · " + size(m.pageSize) + (remote ? " ↗" : " ↓");
+    }
+  }
 }
 function labels() {
   document.documentElement.lang = en ? "en" : "zh-CN";
@@ -687,6 +746,14 @@ function labels() {
     byId("compact").hidden = !v.compact;
     byId("presetControls").hidden = !!v.compact;
     if (v.compact) {
+      byId("asmLine").hidden = !v.asm;
+      if (v.asm) {
+        const a = byId("downloadAsm");
+        a.href = remote ? v.asm : "data:application/octet-stream;base64," + v.asm;
+        a.download = modelName + ".S";
+        a.textContent = t("汇编源码", "Assembly") + " · " + v.abytes + " B";
+        byId("nativeBytes").textContent = ".text · " + v.x64 + " B";
+      }
       byId("compactNote").textContent =
         v.slots === 3
           ? t(
@@ -716,15 +783,20 @@ function labels() {
     if (v.compact)
       byId("method").textContent =
         t(
-          "C 源文件包含特征提取、分类参数和框解码，编译出的 WebAssembly 没有外部函数导入。大小不含网页、媒体解码和显示。",
-          "Each C source includes feature extraction, classifier parameters and box decoding. The Wasm module has zero imports. Sizes exclude the interface, media decoding and display."
-        ) +
-        (v.fixed
-          ? t(
-              " 浏览器将画面缩放为 " + v.fixed + " × 320 RGBA 后输入程序。",
-              " The browser resizes each frame to " + v.fixed + " × 320 RGBA for this version."
-            )
-          : "");
+          "C 源文件包含特征提取、分类参数和框解码，编译出的 WebAssembly 没有外部函数导入。",
+          "Each C source includes feature extraction, classifier parameters and box decoding. The Wasm module has zero imports."
+        ) + (v.fixed ? t(" 浏览器将画面缩放为 ", " The browser resizes each frame to ") + v.fixed + " × " + v.height + t(" RGBA。", " RGBA.") : "");
+    if (v.x64) {
+      byId("measure").textContent += t(
+        " x86-64 大小只计算含全部参数的机器码段，不含 ELF 容器。手机浏览器实际运行 Wasm。",
+        " x86-64 size counts the complete machine-code section and parameters, excluding the ELF container. Mobile browsers run the Wasm version."
+      );
+      if (modelName === "pin")
+        byId("method").textContent += t(
+          " Pin 为每类比较两个区域的颜色，按明暗方向在两个框中选一个。仅适合研究压缩，容易误报和漏检。",
+          " Pin compares two color regions per class. The sign of the difference selects one of two boxes. It is a compression experiment with frequent misses and false alarms."
+        );
+    }
     byId("scores").textContent = v.metric
       ? (v.compact ? t("C 和 Wasm 实测，", "C and Wasm, ") : t("原生 CPU 版实测，", "Native CPU evaluation, ")) + v.metric[state.mode]
       : t("实验版本", "Experimental build");
@@ -809,7 +881,7 @@ async function switchModel(id) {
   control();
   try {
     const [wasm, params] = m.compact
-      ? [await bytes(m.wasm), { compact: true, names: k.names, fixed: m.fixed, slots: m.slots }]
+      ? [await bytes(m.wasm), { compact: true, names: k.names, fixed: m.fixed, height: m.height, slots: m.slots }]
       : await Promise.all([bytes(k.wasm), bytes(m.params)]);
     let runtime = wasm;
     if (!m.compact && k.scalar && !WebAssembly.validate(wasm)) runtime = await bytes(k.scalar);
@@ -826,14 +898,12 @@ async function switchModel(id) {
     modelName = id;
     variant.value = id;
     if (!state.manualThreshold) {
-      state.cut = id === "c320" || id === "byte" || id === "seed" ? 0.6 : id === "swiftbox" ? 0.4 : 0.28;
+      state.cut = id === "c320" || id === "byte" || id === "seed" || id === "pin" ? 0.6 : id === "swiftbox" ? 0.4 : 0.28;
       byId("cut").value = Math.round(state.cut * 100);
       byId("val").textContent = state.cut.toFixed(2);
     }
     if (prev) prev.close();
-    state.ready = false;
-    state.boxes = state.active = [];
-    state.hover = -1;
+    clearResults();
     labels();
     error();
     if (state.width) {
@@ -847,7 +917,7 @@ async function switchModel(id) {
 }
 byId("quick").onclick = () => {
   if (state.loading) return;
-  variant.value = variants[modelName]?.compact ? "swiftbox" : "seed";
+  variant.value = variants[modelName]?.compact ? "swiftbox" : "pin";
   variant.dispatchEvent(new Event("change"));
 };
 variant.onchange = async () => {
@@ -885,27 +955,31 @@ function stop() {
   state.kind = state.width ? "image" : "idle";
   control();
 }
+function clearResults() {
+  state.ready = false;
+  state.active = state.boxes = [];
+  state.hover = -1;
+  state.rasters = [];
+  updateRaster();
+  byId("count").textContent = byId("ms").textContent = "—";
+  byId("items").replaceChildren();
+  byId("blank").hidden = true;
+  byId("save").disabled = byId("json").disabled = true;
+}
 function setSize(w, h, name) {
   const maxSide = state.kind === "image" ? 1600 : 720;
   // If a long phone video needs more than the ordinary preview budget,
   // preserve its short edge. Only exceptionally long panoramas hit 4096.
   const f = Math.min(1, 4096 / Math.max(w, h), Math.max(320 / Math.min(w, h), maxSide / Math.max(w, h)));
-  state.rasters = [];
-  updateRaster();
   state.width = w;
   state.height = h;
-  state.ready = false;
-  state.active = state.boxes = [];
-  state.hover = -1;
+  clearResults();
   canvas.width = source.width = Math.max(1, Math.round(w * f));
   canvas.height = source.height = Math.max(1, Math.round(h * f));
   state.still = false;
   state.title = name;
   byId("name").textContent = title();
   byId("dims").textContent = w + " × " + h;
-  byId("count").textContent = byId("ms").textContent = "—";
-  byId("items").replaceChildren();
-  byId("blank").hidden = true;
   control();
 }
 function scaleBox(b) {
@@ -1042,12 +1116,13 @@ async function infer(force = true) {
   if (!state.ready) control();
   try {
     const fixed = variants[modelName].fixed;
-    if (fixed) {
-      if (fixedCanvas.width !== fixed) fixedCanvas.width = fixed;
-      fixedCtx.drawImage(source, 0, 0, fixed, 320);
-    }
     const fw = fixed || w,
-      fh = fixed ? 320 : h;
+      fh = fixed ? variants[modelName].height : h;
+    if (fixed) {
+      if (fixedCanvas.width !== fw) fixedCanvas.width = fw;
+      if (fixedCanvas.height !== fh) fixedCanvas.height = fh;
+      fixedCtx.drawImage(source, 0, 0, fw, fh);
+    }
     const data = (fixed ? fixedCtx : sourceCtx).getImageData(0, 0, fw, fh).data;
     const ans = await active.detect(data, fw, fh, mode);
     if (fixed)
@@ -1173,8 +1248,7 @@ function mode(n) {
   document.querySelectorAll("[data-mode]").forEach((b) => b.setAttribute("aria-pressed", String(Number(b.dataset.mode) === n)));
   if (modelName) labels();
   if (state.width) {
-    state.ready = false;
-    state.active = state.boxes = [];
+    clearResults();
     paint();
     infer();
   }
@@ -1234,8 +1308,7 @@ function freeze() {
     byId("name").textContent = title();
   }
   if (state.width) {
-    state.ready = false;
-    state.active = state.boxes = [];
+    clearResults();
     paint();
     infer();
   }
