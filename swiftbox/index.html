@@ -13,7 +13,7 @@
       content="SwiftBox 是在手机和电脑浏览器里本地运行的紧凑目标检测器，无神经网络。Try fast, private object detection with your camera, photos and videos."
     />
     <title>SwiftBox · 本地目标检测 | SOARLAB</title>
-    <link rel="stylesheet" href="./theme.css?v=9443db6e58f5" />
+    <link rel="stylesheet" href="./theme.css?v=78e328aa75e8" />
     <link rel="preload" as="image" href="./cyclist.webp?v=1c88aae40c80" />
     <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
   </head>
@@ -47,6 +47,7 @@
       </header>
       <section id="footprint" hidden>
         <div class="bytes"><small id="sizeLabel"></small><strong id="modelSize"></strong></div>
+        <div class="bytes"><small id="sourceLabel"></small><strong id="sourceSize"></strong></div>
         <div class="bytes"><small id="engineLabel"></small><strong id="engineSize"></strong></div>
         <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
       </section>
@@ -112,8 +113,10 @@
               <div class="modes" role="group" aria-label="模式 / Mode">
                 <button data-mode="0" aria-pressed="false" data-en="Fast">快速</button
                 ><button data-mode="1" aria-pressed="false" data-en="Balanced">均衡</button
-                ><button data-mode="2" aria-pressed="true" data-en="Detail">精细</button>
+                ><button data-mode="2" aria-pressed="false" data-en="Detail">精细</button
+                ><button data-mode="3" aria-pressed="true" data-en="Max">高精度</button>
               </div>
+              <p class="muted" id="modeNote"></p>
             </div>
             <div id="rasterLine" class="line muted"><span data-en="Analysis size">检测尺寸</span><span id="raster">—</span></div>
             <div class="line"><label for="cut" data-en="Minimum score">最低得分</label><output id="val" for="cut">0.40</output></div>
@@ -133,9 +136,11 @@
         </aside>
       </div>
       <details id="about">
-        <summary id="categoryCount">类别与检测原理</summary>
+        <summary id="categoryCount" data-en="Categories and method">类别与检测原理</summary>
         <p id="classes"></p>
+        <div id="sourceFiles"><a id="getSource"></a><a id="getModel"></a></div>
         <p id="method"></p>
+        <p id="allRasters"></p>
         <p id="measure"></p>
         <p id="scores"></p>
         <p id="limits"></p>
@@ -152,6 +157,6 @@
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=2b4258b68381" defer></script>
+    <script src="./app.js?v=d6863128a463" defer></script>
   </body>
 </html>
