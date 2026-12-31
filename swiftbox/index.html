@@ -13,7 +13,7 @@
       content="SwiftBox 是在手机和电脑浏览器里本地运行的紧凑目标检测器，无神经网络。Try fast, private object detection with your camera, photos and videos."
     />
     <title>SwiftBox · 本地目标检测 | SOARLAB</title>
-    <link rel="stylesheet" href="./theme.css?v=827545f75103" />
+    <link rel="stylesheet" href="./theme.css?v=89f79c1d341e" />
     <link rel="preload" as="image" href="./cyclist.webp?v=1c88aae40c80" />
     <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
   </head>
@@ -50,6 +50,19 @@
         <div class="bytes"><small id="sourceLabel"></small><strong id="sourceSize"></strong></div>
         <div class="bytes"><small id="engineLabel"></small><strong id="engineSize"></strong></div>
         <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
+        <details id="compare" hidden>
+          <summary id="compareTitle"></summary>
+          <div class="columns">
+            <span data-en="Detector">检测器</span><span data-en="Source · B">源码 · B</span><span>Wasm · B</span><span>mAP@50</span>
+          </div>
+          <div id="compareRows"></div>
+          <p
+            data-en="Choose a row to run it. Both sizes include all parameters. Accuracy is native C or C++ on all 4,952 VOC 2007 test images, 11-point AP. Multi-mode detectors use Max. The 80-class detector is evaluated separately on COCO."
+          >
+            点选一行即可试用。两种大小都含全部参数。精度按 C 或 C++ 原生版在 VOC 2007 测试集全部 4,952 张图上的 11 点法计算，多档模型取高精度档。80
+            类版使用 COCO 单独评测。
+          </p>
+        </details>
       </section>
       <p id="error" hidden class="notice" role="alert">
         <span id="message"></span
@@ -148,7 +161,7 @@
       <details id="about">
         <summary id="categoryCount" data-en="Categories and method">类别与检测原理</summary>
         <p id="classes"></p>
-        <div id="sourceFiles"><a id="getSource"></a><a id="getModel"></a></div>
+        <div id="sourceFiles"><a id="getModel"></a><a id="getSource"></a><a id="getWasm"></a></div>
         <p id="method"></p>
         <p id="allRasters"></p>
         <p id="measure"></p>
@@ -167,6 +180,6 @@
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=37bf126f4f75" defer></script>
+    <script src="./app.js?v=b89db86a8488" defer></script>
   </body>
 </html>
