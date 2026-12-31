@@ -13,7 +13,7 @@
       content="SwiftBox 是在手机和电脑浏览器里本地运行的紧凑目标检测器，无神经网络。Try fast, private object detection with your camera, photos and videos."
     />
     <title>SwiftBox · 本地目标检测 | SOARLAB</title>
-    <link rel="stylesheet" href="./theme.css?v=3b8b525fdc64" />
+    <link rel="stylesheet" href="./theme.css?v=9443db6e58f5" />
     <link rel="preload" as="image" href="./cyclist.webp?v=1c88aae40c80" />
     <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
   </head>
@@ -45,6 +45,11 @@
           /></label>
         </div>
       </header>
+      <section id="footprint" hidden>
+        <div class="bytes"><small id="sizeLabel"></small><strong id="modelSize"></strong></div>
+        <div class="bytes"><small id="engineLabel"></small><strong id="engineSize"></strong></div>
+        <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
+      </section>
       <p id="error" hidden class="notice" role="alert">
         <span id="message"></span
         ><label id="cameraFallback" hidden
@@ -94,17 +99,25 @@
             <div class="picker">
               <div class="line"><label for="variant" data-en="Model">检测模型</label><span id="weight"></span></div>
               <select id="variant" disabled></select>
-              <p id="experimental" hidden data-en="More categories, lower recall. Try Detail or lower the score threshold.">
-                扩展版类别更多，但漏检较多。可尝试精细档，或降低最低得分。
+              <p id="experimental" hidden data-en="More categories, lower recall. Lower the score threshold for more candidates.">
+                扩展版类别更多，但漏检较多。调低最低得分可查看更多候选框。
               </p>
+              <div id="compact" hidden>
+                <p id="compactNote"></p>
+                <div class="line"><a id="downloadCode"></a><a id="downloadWasm"></a></div>
+              </div>
             </div>
-            <label data-en="Mode">运行模式</label>
-            <div class="modes" role="group" aria-label="模式 / Mode">
-              <button data-mode="0" data-en="Fast">快速</button><button data-mode="1" aria-pressed="true" data-en="Balanced">均衡</button
-              ><button data-mode="2" data-en="Detail">精细</button>
+            <div id="presetControls">
+              <label data-en="Mode">运行模式</label>
+              <div class="modes" role="group" aria-label="模式 / Mode">
+                <button data-mode="0" aria-pressed="false" data-en="Fast">快速</button
+                ><button data-mode="1" aria-pressed="false" data-en="Balanced">均衡</button
+                ><button data-mode="2" aria-pressed="true" data-en="Detail">精细</button>
+              </div>
             </div>
-            <div class="line"><label for="cut" data-en="Minimum score">最低得分</label><output id="val" for="cut">0.28</output></div>
-            <input type="range" id="cut" min="5" max="90" value="28" step="1" />
+            <div id="rasterLine" class="line muted"><span data-en="Analysis size">检测尺寸</span><span id="raster">—</span></div>
+            <div class="line"><label for="cut" data-en="Minimum score">最低得分</label><output id="val" for="cut">0.40</output></div>
+            <input type="range" id="cut" min="5" max="90" value="40" step="1" />
             <div class="muted" data-en="Lower it for more boxes. Raise it for fewer false alarms.">调低可看到更多候选框，调高可减少误检。</div>
           </div>
           <div class="list">
@@ -123,6 +136,7 @@
         <summary id="categoryCount">类别与检测原理</summary>
         <p id="classes"></p>
         <p id="method"></p>
+        <p id="measure"></p>
         <p id="scores"></p>
         <p id="limits"></p>
         <p>
@@ -138,6 +152,6 @@
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=2966619766d5" defer></script>
+    <script src="./app.js?v=2b4258b68381" defer></script>
   </body>
 </html>
