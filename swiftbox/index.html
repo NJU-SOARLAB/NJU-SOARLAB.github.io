@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; worker-src blob:; media-src blob:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self'"
+    />
+    <meta name="theme-color" content="#006a5b" />
+    <meta
+      name="description"
+      content="SwiftBox 是在手机和电脑浏览器里本地运行的紧凑目标检测器，无神经网络。Try fast, private object detection with your camera, photos and videos."
+    />
+    <title>SwiftBox · 本地目标检测 | SOARLAB</title>
+    <link rel="stylesheet" href="./theme.css?v=3b8b525fdc64" />
+    <link rel="preload" as="image" href="./cyclist.jpg?v=3f8cd2a18d1c" />
+    <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <h1>
+            <svg viewBox="0 0 36 36" aria-hidden="true">
+              <rect width="36" height="36" rx="10" fill="#006a5b" />
+              <path d="M8 14 V9 H14 M22 9 H28 V14 M28 22 V27 H22 M14 27 H8 V22" stroke="#dbfff5" stroke-width="2.3" fill="none" />
+              <rect x="13" y="14" width="10" height="8" rx="1.5" fill="#7cf6be" /></svg
+            >SwiftBox
+          </h1>
+          <a href="https://www.soar-lab.org/" rel="noreferrer">SOARLAB</a>
+          <button id="language" aria-label="Switch language / 切换语言">EN</button>
+        </div>
+        <div class="actions">
+          <span class="status" id="status" role="status">载入中</span>
+          <button id="cam">
+            <svg class="icon" viewBox="0 0 24 24">
+              <rect x="3" y="6" width="12" height="12" rx="2" />
+              <path d="m15 10 6-3v10l-6-3z" /></svg
+            ><span>打开相机</span>
+          </button>
+          <label class="choose primary"
+            ><svg class="icon" viewBox="0 0 24 24"><path d="M3 15v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3M12 4v11m-5-6 5-5 5 5" /></svg
+            ><span data-en="Photo or video">选图片或视频</span><input id="file" type="file" accept="image/*,video/*"
+          /></label>
+        </div>
+      </header>
+      <p id="error" hidden class="notice" role="alert">
+        <span id="message"></span
+        ><label id="cameraFallback" hidden
+          ><span data-en="Take a photo">直接拍张照</span><input id="capture" type="file" accept="image/*" capture="environment"
+        /></label>
+      </p>
+      <div class="layout">
+        <section>
+          <div class="panel">
+            <div class="line titlebar"><strong id="name">载入示例…</strong><span class="muted" id="dims"></span></div>
+            <div id="stage" class="empty">
+              <canvas id="canvas" width="960" height="604" aria-label="带目标框的检测画面"></canvas
+              ><video id="video" muted playsinline webkit-playsinline></video>
+              <div id="busy" hidden data-en="Detecting">检测中</div>
+            </div>
+            <div class="line" id="media" hidden>
+              <button id="play">暂停</button><button id="flip" hidden data-en="Flip camera">切换镜头</button
+              ><button id="freeze" hidden data-en="Capture">拍照定格</button>
+              <input type="range" id="seek" aria-label="视频位置" min="0" max="1000" value="0" /><span id="time" class="muted"></span
+              ><button id="stop" data-en="Close">关闭</button>
+            </div>
+            <div class="line bar">
+              <label class="toggle"><input type="checkbox" id="overlay" checked /><span data-en="Boxes">显示标注</span></label>
+              <div class="actions">
+                <button id="save" disabled data-en="Save image">保存标注图</button><button id="json" disabled data-en="Export JSON">导出 JSON</button>
+              </div>
+            </div>
+          </div>
+          <div class="tip muted">
+            <span id="privacy"
+              ><svg class="icon" viewBox="0 0 24 24">
+                <rect x="4.5" y="10" width="15" height="11" rx="2" />
+                <path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg
+              ><span data-en="On this device · No uploads">本机处理 · 照片和视频不上传</span></span
+            ><button class="text" id="reset" data-en="Load example">重新载入示例</button>
+          </div>
+        </section>
+        <aside class="panel side">
+          <div class="metrics">
+            <div class="metric"><small data-en="Objects">检出目标</small><b id="count">—</b></div>
+            <div class="metric">
+              <small data-en="Inference">单帧检测</small>
+              <div><b id="ms">—</b> <small>ms</small></div>
+            </div>
+          </div>
+          <div class="settings">
+            <div class="picker">
+              <div class="line"><label for="variant" data-en="Model">检测模型</label><span id="weight"></span></div>
+              <select id="variant" disabled></select>
+              <p id="experimental" hidden data-en="More categories, lower recall. Try Detail or lower the score threshold.">
+                扩展版类别更多，但漏检较多。可尝试精细档，或降低最低得分。
+              </p>
+            </div>
+            <label data-en="Mode">运行模式</label>
+            <div class="modes" role="group" aria-label="模式 / Mode">
+              <button data-mode="0" data-en="Fast">快速</button><button data-mode="1" aria-pressed="true" data-en="Balanced">均衡</button
+              ><button data-mode="2" data-en="Detail">精细</button>
+            </div>
+            <div class="line"><label for="cut" data-en="Minimum score">最低得分</label><output id="val" for="cut">0.28</output></div>
+            <input type="range" id="cut" min="5" max="90" value="28" step="1" />
+            <div class="muted" data-en="Lower it for more boxes. Raise it for fewer false alarms.">调低可看到更多候选框，调高可减少误检。</div>
+          </div>
+          <div class="list">
+            <div class="head">
+              <h2 data-en="Detections">检测结果</h2>
+              <small data-en="By score">按得分排序</small>
+            </div>
+            <ul id="items"></ul>
+            <p id="blank" hidden data-en="No objects above this score. Try moving closer or lowering the threshold.">
+              没有达到当前分数的目标。可尝试靠近物体或调低分数。
+            </p>
+          </div>
+        </aside>
+      </div>
+      <details id="about">
+        <summary id="categoryCount">类别与检测原理</summary>
+        <p id="classes"></p>
+        <p id="method"></p>
+        <p id="scores"></p>
+        <p id="limits"></p>
+        <p>
+          <span data-en="Example photo by Clem Onojeghuo.">示例照片由 Clem Onojeghuo 拍摄。</span>
+          <a href="https://commons.wikimedia.org/wiki/File:Man_riding_bicycle_(Unsplash).jpg" target="_blank" rel="noreferrer"
+            >Wikimedia Commons · CC0</a
+          >
+        </p>
+      </details>
+      <footer>
+        <span>SwiftBox · <span data-en="Object detection without neural networks">无神经网络目标检测</span></span
+        ><a id="home" href="https://www.soar-lab.org/zh/open-source/">SOARLAB ↗</a>
+      </footer>
+      <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
+    </main>
+    <script src="./app.js?v=7baa8dec8daa" defer></script>
+  </body>
+</html>
