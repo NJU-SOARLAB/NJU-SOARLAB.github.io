@@ -57,7 +57,7 @@ translation_url: /open-source/
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">在浏览器中试用</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=pin">196 B 压缩实验</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,593 B 多目标版</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,585 B 多目标版</a>
     </div>
   </article>
 

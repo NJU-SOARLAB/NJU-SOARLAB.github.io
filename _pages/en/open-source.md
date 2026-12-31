@@ -57,7 +57,7 @@ translation_url: /zh/open-source/
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">Try it in your browser</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=pin">196 B C experiment</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,593 B detector</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,585 B detector</a>
     </div>
   </article>
 
