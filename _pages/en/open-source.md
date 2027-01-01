@@ -52,12 +52,12 @@ translation_url: /zh/open-source/
   <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}">
     <p class="soar-open-card__tag">SOARLAB · Browser demo · Computer vision</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox detects a cyclist and a bicycle in a street photo" loading="lazy">
-    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
-    <p>The standard detector uses 35,822 bytes of model data and 61,397 bytes of C++ source including that data. It runs on your phone without neural networks. Max mode combines 18 views. Try C100 for a 100-byte C experiment with limited localization.</p>
+    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">HeurSwiftBox</a></h3>
+    <p>Detect and segment everyday objects on your phone. The standard detector takes 61,397 bytes of C++ with all parameters. Instance masks add 999 bytes of C. Draw a box, correct a mask and export a transparent PNG. Everything runs locally without a neural network.</p>
     <div class="soar-open-card__links">
-      <a href="{{ '/swiftbox/' | relative_url }}">Try it in your browser</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=c100">100 B C experiment</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,585 B detector</a>
+      <a href="{{ '/swiftbox/' | relative_url }}">Object detection</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?task=segment">Instance masks</a>
+      <a href="https://github.com/NJU-SOARLAB/HeurSwiftBox">Source on GitHub</a>
     </div>
   </article>
 

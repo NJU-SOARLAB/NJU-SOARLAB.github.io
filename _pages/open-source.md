@@ -52,12 +52,12 @@ translation_url: /open-source/
   <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}">
     <p class="soar-open-card__tag">SOARLAB · 浏览器演示 · 计算机视觉</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox 在骑行照片中框出人和自行车" loading="lazy">
-    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
-    <p>标准版模型参数 35,822 字节，C++ 源码含参数共 61,397 字节。手机本地运行，无神经网络。默认高精度档综合 18 个视图。另可试用 100 字节的 C100 压缩实验，定位能力有限。</p>
+    <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">HeurSwiftBox</a></h3>
+    <p>在手机浏览器里检测并分割日常物体。标准检测器含参数的 C++ 源码为 61,397 字节，分割只需额外 999 字节 C 源码。可手动画框、修正前景和背景，导出透明 PNG。全程在本机运行，无神经网络。</p>
     <div class="soar-open-card__links">
-      <a href="{{ '/swiftbox/' | relative_url }}">在浏览器中试用</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=c100">100 B 压缩实验</a>
-      <a href="{{ '/swiftbox/' | relative_url }}?model=weave">4,585 B 多目标版</a>
+      <a href="{{ '/swiftbox/' | relative_url }}">目标检测</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?task=segment">实例分割</a>
+      <a href="https://github.com/NJU-SOARLAB/HeurSwiftBox">GitHub 源码</a>
     </div>
   </article>
 

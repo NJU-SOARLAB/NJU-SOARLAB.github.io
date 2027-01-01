@@ -1266,3 +1266,274 @@ html[lang="en"] #stage.over::after {
     padding-left: 4px;
   }
 }
+
+/* Tasks share the image, the detector and the score slider. */
+.titlebar {
+  gap: 12px;
+  padding: 10px 12px;
+}
+.mediaTitle {
+  min-width: 0;
+  text-align: right;
+  display: grid;
+  line-height: 1.35;
+  gap: 3px;
+}
+.mediaTitle strong {
+  max-width: none;
+  font-size: 13px;
+}
+.taskbar {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  flex: none;
+  border-radius: 10px;
+  background: var(--quiet);
+}
+.taskbar button,
+.editbar button {
+  padding: 6px 12px;
+  min-height: 36px;
+  font-size: 13px;
+}
+.taskbar button {
+  background: transparent;
+  border-color: transparent;
+}
+.taskbar button[aria-pressed="true"] {
+  background: var(--paper);
+  border-color: var(--line);
+  color: var(--strong);
+  box-shadow: 0 1px 3px #10251c0c;
+}
+.taskbar button small {
+  font:
+    600 11px ui-monospace,
+    monospace;
+  background: var(--hover);
+  color: var(--strong);
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+#maskCost {
+  flex: 1 0 100%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  padding-top: 7px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+#maskCost b {
+  color: var(--strong);
+}
+#combined {
+  display: grid;
+  width: max-content;
+  max-width: 100%;
+  grid-template-columns: auto auto auto;
+  align-items: baseline;
+  gap: 2px 20px;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+#combined span {
+  white-space: nowrap;
+}
+#maskEngineBytes,
+#totalEngineBytes {
+  color: var(--soft);
+}
+#maskPick {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: inherit;
+}
+#items li:focus-visible {
+  outline: 2px solid var(--strong);
+  outline-offset: -2px;
+}
+#maskTools {
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.editbar {
+  display: flex;
+  gap: 6px;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+.editbar select {
+  flex: 1 1 124px;
+  width: auto;
+  min-width: 0;
+  appearance: auto;
+  font-size: 14px;
+  padding: 5px 8px;
+}
+.editbar button[aria-pressed="true"] {
+  background: var(--hover);
+  color: var(--strong);
+  border-color: var(--strong);
+}
+#drop[aria-pressed="true"] {
+  background: #ffe4dc;
+  color: #8b2f16;
+  border-color: #b55134;
+}
+.maskInfo {
+  font-size: 12px;
+  color: var(--soft);
+  line-height: 1.5;
+  padding: 8px 0 11px;
+}
+#maskTime {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.exports {
+  justify-content: flex-end;
+  gap: 8px;
+}
+.exports button {
+  font-size: 13px;
+  padding: 6px 12px;
+  min-height: 36px;
+}
+#removeBox {
+  margin-right: auto;
+  padding-left: 0;
+  color: var(--soft);
+}
+#maskFiles {
+  display: flex;
+  gap: 4px 18px;
+  flex-wrap: wrap;
+  margin-top: 11px;
+  color: var(--strong);
+  font-weight: 550;
+}
+#stage canvas.draw {
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#stage canvas.pick {
+  cursor: pointer;
+}
+#items li.selected {
+  background: var(--hover);
+  border-radius: 6px;
+  box-shadow: inset 3px 0 var(--strong);
+}
+#stage canvas {
+  -webkit-touch-callout: none;
+}
+#maskTools[hidden],
+#maskCost[hidden],
+#removeBox[hidden] {
+  display: none;
+}
+@media (max-width: 720px) {
+  .titlebar {
+    gap: 6px;
+    padding: 7px 9px;
+  }
+  .taskbar button {
+    min-height: 35px;
+    padding: 5px 8px;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .taskbar button .icon {
+    width: 15px;
+    height: 15px;
+  }
+  .mediaTitle strong,
+  .mediaTitle span {
+    font-size: 11px;
+  }
+  #maskTools {
+    padding: 9px 10px;
+  }
+  .editbar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+  }
+  .editbar select {
+    font-size: 16px;
+    grid-column: 1/-1;
+    min-height: 36px;
+    padding: 2px 6px;
+  }
+  .editbar button,
+  .exports button {
+    padding: 5px 7px;
+    min-height: 37px;
+  }
+  .exports button {
+    flex: 1;
+  }
+  .maskInfo {
+    font-size: 11px;
+    padding: 6px 0 8px;
+  }
+  #maskCost {
+    font-size: 11px;
+    line-height: 1.55;
+    gap: 0 6px;
+    margin-bottom: 3px;
+  }
+  #combined {
+    width: 100%;
+    column-gap: 6px;
+    font-size: clamp(10px, 3.15vw, 12px);
+  }
+  #removeBox {
+    flex: none;
+    font-size: 12px;
+  }
+}
+@media (max-width: 445px) {
+  .brand h1 {
+    font-size: 20px;
+    gap: 8px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .brand svg {
+    width: 28px;
+    height: 28px;
+  }
+  .taskbar .icon {
+    display: none;
+  }
+  .mediaTitle {
+    max-width: 35%;
+  }
+}
+@media (max-width: 365px) {
+  .taskbar button {
+    padding: 4px 7px;
+  }
+  .mediaTitle strong {
+    display: none;
+  }
+  .brand h1 {
+    font-size: 18px;
+  }
+  .brand {
+    gap: 6px;
+  }
+  .brand svg {
+    width: 23px;
+    height: 23px;
+  }
+}
