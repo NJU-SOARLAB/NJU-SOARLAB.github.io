@@ -1030,7 +1030,8 @@ function createMaskEditor() {
     $("maskTools").hidden = !enabled;
     // The Duo header already reports the complete program, including masks.
     $("maskCost").hidden = !enabled || !!variants[modelName]?.bundled;
-    const comparison = modelName === "swiftbox" ? "max" : modelName;
+    const selected = modelName || initial;
+    const comparison = selected === "swiftbox" ? "max" : selected;
     const report =
       (remote ? "./benchmarks/" : "https://www.soar-lab.org/swiftbox/benchmarks/") +
       "?task=" +
