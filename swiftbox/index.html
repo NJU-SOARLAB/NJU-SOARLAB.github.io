@@ -8,12 +8,16 @@
       content="default-src 'none'; worker-src blob:; media-src blob:; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self'"
     />
     <meta name="theme-color" content="#006a5b" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%23006a5b'/%3E%3Cpath d='M8 14V9H14 M22 9H28V14 M28 22V27H22 M14 27H8V22' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E"
+    />
     <meta
       name="description"
       content="HeurSwiftBox 在手机和电脑本地运行目标检测和实例分割。Try compact non-neural object detection and instance segmentation."
     />
     <title>HeurSwiftBox · 本地检测与分割 | SOARLAB</title>
-    <link rel="stylesheet" href="./theme.css?v=3513342ec28b" />
+    <link rel="stylesheet" href="./theme.css?v=d258538b3da4" />
     <link rel="preload" as="image" href="./cyclist.webp?v=1c88aae40c80" />
     <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
   </head>
@@ -52,31 +56,61 @@
           </a>
         </div>
       </header>
-      <section id="footprint" hidden>
-        <div class="bytes"><small id="sizeLabel"></small><strong id="modelSize"></strong></div>
-        <div class="bytes"><small id="sourceLabel"></small><strong id="sourceSize"></strong></div>
-        <div class="bytes"><small id="engineLabel"></small><strong id="engineSize"></strong></div>
-        <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
-        <div id="maskCost" hidden>
-          <div id="combined">
-            <b id="maskPart">SwiftMask</b><span id="maskCodeBytes"></span><span id="maskEngineBytes"></span> <b data-en="Total">检测＋分割</b
-            ><span id="totalCodeBytes"></span><span id="totalEngineBytes"></span>
+      <div id="overview">
+        <section id="footprint" hidden>
+          <div class="bytes"><small id="sizeLabel"></small><strong id="modelSize"></strong></div>
+          <div class="bytes"><small id="sourceLabel"></small><strong id="sourceSize"></strong></div>
+          <div class="bytes"><small id="engineLabel"></small><strong id="engineSize"></strong></div>
+          <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
+          <div id="maskCost" hidden>
+            <div id="combined">
+              <a id="maskPart" href="#code-swiftmask" aria-haspopup="dialog">SwiftMask</a><span id="maskCodeBytes"></span
+              ><span id="maskEngineBytes"></span> <b data-en="Total">检测＋分割</b><span id="totalCodeBytes"></span
+              ><span id="totalEngineBytes"></span>
+            </div>
           </div>
-        </div>
-        <details id="compare" hidden>
-          <summary id="compareTitle"></summary>
-          <div class="columns">
-            <span data-en="Detector">检测器</span><span data-en="Source · B">源码 · B</span><span>Wasm · B</span><span>mAP@50</span>
+          <div class="inspect">
+            <a id="viewSource" class="open-code" href="#code-swiftbox" aria-haspopup="dialog"
+              ><span data-en="View source">查看源码</span><code id="sourceFile"></code
+            ></a>
+            <details id="compare" hidden>
+              <summary id="compareTitle"></summary>
+              <div class="compare-item">
+                <div class="columns">
+                  <span data-en="Model">检测器</span><span data-en="C/C++ B">源码 · B</span><span>Wasm B</span><span>mAP@50</span>
+                </div>
+                <span data-en="Code">源码</span>
+              </div>
+              <div id="compareRows"></div>
+              <p
+                data-en="Choose a row to try it. Both sizes include all parameters. Duo also includes masks. Box accuracy uses native C or C++ on all 4,952 VOC 2007 test images with 11-point AP. Multi-mode detectors use Max. The 80-class detector is evaluated separately on COCO."
+              >
+                点选一行即可试用。两种大小都含全部参数，Duo 还含分割。框精度按 C 或 C++ 原生版在 VOC 2007 测试集全部 4,952 张图上的 11
+                点法计算，多档模型取高精度档。80 类版使用 COCO 单独评测。
+              </p>
+            </details>
           </div>
-          <div id="compareRows"></div>
-          <p
-            data-en="Choose a row to try it. Both sizes include all parameters. Duo also includes masks. Box accuracy uses native C or C++ on all 4,952 VOC 2007 test images with 11-point AP. Multi-mode detectors use Max. The 80-class detector is evaluated separately on COCO."
-          >
-            点选一行即可试用。两种大小都含全部参数，Duo 还含分割。框精度按 C 或 C++ 原生版在 VOC 2007 测试集全部 4,952 张图上的 11
-            点法计算，多档模型取高精度档。80 类版使用 COCO 单独评测。
-          </p>
-        </details>
-      </section>
+        </section>
+        <section id="homePlot" class="frontier" hidden>
+          <div class="front-head">
+            <h2 data-en="Pareto frontier">帕累托前沿</h2>
+            <a
+              id="plotDetails"
+              href="https://www.soar-lab.org/swiftbox/benchmarks/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="View details ↗"
+              >查看详情 ↗</a
+            >
+          </div>
+          <div class="plot-controls">
+            <select id="homeDataset"></select
+            ><select id="homeAxis"></select>
+          </div>
+          <div id="homeChart"></div>
+          <div class="home-pair"><strong id="homeCompare"></strong><span data-en="Tap a point to compare">点选模型进行对比</span></div>
+        </section>
+      </div>
       <p id="error" hidden class="notice" role="alert">
         <span id="message"></span
         ><label id="cameraFallback" hidden
@@ -155,7 +189,10 @@
           </div>
           <div class="settings">
             <div class="picker">
-              <div class="line"><label for="variant" data-en="Model">检测模型</label><span id="weight"></span></div>
+              <div class="line">
+                <label for="variant" data-en="Model">检测模型</label><span id="weight"></span
+                ><a id="modelCode" class="open-code" href="#code-swiftbox" aria-haspopup="dialog" data-en="Source">源码</a>
+              </div>
               <select id="variant" disabled></select>
               <p id="experimental" hidden data-en="More categories, lower recall. Lower the score threshold for more candidates.">
                 扩展版类别更多，但漏检较多。调低最低得分可查看更多候选框。
@@ -235,6 +272,6 @@
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=3808093c727d" defer></script>
+    <script src="./app.js?v=4bb492d5bb42" defer></script>
   </body>
 </html>

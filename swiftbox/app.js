@@ -144,6 +144,7 @@ const kernels = {
 };
 const variants = {
   swiftbox: {
+    filename: "swiftbox.cpp",
     title: "标准",
     en: "Standard",
     count: 20,
@@ -172,8 +173,10 @@ const variants = {
       155, 879, 149, 882, 144, 887, 139, 893, 134, 900, 128, 903, 121, 907, 115, 913, 108, 919, 102, 927, 96, 941, 89, 946, 83, 953, 77,
     ],
     maskAP: ["35.78%", "13.01%"],
+    comparison: "max",
   },
   pocket: {
+    filename: "swiftbox.cpp",
     title: "Pocket",
     en: "Pocket",
     count: 20,
@@ -188,11 +191,13 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 39.81% · P 56.4% / R 35.1% @ 0.28",
     ],
     ap: 39.813,
+    comparison: "pocket",
     webShared: "AP50 14.68% · AP50:95 5.16%",
     web: "VOC 2007 test · mAP@50 (11 pt) 39.89%",
     maskAP: ["30.53%", "11.29%"],
   },
   nano: {
+    filename: "swiftbox.cpp",
     title: "Nano",
     en: "Nano",
     count: 20,
@@ -207,11 +212,13 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 36.12% · P 55.1% / R 30.9% @ 0.28",
     ],
     ap: 36.1176,
+    comparison: "nano",
     webShared: "AP50 13.04% · AP50:95 4.65%",
     web: "VOC 2007 test · mAP@50 (11 pt) 35.97%",
     maskAP: ["28.20%", "10.00%"],
   },
   coco80: {
+    filename: "swiftbox80.cpp",
     title: "扩展实验版",
     en: "Experimental",
     count: 80,
@@ -228,9 +235,11 @@ const variants = {
     shared: "AP50 17.07% · AP50:95 6.27%",
     webShared: "AP50 16.95% · AP50:95 6.26%",
     web: "COCO val2017 · AP50 13.39% · AP50:95 5.38% · P 54.6% / R 11.7% @ 0.28",
+    comparison: "coco80",
     maskAP: ["27.41%", "13.47%"],
   },
   s10: {
+    filename: "s10.c",
     title: "S10",
     en: "S10",
     count: 20,
@@ -260,13 +269,15 @@ const variants = {
     ],
     work: 4194304,
     scalar: "./s10-scalar.wasm?v=afbaa62c2ff2",
-    tiny: "./s10.html?v=711b65e8c096",
-    pageSize: 16419,
+    tiny: "./s10.html?v=168a7a3b0f68",
+    pageSize: 16548,
     ap: 26.2482,
     maskAP: ["20.60%", "7.43%"],
     webShared: "AP50 9.75% · AP50:95 3.87%",
+    comparison: "s10",
   },
   duo: {
+    filename: "duomask.c",
     title: "Duo",
     en: "Duo",
     count: 20,
@@ -297,13 +308,15 @@ const variants = {
     work: 4194304,
     scalar: "./duomask-scalar.wasm?v=31800b9edd9e",
     bundled: true,
-    tiny: "./duo.html?v=81636b7c001c",
-    pageSize: 16996,
+    tiny: "./duo.html?v=7e57a615abf5",
+    pageSize: 17125,
     ap: 24.2158,
     maskAP: ["18.06%", "6.21%"],
     webShared: "AP50 8.46% · AP50:95 3.25%",
+    comparison: "duo",
   },
   c100: {
+    filename: "c100.c",
     title: "C100",
     en: "C100",
     count: 20,
@@ -326,13 +339,15 @@ const variants = {
     measured: "1.27%",
     shuffled: "1.37%",
     repeats: 1000,
-    tiny: "./c100.html?v=09501d63b1d5",
-    pageSize: 3873,
+    tiny: "./c100.html?v=b2df4976bad9",
+    pageSize: 3998,
     ap: 1.2661,
+    comparison: "c100",
     webShared: "AP50 0.26% · AP50:95 0.06%",
     maskAP: ["1.69%", "0.09%"],
   },
   pin: {
+    filename: "pin.c",
     title: "Pin",
     en: "Pin",
     count: 20,
@@ -356,13 +371,15 @@ const variants = {
     abytes: 1067,
     native: "./pin-x64.bin?v=6fde3146fac3",
     x64: 100,
-    tiny: "./pin.html?v=4fc4ca0da947",
-    pageSize: 3921,
+    tiny: "./pin.html?v=4b3b092b275b",
+    pageSize: 4050,
     ap: 2.2204,
+    comparison: "pin",
     webShared: "AP50 0.24% · AP50:95 0.07%",
     maskAP: ["1.72%", "0.14%"],
   },
   seed: {
+    filename: "seed.c",
     title: "Seed",
     en: "Seed",
     count: 20,
@@ -386,13 +403,15 @@ const variants = {
     abytes: 1903,
     native: "./seed-x64.bin?v=2ed84670c36e",
     x64: 255,
-    tiny: "./seed.html?v=985811d1c5ef",
-    pageSize: 4124,
+    tiny: "./seed.html?v=eba8d1574f55",
+    pageSize: 4255,
     ap: 2.2453,
+    comparison: "seed",
     webShared: "AP50 0.45% · AP50:95 0.15%",
     maskAP: ["1.95%", "0.21%"],
   },
   c320: {
+    filename: "c320.c",
     title: "C 568",
     en: "C 568",
     count: 20,
@@ -413,10 +432,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 6.1% / R 2.3% @ 0.60",
     ],
     ap: 2.2196,
+    comparison: "c320",
     webShared: "AP50 0.49% · AP50:95 0.12%",
     maskAP: ["2.45%", "0.19%"],
   },
   byte: {
+    filename: "byte.c",
     title: "Byte",
     en: "Byte",
     count: 20,
@@ -437,10 +458,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 2.81% · P 5.0% / R 3.1% @ 0.60",
     ],
     ap: 2.8136,
+    comparison: "byte",
     webShared: "AP50 0.54% · AP50:95 0.12%",
     maskAP: ["2.28%", "0.20%"],
   },
   grain: {
+    filename: "grain.c",
     title: "Grain",
     en: "Grain",
     count: 20,
@@ -461,10 +484,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 3.66% · P 13.4% / R 3.3% @ 0.28",
     ],
     ap: 3.661,
+    comparison: "grain",
     webShared: "AP50 0.59% · AP50:95 0.16%",
     maskAP: ["3.36%", "0.27%"],
   },
   fold: {
+    filename: "fold.c",
     title: "Fold",
     en: "Fold",
     count: 20,
@@ -485,10 +510,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 10.94% · P 24.5% / R 8.5% @ 0.28",
     ],
     ap: 10.9351,
+    comparison: "fold",
     webShared: "AP50 1.52% · AP50:95 0.50%",
     maskAP: ["8.31%", "0.97%"],
   },
   trit: {
+    filename: "trit.c",
     title: "Trit",
     en: "Trit",
     count: 20,
@@ -509,10 +536,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 7.23% · P 19.6% / R 7.2% @ 0.28",
     ],
     ap: 7.2341,
+    comparison: "trit",
     webShared: "AP50 1.09% · AP50:95 0.36%",
     maskAP: ["5.54%", "0.83%"],
   },
   lite: {
+    filename: "lite.c",
     title: "Lite",
     en: "Lite",
     count: 20,
@@ -533,10 +562,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 8.62% · P 20.7% / R 8.3% @ 0.28",
     ],
     ap: 8.6186,
+    comparison: "lite",
     webShared: "AP50 1.14% · AP50:95 0.38%",
     maskAP: ["7.09%", "0.95%"],
   },
   sweep: {
+    filename: "sweep.c",
     title: "Sweep",
     en: "Sweep",
     count: 20,
@@ -557,10 +588,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 17.61% · P 34.7% / R 14.1% @ 0.28",
     ],
     ap: 17.6098,
+    comparison: "sweep",
     webShared: "AP50 3.59% · AP50:95 1.18%",
     maskAP: ["13.31%", "2.78%"],
   },
   weave: {
+    filename: "weave.c",
     title: "Weave",
     en: "Weave",
     count: 20,
@@ -580,11 +613,12 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 21.40% · P 38.6% / R 16.0% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 21.40% · P 38.6% / R 16.0% @ 0.28",
     ],
-    tiny: "./weave.html?v=0eb9c90b2b10",
-    pageSize: 11025,
+    tiny: "./weave.html?v=bc4f732cef7d",
+    pageSize: 11158,
     ap: 21.4003,
     maskAP: ["13.98%", "4.14%"],
     webShared: "AP50 5.15% · AP50:95 1.77%",
+    comparison: "weave",
   },
 };
 const sample = "./cyclist.webp?v=1c88aae40c80";
@@ -616,6 +650,149 @@ const maskProgram = {
     "train",
     "tvmonitor",
   ],
+};
+const overview = {
+  max: {
+    name: "Max",
+    family: "swift",
+    box: { size: 72824, cpu: 758.1649105, web: 625.2500001192, voc07: 0.4473515631, coco: 0.0717896621 },
+    mask: { size: 74336, cpu: 773.7616675, web: 638.0000001192, voc07: 0.3578307728, coco: 0.0516078377, ade: 0.1342184912 },
+  },
+  duo: {
+    name: "Duo",
+    family: "swift",
+    box: { size: 9730, cpu: 92.3540015, web: 87.1999999285, voc07: 0.2421584431, coco: 0.0324737328 },
+    mask: { size: 9730, cpu: 109.47098, web: 98.3500000238, voc07: 0.1805995597, coco: 0.0257209635, ade: 0.0709164246 },
+  },
+  s10: {
+    name: "S10",
+    family: "swift",
+    box: { size: 9789, cpu: 95.707238, web: 88.5500000715, voc07: 0.2624818453, coco: 0.0387363295 },
+    mask: { size: 11301, cpu: 107.3568485, web: 101.5999999046, voc07: 0.2059901022, coco: 0.030523298, ade: 0.079247564 },
+  },
+  weave: {
+    name: "Weave",
+    family: "swift",
+    box: { size: 5705, cpu: 20.5124425, web: 18.0, voc07: 0.2140026038, coco: 0.0177306334 },
+    mask: { size: 7217, cpu: 32.218825, web: 30.8999999762, voc07: 0.1397943754, coco: 0.0161308616, ade: 0.0577167066 },
+  },
+  sweep: {
+    name: "Sweep",
+    family: "swift",
+    box: { size: 4551, cpu: 15.91515, web: 12.8999998569, voc07: 0.1760976168, coco: 0.0118177999 },
+    mask: { size: 6063, cpu: 29.618937, web: 25.5, voc07: 0.1330961196, coco: 0.0105087828, ade: 0.0430538267 },
+  },
+  lite: {
+    name: "Lite",
+    family: "swift",
+    box: { size: 4553, cpu: 7.7594505, web: 6.5999999046, voc07: 0.0861856551, coco: 0.0038041735 },
+    mask: { size: 6065, cpu: 25.2676705, web: 23.8999998569, voc07: 0.0709267608, coco: 0.0034569517, ade: 0.0154431082 },
+  },
+  trit: {
+    name: "Trit",
+    family: "swift",
+    box: { size: 3693, cpu: 7.491306, web: 6.7000000477, voc07: 0.0723410631, coco: 0.003616476 },
+    mask: { size: 5205, cpu: 23.017052, web: 22.2999999523, voc07: 0.0553883327, coco: 0.0028897761, ade: 0.0156182983 },
+  },
+  fold: {
+    name: "Fold",
+    family: "swift",
+    box: { size: 2106, cpu: 2.355163, web: 3.2000000477, voc07: 0.109351104, coco: 0.0050033375 },
+    mask: { size: 3618, cpu: 17.653373, web: 18.4000000954, voc07: 0.0830552584, coco: 0.0033309107, ade: 0.015589184 },
+  },
+  grain: {
+    name: "Grain",
+    family: "swift",
+    box: { size: 1309, cpu: 2.1112075, web: 2.5, voc07: 0.0366103623, coco: 0.0015610059 },
+    mask: { size: 2821, cpu: 20.7195295, web: 20.7500001192, voc07: 0.0335907661, coco: 0.0010273203, ade: 0.0094969798 },
+  },
+  byte: {
+    name: "Byte",
+    family: "swift",
+    box: { size: 1053, cpu: 1.564679, web: 2.1000001431, voc07: 0.0281364377, coco: 0.0012355151 },
+    mask: { size: 2565, cpu: 19.077179, web: 19.25, voc07: 0.0227655091, coco: 0.0005297302, ade: 0.0069368049 },
+  },
+  c320: {
+    name: "C 568",
+    family: "swift",
+    box: { size: 952, cpu: 1.7600175, web: 2.7000000477, voc07: 0.0221955658, coco: 0.0011607106 },
+    mask: { size: 2464, cpu: 19.6738635, web: 19.6999999285, voc07: 0.0245246442, coco: 0.0005469116, ade: 0.0069642873 },
+  },
+  seed: {
+    name: "Seed",
+    family: "swift",
+    box: { size: 532, cpu: 1.203633, web: 1.7000000477, voc07: 0.0224531966, coco: 0.0014912535 },
+    mask: { size: 2044, cpu: 17.188836, web: 17.75, voc07: 0.0194509938, coco: 0.0005781773, ade: 0.0061562178 },
+  },
+  pin: {
+    name: "Pin",
+    family: "swift",
+    box: { size: 319, cpu: 1.849697, web: 2.8500000238, voc07: 0.022204051, coco: 0.0007324946 },
+    mask: { size: 1831, cpu: 20.2412345, web: 20.4499999285, voc07: 0.017213833, coco: 0.0003350848, ade: 0.0060813211 },
+  },
+  c100: {
+    name: "C100",
+    family: "swift",
+    box: { size: 167, cpu: 0.617827, web: 1.2000000477, voc07: 0.0126610633, coco: 0.0005920342 },
+    mask: { size: 1679, cpu: 16.1150635, web: 16.3000000715, voc07: 0.0169466245, coco: 0.0002578853, ade: 0.0062356904 },
+  },
+  nano: {
+    name: "Nano",
+    family: "swift",
+    box: { size: 55101, cpu: 651.0495705, web: 492.5, voc07: 0.3596599397, coco: 0.0464831848 },
+    mask: { size: 56613, cpu: 649.1474315, web: 501.1000000238, voc07: 0.2820160362, coco: 0.0366111294, ade: 0.1119384983 },
+  },
+  pocket: {
+    name: "Pocket",
+    family: "swift",
+    box: { size: 64352, cpu: 684.8020795, web: 541.6499998569, voc07: 0.39885158, coco: 0.0516371469 },
+    mask: { size: 65864, cpu: 686.2568605, web: 555.0, voc07: 0.3053031956, coco: 0.0414247916, ade: 0.1300256698 },
+  },
+  coco80: {
+    name: "COCO 80",
+    family: "swift",
+    box: { size: 113182, cpu: 910.785271, web: 756.0999999046, voc07: 0.3282870762, coco: 0.0626062397 },
+    mask: { size: 114694, cpu: 909.465205, web: 766.1999999285, voc07: 0.2741173612, coco: 0.0504245743, ade: 0.1681442241 },
+  },
+  fast4: { name: "FastestDet W4", family: "nn", box: { size: 178424, cpu: 12.841495, web: 20.3500000238, voc07: 0.4577830893, coco: 0.1356030759 } },
+  fast8: { name: "FastestDet INT8", family: "nn", box: { size: 348248, cpu: 8.80802, web: 35.8000000715, voc07: 0.5099101562, coco: 0.163979301 } },
+  fast: { name: "FastestDet FP32", family: "nn", box: { size: 998169, cpu: 8.2488305, web: 19.1000001431, voc07: 0.5294894383, coco: 0.1790591438 } },
+  v1: {
+    name: "YOLO-Fastest 1.1 INT8",
+    family: "nn",
+    box: { size: 488222, cpu: 26.4732675, web: 94.4500000477, voc07: 0.3394338275, coco: 0.0728795787 },
+  },
+  v2: { name: "YOLO-FastestV2", family: "nn", box: { size: 512695, cpu: 5.91557, web: null, voc07: 0.5045054354, coco: 0.1557767368 } },
+  v5w: {
+    name: "YOLOv5n-seg W4",
+    family: "nn",
+    box: { size: 1076473, cpu: 109.4032205, web: 345.3999999762, voc07: 0.6250934532, coco: 0.2508392838 },
+    mask: { size: 1076473, cpu: 109.5987955, web: 345.8999999762, voc07: 0.6128120102, coco: 0.207248166, ade: 0.3618361885 },
+  },
+  v5q: {
+    name: "YOLOv5n-seg INT8",
+    family: "nn",
+    box: { size: 2230169, cpu: 55.767625, web: 236.3499999046, voc07: 0.6758326448, coco: 0.3021174667 },
+    mask: { size: 2230169, cpu: 56.677857, web: 237.1499999762, voc07: 0.6624673113, coco: 0.2482387991, ade: 0.463248291 },
+  },
+  v5: {
+    name: "YOLOv5n-seg FP32",
+    family: "nn",
+    box: { size: 8067994, cpu: 83.782644, web: 347.9499999285, voc07: 0.6797461943, coco: 0.3182344978 },
+    mask: { size: 8067994, cpu: 84.261225, web: 347.6000000238, voc07: 0.6761871426, coco: 0.2547041561, ade: 0.4278899198 },
+  },
+  v11q: {
+    name: "YOLO11n-seg INT8",
+    family: "nn",
+    box: { size: 4765172, cpu: 16.687527, web: 79.5, voc07: 0.7220647104, coco: 0.3241775278 },
+    mask: { size: 4765172, cpu: 16.425653, web: 78.3999999762, voc07: 0.678293744, coco: 0.2543992404, ade: 0.4248564551 },
+  },
+  v11: {
+    name: "YOLO11n-seg FP32",
+    family: "nn",
+    box: { size: 13141381, cpu: 28.392652, web: 120.7000000477, voc07: 0.7405011864, coco: 0.3414014995 },
+    mask: { size: 13141381, cpu: 28.656376, web: 119.3499999046, voc07: 0.6950085314, coco: 0.2596320684, ade: 0.4239619122 },
+  },
 };
 async function startEngine(bytes, model) {
   let wasm;
@@ -1040,6 +1217,7 @@ function createMaskEditor() {
       comparison +
       (comparison === "coco80" ? "&set=coco&scope=full" : "");
     if ($("benchLink").getAttribute("href") !== report) $("benchLink").href = report;
+    updateOverview(selected, enabled);
     const ready = state.ready && !state.loading;
     const edit = enabled && ready && !isLive();
     const current = !!chosen?.mask;
@@ -1426,6 +1604,324 @@ function createMaskEditor() {
   };
 }
 
+// Keep coincident ties. A point is dominated only if another measurement
+// improves one displayed coordinate without worsening the other one.
+function paretoPoints(rows, maximizeX = false) {
+  const points = rows.filter((d) => Number.isFinite(d.x) && d.x > 0 && Number.isFinite(d.y));
+  const cost = (d) => (maximizeX ? -d.x : d.x);
+  return points.map((d) => ({
+    ...d,
+    front: !points.some((p) => cost(p) <= cost(d) && p.y >= d.y && (cost(p) < cost(d) || p.y > d.y)),
+  }));
+}
+
+function paretoChart(root) {
+  const escape = (s) => String(s).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+  let config, width, focused, reveal, previousTap;
+  const narrow = root.id === "homeChart";
+  const measurer = document.createElement("canvas").getContext("2d");
+  function draw() {
+    if (!config || root.clientWidth < 1) return;
+    width = root.clientWidth;
+    const { rows, axis, metric, a, b, pick, limit } = config;
+    const high = axis === "fps";
+    const points = paretoPoints(rows, high);
+    const edge = points.filter((p) => p.front).sort((p, q) => p.x - q.x);
+    root.dataset.count = points.length;
+    root.dataset.frontier = edge.length;
+    if (!points.length) {
+      root.textContent = t("此范围内没有可比的实测值。", "No comparable measurements for this selection.");
+      return;
+    }
+    const mobile = width < 485;
+    const height = narrow ? (mobile ? 211 : 236) : mobile ? 250 : 313;
+    const left = mobile ? 35 : 45,
+      right = width - (mobile ? 24 : 34);
+    const top = 35,
+      bottom = height - 34;
+    const low = Math.min(...points.map((p) => p.x)),
+      peak = Math.max(...points.map((p) => p.x));
+    const log = peak / low > 8;
+    const scale = (x) => (log ? Math.log10(x) : x);
+    const range = scale(peak) - scale(low) || 1;
+    const x0 = scale(low) - range * 0.044,
+      x1 = scale(peak) + range * 0.044;
+    const x = (value) => left + ((right - left) * (scale(value) - x0)) / (x1 - x0);
+    const best = Math.max(...points.map((p) => p.y));
+    const stepY = [0.01, 0.02, 0.05, 0.1, 0.2, 0.25].find((n) => best <= 5 * n) || 0.25;
+    const nTicks = Math.max(2, Math.ceil(best / stepY));
+    const y = (value) => bottom - ((bottom - top) * value) / (stepY * nTicks);
+    const short = (v) => +v.toPrecision(3);
+    const unit = axis === "size" ? "B" : axis === "rss" ? "MiB" : high ? "fps" : "ms";
+    const amount = (v) => (axis === "size" ? fmt(v) + " B" : v.toFixed(v < 10 ? 2 : 1) + " " + unit);
+    const tick = (v) =>
+      axis === "size" ? (v >= 1e6 ? short(v / 1e6) + " MB" : v >= 1e3 ? short(v / 1e3) + " kB" : short(v) + " B") : String(short(v)) + " " + unit;
+    const pct = (v) => (100 * v).toFixed(2) + "%";
+    const hint = high ? t("越靠右上越好", "Better ↗") : t("越靠左上越好", "↖ Better");
+    const label = escape(metric) + " ↑" + (config.scope ? " · " + escape(config.scope) : "");
+    const name = (d) => d.name + " · " + amount(d.x) + " · " + metric + " " + pct(d.y) + (d.front ? t(" · 位于前沿", " · Pareto optimal") : "");
+    for (const d of points) {
+      d.px = x(d.x);
+      d.py = y(d.y);
+      d.active = d.key === a || d.key === b;
+      d.neural = d.family === "nn";
+    }
+    let svg = `<svg class="pc-svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${escape(config.title + " · " + metric)}">
+      <text x="2" y="15" class="pc-axis">${label}</text>
+      <text x="${width - 2}" y="15" text-anchor="end">${hint}${log ? t(" · 对数轴", " · log x") : ""}</text>`;
+    for (let i = 0; i <= nTicks; i++) {
+      const v = i * stepY,
+        py = y(v);
+      svg += `<path class="pc-grid" d="M${left} ${py} H${right}"/><text x="${left - 6}" y="${py + 4}" text-anchor="end">${Math.round(v * 100)}%</text>`;
+    }
+    const ticks = [];
+    if (log) {
+      for (let n = Math.floor(x0); n <= x1; n++) {
+        for (const f of range > 2.5 ? [1] : [1, 2, 5]) {
+          const v = f * 10 ** n;
+          if (x(v) >= left - 2 && x(v) <= right + 2) ticks.push(v);
+        }
+      }
+    } else {
+      const steps = mobile ? 4 : 7,
+        raw = range / steps,
+        base = 10 ** Math.floor(Math.log10(raw));
+      const step = base * [1, 2, 2.5, 5, 10].find((n) => n * base >= raw);
+      for (let i = Math.ceil(x0 / step); i * step <= x1; i++) ticks.push(i * step);
+    }
+    let last = -100;
+    for (const value of ticks) {
+      const px = x(value);
+      if (px - last < (mobile ? 44 : 54)) continue;
+      last = px;
+      svg += `<path class="pc-grid" d="M${px} ${top} V${bottom}"/><text x="${px}" y="${bottom + 24}" text-anchor="middle">${tick(value)}</text>`;
+    }
+    const path = edge.map((p, i) => (i ? `H${high ? edge[i - 1].px : p.px} V${p.py} H${p.px}` : `M${p.px} ${p.py}`)).join(" ");
+    svg += `<path class="pc-area" d="${path} V${bottom} H${edge[0].px} Z"/><path class="pc-front" d="${path}"/>`;
+    if (axis === "size" && limit && x(limit) > left && x(limit) < right)
+      svg += `<path class="pc-limit" d="M${x(limit)} ${top - 5} V${bottom}"><title>${amount(limit)}</title></path>`;
+    const order = [a, b, "s10", "duo", "v11", "max", "fast4", "c100", "fast", "v2", "weave", "v5w", "nano"];
+    const priority = (p) => (order.includes(p.key) ? order.indexOf(p.key) : p.front ? 20 : 30);
+    points.sort((p, q) => priority(p) - priority(q));
+    // Place labels in unoccupied space, leaving both neighbouring markers
+    // and the tick labels visible on small screens.
+    const taken = points.map((p) => [p.px - 6, p.py - 6, p.px + 6, p.py + 6]);
+    let labels = "",
+      shown = 0;
+    measurer.font = "600 " + (mobile ? 11 : 12) + "px system-ui";
+    for (const p of points) {
+      if (shown >= (mobile ? 4 : narrow ? 6 : 10)) break;
+      if (!p.front && !p.active) continue;
+      const caption = p.name;
+      const w = measurer.measureText(caption).width + 5;
+      for (const [dx, dy] of [
+        [9, -14],
+        [-w - 9, 10],
+        [9, 10],
+        [-w - 9, -14],
+        [9, 0],
+        [-w - 9, 0],
+        [-w / 2, -19],
+        [-w / 2, 19],
+      ]) {
+        const px = p.px + dx,
+          py = p.py + dy;
+        if (px < left || px + w > width - 2 || py < top - 6 || py > bottom - 3) continue;
+        if (taken.some(([l, u, r, d]) => l < px + w && r > px && u < py + 8 && d > py - 8)) continue;
+        taken.push([px, py - 9, px + w, py + 9]);
+        shown++;
+        labels += `<text class="pc-name ${p.neural ? "pc-nn" : "pc-ours"}" x="${px + 2}" y="${py + 4}">${escape(caption)}</text>`;
+        break;
+      }
+    }
+    svg += labels;
+    for (const p of [...points].reverse()) {
+      const r = p.active ? 6.5 : p.front ? 5 : 4.5;
+      svg += `<g class="pc-mark ${p.neural ? "pc-nn" : "pc-ours"}${p.active ? " pc-active" : ""}" transform="translate(${p.px} ${p.py})" data-point="${p.key}" data-front="${p.front}" role="button" aria-label="${escape(name(p))}" tabindex="${p === points[0] ? 0 : -1}">
+        <circle class="pc-hit" r="12"/>
+        ${p.active ? '<circle class="pc-halo" r="10"/>' : ""}
+        ${p.neural ? `<circle class="pc-shape" r="${r}"/>` : `<rect class="pc-shape" x="-${r}" y="-${r}" width="${2 * r}" height="${2 * r}" rx="1.6"/>`}
+      </g>`;
+    }
+    root.innerHTML =
+      svg +
+      "</svg>" +
+      `<div class="pc-key"><span><i></i>HeurSwiftBox</span>${points.some((d) => d.neural) ? '<span><i class="pc-dot"></i>' + t("神经网络", "Neural") + "</span>" : ""}
+        <span><i class="pc-line"></i>${t("前沿", "Frontier")} ${edge.length}/${points.length}</span></div>
+        <div class="pc-tip" role="status" hidden></div>`;
+    const panel = root.querySelector("svg"),
+      tip = root.querySelector(".pc-tip");
+    const marks = [...panel.querySelectorAll("[data-point]")];
+    const lookup = (key) => points.find((p) => p.key === key);
+    const show = (point) => {
+      focused = point?.key;
+      tip.hidden = !point;
+      for (const mark of marks) mark.classList.toggle("pc-focus", mark.dataset.point === focused);
+      if (!point) return;
+      tip.textContent = name(point);
+      tip.style.top = (point.py > height / 2 ? 4 : height - tip.offsetHeight - 2) + "px";
+    };
+    reveal = (key) => show(lookup(key));
+    const nearest = (event, cycle = false) => {
+      const r = panel.getBoundingClientRect();
+      const px = ((event.clientX - r.left) * width) / r.width,
+        py = ((event.clientY - r.top) * height) / r.height;
+      const dist = (d) => (d.px - px) ** 2 + (d.py - py) ** 2;
+      const near = points.filter((p) => dist(p) < 196).sort((p, q) => dist(p) - dist(q) || p.key.localeCompare(q.key));
+      if (!cycle || !near.length) return near[0];
+      // Repeated taps step through tightly clustered or identical points.
+      let index = 0;
+      if (previousTap && Math.hypot(previousTap.px - px, previousTap.py - py) < 3) {
+        index = (near.findIndex((p) => p.key === previousTap.key) + 1) % near.length;
+      }
+      previousTap = { px, py, key: near[index].key };
+      return near[index];
+    };
+    panel.onpointermove = (e) => {
+      if (e.pointerType !== "touch") show(nearest(e));
+    };
+    panel.onpointerleave = (e) => {
+      if (e.pointerType !== "touch") show(null);
+    };
+    panel.addEventListener("focusin", (e) => reveal(e.target.dataset.point));
+    panel.addEventListener("focusout", () => show(null));
+    function activate(p, keyboard) {
+      if (!p) {
+        previousTap = null;
+        show(null);
+        return;
+      }
+      pick(p.key);
+      const mark = root.querySelector('[data-point="' + p.key + '"]');
+      if (keyboard) mark?.focus({ preventScroll: true });
+      reveal(p.key);
+    }
+    panel.onclick = (e) => activate(e.detail ? nearest(e, true) : lookup(e.target.closest("[data-point]")?.dataset.point), false);
+    panel.onkeydown = (e) => {
+      const i = marks.indexOf(e.target);
+      if (i < 0) return;
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        activate(lookup(e.target.dataset.point), true);
+      } else if (e.key === "Escape") show(null);
+      else if (e.key.startsWith("Arrow")) {
+        e.preventDefault();
+        const target = marks[(i + (["ArrowLeft", "ArrowUp"].includes(e.key) ? -1 : 1) + marks.length) % marks.length];
+        marks[i].setAttribute("tabindex", "-1");
+        target.setAttribute("tabindex", "0");
+        target.focus();
+      }
+    };
+    if (focused) show(lookup(focused));
+  }
+  const resize = () => {
+    if (root.clientWidth !== width) draw();
+  };
+  if (window.ResizeObserver) new ResizeObserver(() => requestAnimationFrame(resize)).observe(root);
+  else addEventListener("resize", resize);
+  return (next) => {
+    if (config?.axis !== next.axis || config?.title !== next.title || config?.metric !== next.metric) previousTap = null;
+    focused = null;
+    config = next;
+    draw();
+  };
+}
+
+// Only the shared-category slices shown on the demo are embedded here.
+// Changes to the chart do not switch the running detector.
+const updateOverview = (() => {
+  const el = (id) => document.getElementById(id);
+  const panel = el("homePlot"),
+    axis = el("homeAxis"),
+    dataset = el("homeDataset");
+  const draw = paretoChart(el("homeChart"));
+  let last,
+    task,
+    activeTask,
+    running,
+    a,
+    b,
+    split = "voc07",
+    horizontal = "size";
+  function render() {
+    const metric = split === "ade" ? "mIoU" : split === "coco" ? "AP" : "AP50";
+    const title = split === "coco" ? "AP50–95" : split === "voc07" ? "mAP@50" : "mIoU";
+    const rows = Object.entries(overview)
+      .filter(([, m]) => m[task])
+      .map(([key, m]) => ({
+        key,
+        name: m.name,
+        family: m.family,
+        x: m[task][horizontal],
+        y: m[task][split],
+      }));
+    const url = new URL(remote ? "./benchmarks/" : "https://www.soar-lab.org/swiftbox/benchmarks/", location.href);
+    url.search = new URLSearchParams({ task, set: split, scope: "common", a, b, axis: horizontal, metric });
+    el("plotDetails").href = url.href;
+    draw({
+      rows,
+      axis: horizontal,
+      a,
+      b,
+      title: dataset.selectedOptions[0].text,
+      metric: title,
+      scope: (split === "ade" ? 11 : 20) + t(" 个共同类别", " shared classes"),
+      pick(key) {
+        if (overview[key].family === "nn") b = key;
+        else a = key;
+        render();
+      },
+    });
+    el("homeCompare").textContent = overview[a].name + "  /  " + overview[b].name;
+  }
+  axis.onchange = () => {
+    horizontal = axis.value;
+    render();
+  };
+  dataset.onchange = () => {
+    [task, split] = dataset.value.split("/");
+    if (!overview[b][task]) b = "v5w";
+    render();
+  };
+  return (key, masks) => {
+    const stamp = key + "/" + masks + "/" + en;
+    if (!overview || last === stamp) return;
+    last = stamp;
+    const mode = masks ? "mask" : "box";
+    const selected = variants[key]?.comparison;
+    if (!overview[selected]?.[mode]) {
+      panel.hidden = true;
+      return;
+    }
+    if (running !== selected || activeTask !== mode) {
+      running = a = selected;
+      if (task !== mode) b = masks ? "v5w" : "fast4";
+      activeTask = task = mode;
+      if (!masks && split === "ade") split = "voc07";
+    }
+    panel.hidden = false;
+    const sets = [
+      ["box/voc07", "VOC 2007 · " + t("检测", "boxes")],
+      ["box/coco", "COCO 2017 · " + t("检测", "boxes")],
+      ["mask/voc07", "VOC 2007 · " + t("实例分割", "masks")],
+      ["mask/coco", "COCO 2017 · " + t("实例分割", "masks")],
+      ["mask/ade", "ADE20K · " + t("语义分割", "semantic")],
+    ];
+    const axes = [
+      ["size", t("文件大小", "File size")],
+      ["cpu", "CPU · P50"],
+      ["web", t("浏览器 · P50", "Web · P50")],
+    ];
+    dataset.replaceChildren(...sets.map(([k, n]) => new Option(n, k)));
+    dataset.setAttribute("aria-label", t("图表数据集", "Chart dataset"));
+    axis.setAttribute("aria-label", t("横轴", "Horizontal axis"));
+    axis.replaceChildren(...axes.map(([k, v]) => new Option(v, k)));
+    axis.value = horizontal;
+    dataset.value = task + "/" + split;
+    render();
+  };
+})();
+
 const byId = (id) => document.getElementById(id);
 const fmt = (b) => b.toLocaleString(en ? "en-US" : "zh-CN");
 const canvas = byId("canvas"),
@@ -1498,7 +1994,7 @@ function showComparisons() {
   const list = Object.entries(variants).filter(([, v]) => v.count === 20);
   byId("compare").hidden = list.length < 2;
   if (list.length < 2) return;
-  byId("compareTitle").textContent = t("比较体积和精度 · " + list.length + " 款检测器", "Compare size and accuracy · " + list.length + " detectors");
+  byId("compareTitle").textContent = t("对比 " + list.length + " 款检测器", "Compare " + list.length + " detectors");
   const length = (v) => v.cbytes || v.source;
   list.sort((a, b) => length(a[1]) - length(b[1]));
   byId("compareRows").replaceChildren(
@@ -1524,7 +2020,16 @@ function showComparisons() {
         }
         byId("footprint").scrollIntoView({ block: "nearest" });
       };
-      return button;
+      const row = document.createElement("div"),
+        link = document.createElement("a");
+      row.className = "compare-item";
+      link.href = "#code-" + key;
+      link.className = "open-code";
+      link.setAttribute("aria-haspopup", "dialog");
+      link.title = t("查看" + v.title + "源码", "View " + v.en + " source");
+      link.setAttribute("aria-label", link.title);
+      row.append(button, link);
+      return row;
     })
   );
 }
@@ -1642,6 +2147,10 @@ function labels() {
   variant.appendChild(standard);
   if (small.children.length) variant.appendChild(small);
   variant.value = current;
+  const selected = modelName || initial;
+  byId("viewSource").href = byId("modelCode").href = "#code-" + selected;
+  byId("sourceFile").textContent = variants[selected].filename;
+  byId("maskPart").title = t("查看 SwiftMask 源码", "View SwiftMask source");
   if (modelName) {
     const v = variants[modelName],
       count = v.count;
@@ -2456,3 +2965,27 @@ if ("ResizeObserver" in window)
     if (state.ready && state.width && video.paused) paint();
   }).observe(canvas);
 start();
+
+// A source link also works as a bookmark. Keep the reader out of the demo's
+// initial request path, including when the model itself fails to start.
+(function loadReader() {
+  let loading = false;
+  function open() {
+    if (loading || !/^#code-[a-z0-9]+$/.test(location.hash)) return;
+    loading = true;
+    const script = document.createElement("script");
+    script.src = "./source.js?v=32829c7be0fb";
+    script.onload = () => removeEventListener("hashchange", open);
+    script.onerror = () => {
+      loading = false;
+      if (location.hash.startsWith("#code-")) {
+        history.replaceState(null, "", location.pathname + location.search);
+        error(t("源码暂时无法加载，请重试。", "Could not load the source. Try again."));
+      }
+      script.remove();
+    };
+    document.head.append(script);
+  }
+  addEventListener("hashchange", open);
+  open();
+})();

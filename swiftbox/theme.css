@@ -1214,17 +1214,82 @@ header .actions > * {
 }
 
 /* The model chooser compares the same 20 categories on the same split. */
+.inspect {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  margin-top: 5px;
+}
+.inspect > * {
+  grid-area: 1/1;
+}
+.open-code,
+#maskPart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--strong);
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  text-decoration: none;
+  min-height: 36px;
+}
+.open-code:before {
+  content: "</>";
+  font:
+    700 14px/1 ui-monospace,
+    monospace;
+  letter-spacing: -1px;
+}
+.open-code:hover,
+#maskPart {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.open-code:focus-visible,
+#maskPart:focus-visible {
+  outline: 3px solid #36a094;
+  outline-offset: 1px;
+}
+#viewSource {
+  justify-self: end;
+  align-self: start;
+  z-index: 1;
+  border-radius: 8px;
+  background: var(--hover);
+  padding: 0 12px;
+}
+#sourceFile {
+  font-size: 12px;
+  font-weight: 500;
+  border-left: 1px solid currentColor;
+  padding-left: 8px;
+  margin-left: 2px;
+}
+#modelCode {
+  margin-left: 12px;
+}
+#weight {
+  margin-left: auto;
+}
+#maskPart {
+  justify-content: start;
+  min-height: 26px;
+  font-size: inherit;
+}
 #compare {
-  flex: 1 0 100%;
   min-width: 0;
-  margin: 6px 0 -2px;
+  margin: 0;
   padding: 0;
   border: 0;
 }
 #compare summary {
   color: var(--strong);
   width: max-content;
-  max-width: 100%;
+  max-width: calc(100% - 260px);
+  line-height: 26px;
   padding: 5px 0;
 }
 #compare[open] {
@@ -1254,12 +1319,19 @@ header .actions > * {
 #compare .columns span {
   white-space: nowrap;
 }
-#compare > div.columns {
+.compare-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46px;
+  align-items: stretch;
   border-bottom: 1px solid var(--line);
-  padding-bottom: 5px;
 }
-#compare button {
-  border-bottom: 1px solid var(--line);
+.compare-item > span {
+  align-self: center;
+  text-align: center;
+  font-size: 12px;
+}
+.compare-item > a:hover {
+  background: var(--hover);
 }
 #compare button[aria-pressed="true"] {
   color: var(--strong);
@@ -1289,12 +1361,22 @@ header .actions > * {
   line-height: 1.5;
 }
 @media (max-width: 600px) {
-  #compare {
-    margin: 0;
+  .inspect {
+    margin-top: 0;
   }
   #compare summary {
-    padding: 5px 0;
+    max-width: calc(100% - 120px);
     font-size: 12px;
+  }
+  #sourceFile {
+    display: none;
+  }
+  #viewSource {
+    font-size: 12px;
+    padding: 0 9px;
+  }
+  .compare-item {
+    grid-template-columns: minmax(0, 1fr) 38px;
   }
   #compare .columns {
     padding: 9px 3px;
@@ -1575,5 +1657,447 @@ header .actions > * {
   .brand svg {
     width: 23px;
     height: 23px;
+  }
+}
+
+.frontier {
+  --pc-a: var(--strong, var(--a));
+  --pc-b: #7146b4;
+  --pc-ink: var(--ink);
+  --pc-soft: var(--soft, var(--muted));
+  --pc-step: #427886;
+  --pc-budget: #b06914;
+  min-width: 0;
+  color: var(--pc-ink);
+}
+@media (prefers-color-scheme: dark) {
+  .frontier {
+    --pc-b: #c7a7ff;
+    --pc-step: #80bcc6;
+    --pc-budget: #ffbc67;
+  }
+}
+.front-head,
+.plot-controls,
+.pc-key,
+.pc-key span,
+.home-pair {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.front-head,
+.home-pair {
+  justify-content: space-between;
+}
+.frontier .front-head h2 {
+  font:
+    700 19px/1.3 system-ui,
+    sans-serif;
+  letter-spacing: -0.48px;
+  margin: 0;
+}
+.frontier .plot-controls select {
+  cursor: pointer;
+  width: auto;
+  min-width: 0;
+  min-height: 36px;
+  max-width: 100%;
+  padding: 5px 28px 5px 10px;
+  border: 1px solid var(--line);
+  background-color: var(--paper);
+  line-height: 1.3;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  border-radius: 8px;
+}
+#pareto {
+  padding: 16px 18px 14px;
+  margin: 16px 0 0;
+  background: var(--quiet);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+#homePlot {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  padding: 12px 18px 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 6px 14px;
+}
+#homePlot .front-head {
+  display: contents;
+}
+#homePlot .front-head h2 {
+  grid-column: 1;
+  grid-row: 1;
+  white-space: nowrap;
+}
+#plotDetails {
+  grid-column: 3;
+  grid-row: 1;
+  color: var(--pc-a);
+  font-weight: 650;
+  font-size: 14px;
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 36px;
+}
+#plotDetails:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#homePlot .plot-controls {
+  grid-column: 2;
+  grid-row: 1;
+}
+#homePlot select {
+  padding-right: 5px;
+}
+#homeChart,
+#chart {
+  position: relative;
+  min-width: 0;
+  grid-column: 1/-1;
+}
+#chart {
+  margin-top: 6px;
+}
+.pc-svg {
+  display: block;
+  max-width: 100%;
+  overflow: visible;
+}
+.pc-svg text {
+  font:
+    12px/1.3 system-ui,
+    sans-serif;
+  fill: var(--pc-soft);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.pc-svg .pc-axis {
+  fill: var(--ink);
+  font-weight: 650;
+}
+.pc-grid {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.pc-front {
+  stroke: var(--pc-step);
+  stroke-width: 1.75;
+  stroke-linejoin: round;
+  fill: none;
+}
+.pc-area {
+  fill: var(--pc-step);
+  fill-opacity: 0.06;
+}
+.pc-limit {
+  stroke: var(--pc-budget);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 4;
+}
+.pc-nn {
+  color: var(--pc-b);
+}
+.pc-ours {
+  color: var(--pc-a);
+}
+.pc-mark {
+  cursor: pointer;
+  outline: none;
+}
+.pc-halo {
+  fill: currentColor;
+  fill-opacity: 0.12;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+.pc-shape {
+  fill: currentColor;
+  stroke: var(--paper);
+  stroke-width: 1.25;
+}
+.pc-mark[data-front="false"] .pc-shape {
+  fill: var(--paper);
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+.pc-hit {
+  fill: transparent;
+}
+.pc-mark:focus-visible .pc-hit,
+.pc-focus .pc-hit {
+  stroke: var(--ink);
+  stroke-dasharray: 2 2;
+}
+.pc-svg .pc-name {
+  fill: currentColor;
+  stroke: var(--paper);
+  stroke-width: 3;
+  paint-order: stroke;
+  font-weight: 650;
+}
+.pc-key {
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-size: 12px;
+  color: var(--pc-soft);
+  justify-content: center;
+  padding: 5px 0;
+}
+.pc-key span {
+  gap: 6px;
+  white-space: nowrap;
+}
+.pc-key i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--pc-a);
+}
+.pc-key .pc-dot {
+  border-radius: 100%;
+  background: var(--pc-b);
+}
+.pc-key .pc-line {
+  width: 17px;
+  height: 8px;
+  border-radius: 0;
+  background: none;
+  position: relative;
+}
+.pc-line:before,
+.pc-line:after {
+  content: "";
+  position: absolute;
+  border-top: 2px solid var(--pc-step);
+  width: 9px;
+}
+.pc-line:before {
+  bottom: 0;
+  left: 0;
+}
+.pc-line:after {
+  top: 0;
+  right: 0;
+  height: 6px;
+  border-left: 2px solid var(--pc-step);
+}
+.pc-tip {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 100%;
+  text-align: center;
+  pointer-events: none;
+  color: var(--paper);
+  background: var(--ink);
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 2px 12px #1a303518;
+}
+.home-pair {
+  grid-column: 1/-1;
+  border-top: 1px solid var(--line);
+  padding-top: 7px;
+  color: var(--pc-soft);
+  font-size: 12px;
+}
+.home-pair strong {
+  font-weight: 650;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.home-pair span {
+  white-space: nowrap;
+}
+#plotNote {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+#overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+#overview #footprint {
+  margin: 0;
+}
+@media (min-width: 910px) {
+  #overview:has(#homePlot:not([hidden])) {
+    grid-template-columns: minmax(310px, 34%) minmax(0, 1fr);
+    gap: 16px;
+  }
+  #overview:has(#footprint[hidden]) #homePlot {
+    grid-column: 1/-1;
+  }
+  #overview:has(#homePlot:not([hidden])) #footprint {
+    column-gap: 14px;
+    row-gap: 8px;
+    align-content: space-between;
+    min-width: 0;
+  }
+  #overview:has(#homePlot:not([hidden])) .bytes {
+    min-width: 0;
+    flex: 1 0 42%;
+  }
+  #overview:has(#homePlot:not([hidden])) .major {
+    order: -1;
+    flex-basis: 100%;
+    padding: 16px 18px;
+  }
+  #overview:has(#homePlot:not([hidden])) .major strong {
+    font-size: clamp(32px, 3.1vw, 41px);
+  }
+  #overview:has(#homePlot:not([hidden])) .parts {
+    flex: 1 0 100%;
+    margin: 0;
+    gap: 2px 6px;
+    font-size: 12px;
+  }
+  #overview #sourceFile {
+    display: none;
+  }
+  #overview #compare summary {
+    max-width: calc(100% - 128px);
+    font-size: 12px;
+  }
+  #overview #compare .columns {
+    padding: 9px 3px;
+    gap: 3px;
+    font-size: 11px;
+  }
+  #overview #compare .columns span:first-child {
+    font-size: 11px;
+    padding-left: 3px;
+  }
+  #overview .compare-item {
+    grid-template-columns: minmax(0, 1fr) 38px;
+  }
+  #overview #combined {
+    column-gap: 8px;
+    font-size: 12px;
+  }
+  #overview:has(#compare[open]) #homePlot {
+    position: sticky;
+    top: 10px;
+    align-self: start;
+  }
+}
+@media (max-width: 1010px) {
+  #homePlot .front-head h2 {
+    font-size: 17px;
+  }
+  #homePlot {
+    column-gap: 9px;
+    padding: 12px;
+  }
+  #homePlot .plot-controls {
+    gap: 6px;
+  }
+  #homePlot select {
+    font-size: 12px;
+  }
+  #plotDetails {
+    font-size: 13px;
+  }
+}
+@media (max-width: 720px) {
+  #overview {
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+  #homePlot,
+  #pareto {
+    padding: 9px 10px 7px;
+    border-radius: 12px;
+  }
+  #homePlot {
+    grid-template-columns: 1fr auto;
+    row-gap: 4px;
+    order: -1;
+  }
+  #homePlot .plot-controls {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  #plotDetails {
+    grid-column: 2;
+    line-height: 30px;
+  }
+  #pareto {
+    margin: 10px 0 0;
+  }
+  #pareto .front-head {
+    display: block;
+  }
+  #pareto .front-head h2 {
+    font-size: 17px;
+    margin: 2px 0 8px;
+  }
+  .frontier .plot-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  #homePlot .plot-controls {
+    grid-template-columns: 1.35fr 1fr;
+  }
+  .frontier .plot-controls select {
+    width: 100%;
+    font-size: 12px;
+    min-height: 36px;
+    padding-left: 7px;
+  }
+  .pc-key {
+    gap: 5px 12px;
+    font-size: 11px;
+  }
+  .pc-key span {
+    gap: 4px;
+  }
+  .pc-svg text {
+    font-size: 11px;
+  }
+  .home-pair {
+    font-size: 11px;
+    padding-top: 5px;
+  }
+  #plotNote {
+    font-size: 11px;
+    text-align: left;
+  }
+}
+@media (max-width: 385px) {
+  .frontier .plot-controls select {
+    padding-left: 4px;
+    font-size: 11px;
+  }
+  .pc-key {
+    gap: 4px 9px;
+    font-size: 10px;
+  }
+  .pc-key i {
+    width: 8px;
+    height: 8px;
+  }
+  .home-pair span {
+    display: none;
   }
 }
