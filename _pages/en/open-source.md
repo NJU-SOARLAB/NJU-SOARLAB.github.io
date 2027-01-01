@@ -65,9 +65,10 @@ translation_url: /zh/open-source/
     <p class="soar-open-card__tag">SOARLAB · Browser demo · Computer vision</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox detects a cyclist and a bicycle in a street photo" loading="lazy">
     <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">HeurSwiftBox</a></h3>
-    <p>Detect and segment everyday objects on your phone. The standard detector takes 61,397 bytes of C++ with all parameters. Instance masks add 999 bytes of C. Draw a box, correct a mask and export a transparent PNG. Everything runs locally without a neural network.</p>
+    <p>Detect and segment everyday objects on your phone. S10 covers 20 classes in 9,828 bytes of C or 9,993 bytes of WebAssembly, including parameters. The demo opens in the more accurate Standard mode. Masks add 999 bytes of C. Refine a cutout and save it as a transparent PNG. Everything runs locally without a neural network.</p>
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">Object detection</a>
+      <a href="{{ '/swiftbox/' | relative_url }}?model=s10">S10 compact</a>
       <a href="{{ '/swiftbox/' | relative_url }}?task=segment">Instance masks</a>
       <a href="https://github.com/NJU-SOARLAB/HeurSwiftBox">Source on GitHub</a>
     </div>

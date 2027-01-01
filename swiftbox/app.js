@@ -2,10 +2,10 @@
 const remote = true;
 const kernels = {
   20: {
-    code: "./swiftbox.cpp?v=377cd0540d7f",
-    cppbytes: 25575,
-    wbytes: 37534,
-    wasm: "./swiftbox.wasm?v=787871350500",
+    code: "./swiftbox.cpp?v=da86325bd76e",
+    cppbytes: 26884,
+    wbytes: 39791,
+    wasm: "./swiftbox.wasm?v=26b156e5ea5f",
     labels: [
       "飞机",
       "自行车",
@@ -28,7 +28,7 @@ const kernels = {
       "火车",
       "电视或显示器",
     ],
-    scalar: "./swiftbox-scalar.wasm?v=5a6a4ad451cc",
+    scalar: "./swiftbox-scalar.wasm?v=73c5cf9ae8c6",
     names: [
       "aeroplane",
       "bicycle",
@@ -53,8 +53,8 @@ const kernels = {
     ],
   },
   80: {
-    code: "./swiftbox80.cpp?v=905acddaa635",
-    cppbytes: 26181,
+    code: "./swiftbox80.cpp?v=5e54c8c59a58",
+    cppbytes: 26070,
     wbytes: 38019,
     wasm: "./swiftbox80.wasm?v=ea81866b9141",
     labels: [
@@ -147,36 +147,37 @@ const variants = {
     title: "标准",
     en: "Standard",
     count: 20,
-    source: 61397,
-    pbytes: 35822,
-    kib: "35.0",
-    params: "./swiftbox.sbx?v=f4dcbdb98391",
+    source: 59917,
+    pbytes: 33033,
+    kib: "32.3",
+    params: "./swiftbox.sbx?v=c4b679eaa5b1",
     metric: [
-      "VOC 2007 test · mAP@50 (11 pt) 28.22% · P 67.1% / R 16.8% @ 0.40",
-      "VOC 2007 test · mAP@50 (11 pt) 31.56% · P 67.1% / R 21.3% @ 0.40",
-      "VOC 2007 test · mAP@50 (11 pt) 36.44% · P 68.1% / R 25.1% @ 0.40",
-      "VOC 2007 test · mAP@50 (11 pt) 42.26% · P 68.3% / R 30.9% @ 0.40",
+      "VOC 2007 test · mAP@50 (11 pt) 29.04% · P 68.6% / R 16.7% @ 0.40",
+      "VOC 2007 test · mAP@50 (11 pt) 33.58% · P 69.8% / R 22.0% @ 0.40",
+      "VOC 2007 test · mAP@50 (11 pt) 38.12% · P 70.2% / R 26.0% @ 0.40",
+      "VOC 2007 test · mAP@50 (11 pt) 45.05% · P 70.6% / R 32.1% @ 0.40",
     ],
-    shared: "AP50 16.93% · AP50:95 6.12%",
-    webShared: "AP50 16.79% · AP50:95 6.07%",
-    ap: 42.2551,
-    archive: "./SwiftBox-Core.zip?v=7d77224da8d8",
-    archiveBytes: 50104,
-    web: "VOC 2007 test · mAP@50 (11 pt) 42.40% · P 68.4% / R 31.0% @ 0.40",
+    shared: "AP50 17.69% · AP50:95 7.18%",
+    webShared: "AP50 17.56% · AP50:95 7.18%",
+    ap: 45.0459,
+    archive: "./SwiftBox-Core.zip?v=e0ba2b29b708",
+    archiveBytes: 47945,
+    web: "VOC 2007 test · mAP@50 (11 pt) 44.74% · P 70.3% / R 32.2% @ 0.40",
     curve: [
-      213, 547, 238, 534, 260, 521, 282, 511, 305, 501, 326, 493, 346, 483, 366, 475, 382, 466, 400, 457, 417, 449, 432, 442, 447, 435, 462, 429, 477,
-      423, 491, 416, 503, 410, 516, 405, 529, 399, 541, 394, 553, 388, 562, 382, 574, 378, 585, 372, 596, 368, 605, 363, 615, 357, 625, 352, 635, 347,
-      642, 341, 648, 335, 656, 329, 663, 325, 669, 319, 678, 315, 684, 310, 690, 305, 696, 301, 702, 296, 710, 291, 715, 286, 718, 282, 726, 278, 732,
-      274, 739, 270, 745, 265, 750, 261, 755, 257, 761, 252, 767, 248, 772, 244, 775, 238, 778, 233, 782, 228, 787, 224, 793, 220, 798, 216, 805, 212,
-      814, 208, 817, 204, 820, 198, 823, 193, 829, 188, 832, 183, 836, 177, 840, 173, 843, 168, 848, 164, 854, 158, 857, 152, 859, 146, 861, 140, 868,
-      137, 875, 132, 879, 126, 882, 120, 889, 115, 892, 109, 899, 102, 905, 97, 908, 91, 917, 85, 922, 79, 927, 74, 937, 68, 939, 60,
+      233, 558, 261, 544, 288, 533, 312, 523, 336, 513, 358, 503, 379, 493, 399, 485, 418, 476, 436, 468, 454, 461, 469, 453, 485, 445, 498, 438, 512,
+      431, 525, 424, 538, 417, 548, 411, 558, 405, 570, 400, 581, 395, 591, 389, 604, 384, 613, 378, 623, 373, 632, 369, 642, 365, 652, 359, 658, 354,
+      665, 349, 672, 344, 677, 339, 684, 335, 690, 329, 697, 325, 703, 322, 709, 318, 714, 313, 718, 308, 726, 304, 733, 300, 738, 296, 743, 291, 747,
+      287, 751, 283, 757, 279, 759, 273, 766, 269, 772, 264, 778, 261, 782, 256, 787, 253, 791, 248, 796, 244, 801, 239, 804, 235, 810, 232, 814, 227,
+      820, 223, 824, 218, 828, 214, 832, 211, 837, 206, 843, 202, 845, 197, 853, 193, 856, 189, 859, 184, 862, 179, 866, 173, 871, 167, 872, 162, 874,
+      155, 879, 149, 882, 144, 887, 139, 893, 134, 900, 128, 903, 121, 907, 115, 913, 108, 919, 102, 927, 96, 941, 89, 946, 83, 953, 77,
     ],
+    maskAP: ["35.78%", "13.01%"],
   },
   pocket: {
     title: "Pocket",
     en: "Pocket",
     count: 20,
-    source: 50136,
+    source: 51445,
     pbytes: 24561,
     kib: "24.0",
     params: "./pocket.sbx?v=c97bc3d62674",
@@ -192,7 +193,7 @@ const variants = {
     title: "Nano",
     en: "Nano",
     count: 20,
-    source: 40885,
+    source: 42194,
     pbytes: 15310,
     kib: "15.0",
     params: "./nano.sbx?v=ab7ddc66c69d",
@@ -208,7 +209,7 @@ const variants = {
     title: "扩展实验版",
     en: "Experimental",
     count: 80,
-    source: 101344,
+    source: 101233,
     pbytes: 75163,
     kib: "73.4",
     params: "./coco80.sbx?v=abde59a523ee",
@@ -221,6 +222,32 @@ const variants = {
     shared: "AP50 17.07% · AP50:95 6.27%",
     webShared: "AP50 16.95% · AP50:95 6.26%",
     web: "COCO val2017 · AP50 13.39% · AP50:95 5.38% · P 54.6% / R 11.7% @ 0.28",
+  },
+  s10: {
+    title: "S10",
+    en: "S10",
+    count: 20,
+    compact: true,
+    fixed: 512,
+    height: 384,
+    slots: 3,
+    pbytes: 4402,
+    cbytes: 9828,
+    wbytes: 9993,
+    wasm: "./s10.wasm?v=20d7a63e0eaf",
+    code: "./s10.c?v=f0722c98f57e",
+    metric: [
+      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
+    ],
+    work: 4194304,
+    tiny: "./s10.html?v=1c24d66f7f2d",
+    pageSize: 16686,
+    ap: 25.0429,
+    maskAP: ["18.98%", "6.93%"],
+    webShared: "AP50 8.98% · AP50:95 3.67%",
   },
   c100: {
     title: "C100",
@@ -479,6 +506,7 @@ const maskProgram = {
   wasm: "./swiftmask.wasm?v=1c56e3b42173",
   cbytes: 999,
   wbytes: 1512,
+  promptIoU: ["73.79%", "75.27%"],
   voc: [
     "aeroplane",
     "bicycle",
@@ -514,7 +542,8 @@ async function startEngine(bytes, model) {
         throw new Error("Unsupported image dimensions");
       const output = base + rgba.length;
       const slots = 20 * model.slots;
-      const diff = output + slots * (model.packed ? 8 : 20) - wasm.memory.buffer.byteLength;
+      const scratch = output + slots * (model.packed ? 8 : 20);
+      const diff = scratch + (model.work || 0) - wasm.memory.buffer.byteLength;
       if (diff > 0) wasm.memory.grow(Math.ceil(diff / 65536));
       new Uint8Array(wasm.memory.buffer, base, rgba.length).set(rgba);
       const t0 = performance.now();
@@ -522,6 +551,7 @@ async function startEngine(bytes, model) {
         new Uint32Array(wasm.memory.buffer, output, slots).fill(0);
         wasm.d(output, base);
       } else if (model.packed) wasm.d(output, base);
+      else if (model.work) wasm.d(base, output, scratch);
       else if (model.fixed) wasm.d(base, output);
       else wasm.d(base, w, h, output);
       const ms = performance.now() - t0;
@@ -856,12 +886,28 @@ function createMaskEditor() {
       a.download = file;
       a.textContent = file + " · " + unit(n);
     }
+    const [generic, labeled] = maskProgram.promptIoU;
     $("maskNote").textContent = t(
-      "SwiftMask 按框逐个分割。VOC 2007 分割测试集 607 个实例，给定真实框时平均 IoU 为 73.79%，额外给定真实类别为 75.27%。自动模式还受漏检和框偏移影响。",
-      "SwiftMask extracts a mask for each box. With true boxes on 607 VOC 2007 test instances, mean IoU was 73.79%, or 75.27% with true labels. Automatic masks depend on the detected boxes."
+      "给定标注框时，SwiftMask 在 VOC 2007 分割测试集的 607 个实例上平均 IoU 为 " + generic + "。额外给定类别时为 " + labeled + "。",
+      "On 607 VOC 2007 test instances, SwiftMask averaged " + generic + " IoU with ground-truth boxes and " + labeled + " with both boxes and labels."
     );
     if (modelName) {
       const a = variants[modelName];
+      const score = $("maskScore");
+      score.hidden = !a.maskAP || engine.scalar || (!a.compact && state.mode !== 3);
+      if (!score.hidden)
+        score.textContent = t(
+          "全自动实例分割，包含漏检和误检。VOC 2007 分割测试集 210 张图，掩码 mAP@50 为 " +
+            a.maskAP[0] +
+            "。COCO val2017 的 20 个共有类别，掩码 AP50 为 " +
+            a.maskAP[1] +
+            "。",
+          "Automatic instance masks include missed objects and false alarms. Mask mAP@50 was " +
+            a.maskAP[0] +
+            " on the 210 VOC 2007 segmentation test images. Mask AP50 was " +
+            a.maskAP[1] +
+            " on the 20 shared classes of COCO val2017."
+        );
       $("maskCodeBytes").textContent = "C " + unit(maskProgram.cbytes);
       $("maskEngineBytes").textContent = "Wasm " + unit(maskProgram.wbytes);
       $("totalCodeBytes").textContent = t("源码 ", "Source ") + unit((a.cbytes || a.source) + maskProgram.cbytes);
@@ -1432,17 +1478,16 @@ function showBytes(v) {
       " Sizes are file bytes, excluding the page, image decoding, UI and browser runtime. 1 KiB equals 1,024 B."
     );
   const link = byId("quick");
-  link.hidden = !variants.c100;
+  link.hidden = !variants.s10;
   link.disabled = state.loading && !engine;
-  if (variants.c100)
-    link.textContent = compact ? t("返回标准版 →", "Try Standard →") : size(variants.c100.cbytes) + t(" C 实验 →", " C experiment →");
+  if (variants.s10) link.textContent = compact ? t("返回标准版 →", "Try Standard →") : "S10 · C " + size(variants.s10.cbytes) + " →";
   if (modelName === "c100") byId("byteDetails").textContent = t("压缩实验 · 误检率很高", "Size experiment · Many false alarms");
   if (variants.c100?.tiny && variants.pin?.tiny && variants.seed?.tiny && variants.weave?.tiny) {
     byId("tinyPages").hidden = false;
     byId("tinyTitle").textContent = remote
       ? t("极简相机 · 整页大小", "Mini camera · Full page size")
       : t("下载极简相机 · 整页大小", "Download mini camera · Full page size");
-    for (const key of ["c100", "pin", "seed", "weave"]) {
+    for (const key of ["c100", "pin", "seed", "weave", "s10"]) {
       const m = variants[key],
         a = byId(key + "Page");
       a.href = remote ? m.tiny : "data:application/octet-stream;base64," + m.tiny;
@@ -1473,7 +1518,7 @@ function labels() {
   small.label = t("极简 C 实验 · 含参数源码", "Single-file C · Experimental");
   for (const [id, m] of Object.entries(variants)) {
     const text = t(m.title, m.en) + " · " + (m.compact ? m.cbytes + " B" : m.count + t(" 类", " classes") + " · " + m.kib + " KiB");
-    (m.compact ? small : standard).appendChild(new Option(text, id));
+    (m.compact && id !== "s10" ? small : standard).appendChild(new Option(text, id));
   }
   variant.appendChild(standard);
   if (small.children.length) variant.appendChild(small);
@@ -1512,6 +1557,11 @@ function labels() {
               "20 类极限压缩实验。每类最多一个框，误检和漏检都较多。",
               "20 classes. One box per class at most. Expect false alarms and missed objects."
             );
+      if (modelName === "s10")
+        byId("compactNote").textContent = t(
+          "20 类 · 512 × 384。每类最多三个框。照片中的小物体容易漏检，可切回标准版高精度档。",
+          "20 classes at 512 × 384. Up to three boxes per class. Small objects are often missed. For higher accuracy, use Standard in Max mode."
+        );
       for (const [id, key, ext, label, total] of [
         ["downloadCode", "code", "c", t("下载 C", "C source"), v.cbytes],
         ["downloadWasm", "wasm", "wasm", "Wasm", v.wbytes],
@@ -1551,6 +1601,11 @@ function labels() {
           "C 源文件包含特征提取、分类参数和框解码，编译出的 WebAssembly 没有外部函数导入。",
           "Each C source includes feature extraction, classifier parameters and box decoding. The Wasm module has zero imports."
         ) + (v.fixed ? t(" 浏览器将画面缩放为 ", " The browser resizes each frame to ") + v.fixed + " × " + v.height + t(" RGBA。", " RGBA.") : "");
+    if (modelName === "s10")
+      byId("method").textContent = t(
+        "S10 在四种网格上测量梯度和局部纹理，用三值分类模板和邻近框投票做检测。C 文件内嵌可打印参数表，Wasm 把同一组值编码为二进制。两种形式都不需要外部模型。另有 4 MiB 可复用工作区。",
+        "S10 measures gradients and texture on four grids. Ternary templates score regions, then nearby boxes vote on their coordinates. C stores a printable table. Wasm packs the same values as binary. Neither needs external weights. A separate 4 MiB scratch buffer is reused."
+      );
     if (v.x64) {
       byId("measure").textContent += t(
         " x86-64 大小只计算含全部参数的机器码段，不含 ELF 容器。手机浏览器实际运行 Wasm。",
@@ -1573,14 +1628,19 @@ function labels() {
     if (!v.compact && v.web && state.mode === 3 && !engine.scalar) byId("scores").textContent = t("本页 Wasm 实测，", "Wasm benchmark, ") + v.web;
     const shared = byId("sharedScore"),
       webScore = !engine.scalar && v.webShared;
-    shared.hidden = state.mode !== 3 || !(webScore || v.shared);
+    shared.hidden = (!v.compact && state.mode !== 3) || !(webScore || v.shared);
     if (!shared.hidden)
       shared.textContent =
-        t("标准版与 80 类版共有的 20 类", "20 classes shared by Standard and the 80-class model") +
+        t("VOC 和 COCO 共有的 20 类", "20 classes shared by VOC and COCO") +
         " · COCO val2017 · " +
         t("5,000 张", "5,000 images") +
         " · " +
         (webScore ? "Wasm · " + webScore : "C++ · " + v.shared);
+    if (modelName === "swiftbox")
+      byId("method").textContent += t(
+        " 标准版还沿物体四边测量颜色变化，再校正两次位置。",
+        " Standard also measures color changes along each edge and refines the box twice."
+      );
     if (!v.compact && state.mode === 3)
       byId("method").textContent += t(
         " 合并视图时，小目标在粗网格中的权重较低。",
@@ -1682,7 +1742,16 @@ async function switchModel(id) {
     const [wasm, params] = m.compact
       ? [
           await bytes(m.wasm),
-          { compact: true, margins: id === "c100", packed: id === "pin", names: k.names, fixed: m.fixed, height: m.height, slots: m.slots },
+          {
+            compact: true,
+            margins: id === "c100",
+            packed: id === "pin",
+            names: k.names,
+            fixed: m.fixed,
+            height: m.height,
+            slots: m.slots,
+            work: m.work,
+          },
         ]
       : await Promise.all([bytes(k.wasm), bytes(m.params)]);
     let runtime = wasm;
@@ -1718,7 +1787,7 @@ async function switchModel(id) {
 }
 byId("quick").onclick = () => {
   if (state.loading) return;
-  variant.value = variants[modelName]?.compact ? "swiftbox" : "c100";
+  variant.value = variants[modelName]?.compact ? "swiftbox" : "s10";
   variant.dispatchEvent(new Event("change"));
 };
 variant.onchange = async () => {
@@ -1801,7 +1870,7 @@ function paint(force = false) {
   ctx.drawImage(source, 0, 0);
   if (!byId("overlay").checked && !force) return;
   const segmenting = maskEditor.paint(force);
-  const z = Math.max(0.6, canvas.width / Math.max(220, canvas.clientWidth || 730));
+  const z = Math.max(0.6, canvas.width / Math.max(220, canvas.clientWidth || 730), canvas.height / Math.max(160, canvas.clientHeight || 640));
   const line = Math.max(2, Math.round(2.5 * z)),
     size = Math.round(14 * z),
     height = Math.round(25 * z);
@@ -1833,11 +1902,12 @@ function paint(force = false) {
       cost = Infinity;
     const right = left + w,
       bottom = top + h;
+    const ys = top + bottom > canvas.height ? [bottom, top - height] : [top - height, bottom];
     const tag = [
-      [left, top - height],
-      [left, bottom],
-      [right - ww, top - height],
-      [right - ww, bottom],
+      [left, ys[0]],
+      [left, ys[1]],
+      [right - ww, ys[0]],
+      [right - ww, ys[1]],
       [right, top],
       [left - ww, top],
       [left, top],
@@ -2248,4 +2318,9 @@ async function start() {
   }
 }
 const maskEditor = createMaskEditor();
+// Re-size captions when the phone rotates, without running inference again.
+if ("ResizeObserver" in window)
+  new ResizeObserver(() => {
+    if (state.ready && state.width && video.paused) paint();
+  }).observe(canvas);
 start();
