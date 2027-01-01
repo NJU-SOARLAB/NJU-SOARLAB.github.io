@@ -10,10 +10,10 @@
     <meta name="theme-color" content="#006a5b" />
     <meta
       name="description"
-      content="SwiftBox 是在手机和电脑浏览器里本地运行的紧凑目标检测器，无神经网络。Try fast, private object detection with your camera, photos and videos."
+      content="HeurSwiftBox 在手机和电脑本地运行目标检测和实例分割。Try compact non-neural object detection and instance segmentation."
     />
-    <title>SwiftBox · 本地目标检测 | SOARLAB</title>
-    <link rel="stylesheet" href="./theme.css?v=b359c9b4efca" />
+    <title>HeurSwiftBox · 本地检测与分割 | SOARLAB</title>
+    <link rel="stylesheet" href="./theme.css?v=928f10eee41e" />
     <link rel="preload" as="image" href="./cyclist.webp?v=1c88aae40c80" />
     <link rel="canonical" href="https://www.soar-lab.org/swiftbox/" />
   </head>
@@ -26,9 +26,10 @@
               <rect width="36" height="36" rx="10" fill="#006a5b" />
               <path d="M8 14 V9 H14 M22 9 H28 V14 M28 22 V27 H22 M14 27 H8 V22" stroke="#dbfff5" stroke-width="2.3" fill="none" />
               <rect x="13" y="14" width="10" height="8" rx="1.5" fill="#7cf6be" /></svg
-            >SwiftBox
+            >HeurSwiftBox
           </h1>
           <a href="https://www.soar-lab.org/" rel="noreferrer">SOARLAB</a>
+          <a href="https://github.com/NJU-SOARLAB/HeurSwiftBox" class="repo" target="_blank" rel="noreferrer">GitHub ↗</a>
           <button id="language" aria-label="Switch language / 切换语言">EN</button>
         </div>
         <div class="actions">
@@ -50,6 +51,12 @@
         <div class="bytes"><small id="sourceLabel"></small><strong id="sourceSize"></strong></div>
         <div class="bytes"><small id="engineLabel"></small><strong id="engineSize"></strong></div>
         <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
+        <div id="maskCost" hidden>
+          <div id="combined">
+            <b>SwiftMask</b><span id="maskCodeBytes"></span><span id="maskEngineBytes"></span> <b data-en="Total">检测＋分割</b
+            ><span id="totalCodeBytes"></span><span id="totalEngineBytes"></span>
+          </div>
+        </div>
         <details id="compare" hidden>
           <summary id="compareTitle"></summary>
           <div class="columns">
@@ -73,7 +80,23 @@
       <div class="layout">
         <section>
           <div class="panel">
-            <div class="line titlebar"><strong id="name">载入示例…</strong><span class="muted" id="dims"></span></div>
+            <div class="line titlebar">
+              <div class="taskbar" role="group" aria-label="Task / 任务">
+                <button id="boxesTask" aria-pressed="true">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M3 9V4h5M16 4h5v5M21 15v5h-5M8 20H3v-5" />
+                    <rect x="7" y="8" width="10" height="8" rx="1" /></svg
+                  ><span data-en="Detect">检测</span>
+                </button>
+                <button id="maskTask" aria-pressed="false">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path fill="currentColor" fill-opacity=".18" d="M4 10Q3 6 8 5L14 3Q21 4 20 9L18 17Q16 21 11 20L5 18Q2 17 4 10Z" />
+                    <path d="M8 14l3-5 4 5" /></svg
+                  ><span data-en="Segment">分割</span><small id="maskBadge"></small>
+                </button>
+              </div>
+              <div class="mediaTitle"><strong id="name">载入示例…</strong><span class="muted" id="dims"></span></div>
+            </div>
             <div id="stage" class="empty">
               <canvas id="canvas" width="960" height="604" aria-label="带目标框的检测画面"></canvas
               ><video id="video" muted playsinline webkit-playsinline></video>
@@ -85,8 +108,23 @@
               <input type="range" id="seek" aria-label="视频位置" min="0" max="1000" value="0" /><span id="time" class="muted"></span
               ><button id="stop" data-en="Close">关闭</button>
             </div>
+            <div id="maskTools" hidden>
+              <div class="editbar">
+                <select id="maskPick" aria-label="Selected instance / 选中目标"></select>
+                <button id="addBox" aria-pressed="false" data-en="Draw box">框选</button>
+                <button id="keep" aria-pressed="false" data-en="+ Keep">＋ 前景</button>
+                <button id="drop" aria-pressed="false" data-en="− Erase">− 背景</button>
+                <button id="undoMask" data-en="Undo">撤销</button>
+              </div>
+              <div class="line maskInfo"><span id="maskHint" role="status"></span><span id="maskTime"></span></div>
+              <div class="line exports">
+                <button class="text" id="removeBox" data-en="Delete box" hidden>删除框</button>
+                <button id="maskPNG" data-en="Mask PNG">掩码 PNG</button>
+                <button class="primary" id="cutoutPNG" data-en="Cutout PNG">透明抠图 PNG</button>
+              </div>
+            </div>
             <div class="line bar">
-              <label class="toggle"><input type="checkbox" id="overlay" checked /><span data-en="Boxes">显示标注</span></label>
+              <label class="toggle"><input type="checkbox" id="overlay" checked /><span data-en="Overlay">显示标注</span></label>
               <div class="actions">
                 <button id="save" disabled data-en="Save image">保存标注图</button><button id="json" disabled data-en="Export JSON">导出 JSON</button>
               </div>
@@ -163,6 +201,13 @@
         <summary id="categoryCount" data-en="Categories and method">类别与检测原理</summary>
         <p id="classes"></p>
         <div id="sourceFiles"><a id="getModel"></a><a id="getSource"></a><a id="getWasm"></a><a id="getArchive" hidden></a></div>
+        <div id="maskFiles">
+          <a id="maskSource"></a><a id="maskWasm"></a
+          ><a href="https://github.com/NJU-SOARLAB/HeurSwiftBox/tree/main/mask" target="_blank" rel="noreferrer" data-en="Method and results ↗"
+            >分割方法与实测 ↗</a
+          >
+        </div>
+        <p id="maskNote"></p>
         <p id="method"></p>
         <p id="allRasters"></p>
         <p id="measure"></p>
@@ -177,11 +222,12 @@
         </p>
       </details>
       <footer>
-        <span>SwiftBox · <span data-en="Object detection without neural networks">无神经网络目标检测</span></span
+        <span>HeurSwiftBox · Heuristic Learning</span
+        ><a href="https://github.com/NJU-SOARLAB/HeurSwiftBox" target="_blank" rel="noreferrer" data-en="Source on GitHub ↗">GitHub 源码 ↗</a
         ><a id="home" href="https://www.soar-lab.org/zh/open-source/">SOARLAB ↗</a>
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=6bc9c2504fd1" defer></script>
+    <script src="./app.js?v=257e9bec9ad9" defer></script>
   </body>
 </html>
