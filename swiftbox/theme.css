@@ -958,9 +958,9 @@ html[lang="en"] #stage.over::after {
 #footprint {
   display: flex;
   align-items: center;
-  gap: 0;
   flex-wrap: wrap;
-  padding: 14px 20px;
+  column-gap: 32px;
+  padding: 14px 18px;
   margin-bottom: 16px;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -969,34 +969,54 @@ html[lang="en"] #stage.over::after {
 #footprint .bytes {
   display: flex;
   flex-direction: column;
-  min-width: 150px;
-  padding-right: 24px;
-}
-#footprint .bytes + .bytes {
-  border-left: 1px solid var(--line);
-  padding-left: 24px;
+  min-width: 144px;
 }
 #footprint small {
   font-size: 13px;
-  color: var(--ink);
-  font-weight: 550;
+  color: var(--soft);
+  font-weight: 600;
+  white-space: nowrap;
 }
-#modelSize,
-#engineSize {
+#footprint .bytes strong {
   font:
-    650 25px/1.35 ui-monospace,
+    650 23px/1.32 ui-monospace,
     monospace;
   letter-spacing: -0.7px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
-#modelSize {
-  color: var(--strong);
+#footprint .major {
+  min-width: 204px;
+  padding: 8px 17px 6px;
+  border-radius: 10px;
+  background: #00584f;
+  color: #fff;
+}
+#footprint .major small {
+  color: #b9ffe1;
+  font-weight: 650;
+}
+#footprint .major strong {
+  font-size: 33px;
+  line-height: 1.18;
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+@media (prefers-color-scheme: dark) {
+  #footprint .major {
+    background: #9cf2d9;
+    color: #093c32;
+  }
+  #footprint .major small {
+    color: #155348;
+  }
 }
 .parts {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex: 1;
-  gap: 12px;
+  gap: 8px 20px;
   flex-wrap: wrap;
   color: var(--soft);
   font-size: 13px;
@@ -1004,58 +1024,7 @@ html[lang="en"] #stage.over::after {
 #quick {
   padding: 6px 2px;
   min-height: 36px;
-}
-@media (max-width: 970px) {
-  #footprint .parts {
-    flex: 1 0 100%;
-    margin-top: 5px;
-    gap: 2px 6px;
-  }
-}
-@media (max-width: 600px) {
-  #footprint {
-    border-radius: 12px;
-    padding: 10px 14px 5px;
-    margin-bottom: 8px;
-  }
-  #footprint .bytes {
-    min-width: 0;
-    flex: 1;
-    padding-right: 0;
-  }
-  #footprint .bytes + .bytes {
-    padding-left: 16px;
-  }
-  #modelSize,
-  #engineSize {
-    font-size: clamp(18px, 5.6vw, 23px);
-  }
-  #footprint small {
-    font-size: 12px;
-  }
-  #footprint .parts {
-    margin-top: 1px;
-    font-size: 11px;
-    line-height: 1.4;
-  }
-  #quick {
-    font-size: 12px;
-    min-height: 30px;
-    padding: 4px 0;
-  }
-  #byteDetails {
-    padding: 4px 0;
-  }
-}
-
-#quick {
   max-width: 100%;
-}
-#sourceSize {
-  font:
-    650 25px/1.35 ui-monospace,
-    monospace;
-  letter-spacing: -0.7px;
 }
 #modeNote {
   margin: -7px 0 15px;
@@ -1070,10 +1039,6 @@ html[lang="en"] #stage.over::after {
 #sourceFiles a {
   font-weight: 550;
 }
-#rasterLine {
-  flex-wrap: wrap;
-  align-items: baseline;
-}
 #raster {
   overflow-wrap: anywhere;
 }
@@ -1083,50 +1048,66 @@ html[lang="en"] #stage.over::after {
     margin-top: 3px;
   }
 }
-@media (max-width: 600px) {
+@media (max-width: 720px) {
   #footprint {
-    padding: 10px 12px 6px;
+    column-gap: clamp(7px, 2.75vw, 16px);
+    padding: 9px 10px 6px;
+    margin-bottom: 8px;
+    border-radius: 12px;
   }
-  #footprint .bytes + .bytes {
-    padding-left: 10px;
+  #footprint .bytes {
+    min-width: 0;
+    flex: 1 1 0;
   }
-  #modelSize,
-  #engineSize,
-  #sourceSize {
-    font-size: clamp(14px, 4.65vw, 21px);
-    white-space: nowrap;
+  #footprint .bytes strong {
+    font-size: clamp(14px, 4.2vw, 21px);
   }
   #footprint small {
     font-size: clamp(10px, 2.95vw, 12px);
-    white-space: nowrap;
+    color: var(--ink);
   }
+  #footprint .major {
+    min-width: 0;
+    flex: 1.12 1 0;
+    padding: 6px clamp(6px, 2vw, 12px);
+    border-radius: 8px;
+  }
+  #footprint .major strong {
+    font-size: clamp(17px, 5.6vw, 28px);
+  }
+  #footprint .parts {
+    margin-top: 2px;
+    font-size: 11px;
+    line-height: 1.4;
+    gap: 2px 6px;
+  }
+  #quick {
+    font-size: 12px;
+    min-height: 30px;
+    padding: 4px 0;
+  }
+  #byteDetails {
+    padding: 4px 0;
+  }
+}
+@media (max-width: 600px) {
   .modes button {
     padding: 5px 3px;
   }
 }
 @media (max-width: 365px) {
   #footprint {
-    padding: 9px 8px 4px;
+    column-gap: 6px;
+    padding: 7px 7px 4px;
   }
-  #footprint .bytes + .bytes {
-    padding-left: 6px;
+  #footprint .major {
+    padding: 6px 5px;
   }
   .modes button {
     font-size: 13px;
   }
 }
 
-.tiny #modelSize {
-  color: var(--ink);
-}
-.tiny #sourceSize {
-  color: var(--strong);
-}
-#sourceSize,
-#modelSize,
-#engineSize {
-  font-variant-numeric: tabular-nums;
-}
 #modeNote {
   line-height: 1.45;
 }

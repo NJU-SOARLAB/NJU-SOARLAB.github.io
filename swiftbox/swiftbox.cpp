@@ -9,137 +9,137 @@
 #include<stddef.h>
 #include<utility>
 #include<vector>
+#define O(e,l)for(int e=0;e<l;e++)
+#define aG(e,l)for(int e=0;e<l;++e)
 #define a float
-#define an std::
-#define ab for(int
+#define al std::
 #define t return
-#define c int
 #define q const
-#define bG __attribute__((visibility("default")))
-#define aD ;for(
-#define O .data()
-#define bT constexpr
-#define v auto
-#define T struct
-#define D an max(
-#define as ab i=0;i<
-#define H an min(
-#define ao )t false;
-#define Y an abs(
-#define aq .resize(
+#define c int
+#define bF __attribute__((visibility("default")))
+#define P .data()
+#define bP constexpr
+#define z auto
+#define S struct
 #define K score
-#define ck .candidates
-#define aB ab n=0;n<
-#define z ;if(
-#define cE false;
-#define cl false
-#define aP threshold
-#define aJ inline
-#define aV continue;
-#define eI u.aW(),u.aW(),u.aW(),u.aW(
-#define au ;i++)
+#define ch .candidates
+#define D al max(
+#define J al min(
+#define ao )t false;
+#define X al abs(
+#define aq .resize(
+#define x ;if(
+#define aH false
+#define aM threshold
+#define ax inline
+#define aT continue;
+#define eJ u.aU(),u.aU(),u.aU(),u.aU(
 #define R void
-#define ad ){if(
-#define bp sb_detector
-#define bb sb_box
-#define aX unsigned
-#define V size
-#define av .label
-#define aE stride
-#define at [b]
-#define bc an sqrt(
-#define aw .aK()
-#define bh density
-#define cF }namespace sb{
-#define dv template<class
-#define aY B.bq(f
-#define J (b
-#define bU sb_options
-#define bV ab b=0;b<
-#define Q b)
-#define cG SB_MAX_PASSES
-#define by .begin()
-#define aF ae<a>
-#define bd ;n++)
-#define bW }else if(
-#define bH uint32_t
-#define cm c af,c ah,
-#define aQ b[i]
-#define ee q{aR u;as 8 au u.g[i]=g[i]
-#define ef (c f,c k,c x,c y)
-#define bX an copy_n
-#define cn b.passes
-#define cH =c(u.cI())
-#define az bool
-#define aC .5f
-#define bz static
-#define bY *(j+1)
-#define co break;}}
-#define cp .clear()
-#define dw /((p+.02f)*e.
-#define eg dv It,class eJ>aJ R
-#define bZ (q dx&B
-#define Z 1.f
-#define bj .h at
-#define fR ef q{v o=ii O+k bY,b=ii O+y bY;t J
-#define ca .end()
-#define cZ .push_back
-#define eK ||af<1||af>65536||ah<1||ah>65536||
-#define aS c d
-#define aT );}}
-#define br b[n]
-#define bI [i+n]
-#define ai d)
-#define cq [k*j+f]
-#define cr ;b[p+
-#define cs ,k,x,y)
-#define ct ((R)0)
-#define cJ operator
-#define cK ab k=0;k<
-#define cL ab f=0;f<
-#define da an fill_n
-#define cM ;as ag au
-#define cN ){b.V=
-#define aZ )q{t
-#define aj 0.f
-#define dy x0,y0,x1,y1
-#define dz SB_BALANCED
-#define eL ca,[](q cu&W,q cu&r){t W.K>r
-#define eM (q eN&C,q a*data,cO*eO,c A){
-#define cP Y b.g[
-#define eP ii aq(j+1)*(m+1));da(ii O,j+
-#define db nullptr;
-#define dc an array<
-#define eh (It g,It e
-#define ei c n=c(an floor(
+#define bt ;for(
+#define bl sb_detector
+#define aZ sb_box
+#define aV unsigned
+#define U size
+#define at .label
+#define am ){if(
+#define aC stride
+#define ar [b]
+#define ba al sqrt(
+#define bQ for(c
+#define G (b
+#define au .aI()
+#define be density
+#define cA }namespace sb{
+#define dt template<class
+#define aW B.bm(h
+#define bR sb_options
+#define cB SB_MAX_PASSES
+#define bu .begin()
+#define ed )q{aN u;O(e,8)u.g[e]=g[e]
+#define cC ;O(e,ae)
+#define bS }else if(
+#define bG uint32_t
+#define ci c af,c ag,
+#define aO ad<a>
+#define aP b[e]
+#define ee (c h,c k,c w,c y)
+#define bT al copy_n
+#define cD =c(u.cE())
+#define az .5f
+#define aA bool
+#define bv static
+#define bU *(j+1)
+#define cj break;}}
+#define ck .clear()
+#define cT O(l,as)
+#define du /((p+.02f)*f.
+#define ef dt It,class eK>ax R
+#define bV (q dv&B
+#define cF b.passes
+#define Y 1.f
+#define fQ ee q{z o=ii P+k bU,b=ii P+y bU;t G
+#define bg .i ar
+#define aa b)
+#define bW .end()
+#define cU O(e,A)
+#define cV .push_back
+#define eL ||af<1||af>65536||ag<1||ag>65536||
+#define aQ c d
+#define aR );}}
+#define bH [e+l]
+#define cl [k*j+h]
+#define cm ;b[p+
+#define cn ,k,w,y)
+#define co ((R)0)
+#define cG operator
+#define cW al fill_n
+#define cH ){b.U=
+#define dw O(e,ab){
+#define aX )q{t
+#define bX b[l].
+#define bw bt z&
+#define ah 0.f
+#define dx x0,y0,x1,y1
+#define dy SB_BALANCED
+#define an d)
+#define eM bW,[](q cp&W,q cp&s){t W.K>s
+#define eN (q eO&C,q a*data,cI*eP,c A){
+#define cJ X b.g[
+#define cX );}ax a
+#define bx bt c
+#define eQ ii aq(j+1)*(n+1));cW(ii P,j+
+#define eR bQ l=16;l<32;l++)b bH=g bH
+#define cY al array<
+#define eg (It g,It f
+#define eh c l=c(al floor(
+#define ei ;O(l,A){if
 #define ej .emplace_back(
-#define eQ ab n=16;n<32 bd b bI=g bI
-#define bk h[d
-#define bA data
-#define bl c b
-#define ek ){cQ=cE t 0;}
-#define cb );}aJ
-#define dA SB_DETAIL
-#define dB .first[i]
-#define bs b ck
-#define cR sizeof
-#define cS size_t
-#define dd M[i][n]
-#define de SB_FAST
-#define eR fR[x]-o[x])-J[f]-o[f]
-#define bB true
-#define aG aC)
-#define aH bT c
-#define dC an memcpy
-#define dD aB ar bd
-#define eS *int64_t J)/(4*ai),
-#define bJ ax(f
-#define bK g[3]
-#define bL q bb
-#define bM c l
-#define df assign
-#define dg ar==20
-#define dh as A au
-#define el aB A;n++ad
-#define eT eh,It end,eJ dE){an
-extern "C"{typedef T bp bp;typedef T{a dy;a K;c label;}bb;typedef T{c V;c candidates;c bh;a aP;a nms;c passes;}bU;enum sb_format{SB_BGR=0,SB_RGB=1,SB_BGRA=2,SB_RGBA=3};enum sb_preset{de=0,dz=1,dA=2,SB_QUALITY=3};enum{cG=18};cF eg fS eT partial_sort(g,e,end,dE);}eg cv eh,eJ dE){an sort(g,e,dE);}eg fT eT nth_element(g,e,end,dE);}dv It>aJ R cv eh){cv(g,e,[](v W,v r){t W<r;});}cF dv dF>using ae=an vector<dF>;using ak=aX char;aH di=4;aH fU=320;aJ c cc(c f,c Q{t D 0,H f,Q cb a cT(a f,a b,a ai{t D b,H d,f)cb a sq(a f){t f*f;}T bi{c dy;c j(aZ x1-x0;}c m(aZ y1-y0;}c aK(aZ j()*m(aT;aJ c eU(bi g,bi e){t D 0,H g.x1,e.x1)-D g.x0,e.x0))*D 0,H g.y1,e.y1)-D g.y0,e.y0)cb a gN(bi g,bi e){c i=eU(g,e);t a(i)/D 1,g aw+e aw-i);}T dG{ak e,B,u,U;};T eV{c g,e,h;};aJ eV eW(c i,bl,aS ad b>2*ai{t{c((4*i+1)eS c((4*i+3)eS 128};}a o=(i+aG*a J)/d-aC;ei o));t{cc(n,b-1),cc(n+1,b-1),c((o-n)*256+aG};}T fV{a U,W,r,fW;};T fX{a dj[8],dH[8];};T aL{a f,k;aL cJ+(aL g aZ{f+g.f,k+g.k};}aL cJ-(aL g aZ{f-g.f,k-g.k};}a bt(aZ f+k;}};T eX{T eY{a f,k,g,e;ak i,n;int8_t L,P;};bz aH bC=64,dI=2*bC+1;c dJ[511]{};eY eZ[dI*dI]{};bz c dK(bl ad b<=24)t b z b<=40)t 24+J-24)*2 z b<=56)t 56+J-40)*4;t 120+J-56)*17;}eX(){ab r=0;r<=255;r++){c i=0;while(i<bC&&2*r>dK(i)+dK(i+1))i++;dJ[255+r]=bC+i;dJ[255-r]=bC-i;}ab k=-bC;k<=bC;k++)ab f=-bC;f<=bC;f++){bM=dK(Y f)),p=dK(Y k));c s=D l,p),w=H l,p);a M=a(w)/D 1,s);a b=M*(2.54f-.54f*M)z p>l)b=4.f-b z(f<0)!=(k<0))b=8.f-b z k<0)b+=8.f;a bt=s+.375f*w;a bu=s<3?aj:Z/(Z+.005f*bt);aS=c J);a e=bt*bu*J-ai;eZ[(k+bC)*dI+f+bC]={l*bu,p*bu,bt*bu-e,e,ak(d&7),ak((d+1)&7),int8_t((d&8)?-1:1),int8_t(((d+1)&8)?-1:1)};}}q eY&cJ()(c f,c k aZ eZ[dJ[k+255]*dI+dJ[f+255]];}};T dx{c j=0,m=0;c aA=0,cd=0,bv=4;a sx=0,sy=0;ae<dG>dk;ae<eV>dl;ae<aL>ii;ae<fX>ce;ae<fV>dL;R fa(cm c V){bl=D af,ah);j=D 16,c(a(V)*af/(di*Q+aG);m=D 16,c(a(V)*ah/(di*Q+aG);aS=H j,m);bv=D di,(fU+d-1)/ai;sx=a(af)/j;sy=a(ah)/m;aA=j*bv;cd=m*bv;}R resize(q ak*d,cm c aE,bM,az p,c V){fa(af,ah,V);dk aq aA*cd);dl aq aA);cL aA;++f){dl[f]=eW(f,af,aA);dl[f].g*=l;dl[f].e*=l;}cK cd;++k){v r=eW(k,ah,cd);q ak*g=d+cS(r.g)*aE,*e=d+cS(r.e)*aE;dG*fY=dk O+k*aA;cL aA;++f){v P=dl[f];v dm=[&](c Q{c o=g[P.g+b]*(256-P.h)+g[P.e+b]*P.h;c N=e[P.g+b]*(256-P.h)+e[P.e+b]*P.h;t ak((o*(256-r.h)+N*r.h+32768)>>16);};ak s=dm(p?2:0),w=dm(1),G=dm(p?0:2);fY[f]={s,w,G,ak((G+2*w+s+2)>>2)};}}}R fZ(){bz q eX ga;ce.df(j*m,{});dL.df(j*m,{});eP 1,aL{});c cw=D 1,bv/di);ab d=0;d<m;d++){aL s{};ii[(d+1)bY]={};ab l=0;l<j;l++){c N=d*j+l;v&B=ce[N];c U=0,W=0,r=0,S=0;aL p{};ab w=0;w<bv;w++){c k=d*bv+w;q dG*o=dk O+k*aA;q dG*P=o-H k,cw)*aA,*e=o+H cd-1-k,cw)*aA;ab G=0;G<bv;G++){c f=l*bv+G;v C=o[f];U+=C.U;W+=C.u-C.B;r+=C.e-C.B;S+=D C.u,D C.e,C.B))-H C.u,H C.B,C.e));c aa=c(o[H aA-1,f+cw)].U)-o[D 0,f-cw)].U;c al=c(e[f].U)-P[f].U;q v&b=ga(aa,al);p.f+=b.f;p.k+=b.k;B.dj[b.i]+=b.g;B.dj[b.n]+=b.e;B.dH[b.i]+=b.g*b.L;B.dH[b.n]+=b.e*b.P;}}a M=Z/(bv*bv)z bv!=di)aB 8 bd{B.dj[n]*=16*M;B.dH[n]*=16*M;}dL[N]={U*M,W*M,r*M,S*M};s=s+aL{p.f*M,p.k*M};ii[(d+1)bY+l+1]=ii[d bY+l+1]+s;}}}R bw(q ak*b,cm c aE,aS,az l,c V,az p=cl){resize J,af,ah,aE,d,l,V)z p)cK cd;k++)an reverse(dk O+k*aA,dk O+(k+1)*aA);fZ();}aL bq eR aT;aH ar=20;aH gb=8;aH gO=8;aH fb=80;T bD{a f,k,x,y,gc;a j(aZ x-f;}a m(aZ y-k;}a aK(aZ j()*m(aT;aJ a dM(bD g,bD e){t D aj,H g.x,e.x)-D g.f,e.f))*D aj,H g.y,e.y)-D g.k,e.k));}T fc{a mu,aM,dn,gd,bE,ge,gf,gg;};using cO=dc a,ar>;T gh{c fd,label;a h[fb];};T gi{a bq=0,bu=0,be=-8,X=0,fe=0,dN=0;R add(a M,a j,a aI,a Q{a g=M*j;bq+=g;bu+=j z M>be){be=M;dN=b;}if(M>aI)X++;fe+=j*D M-.6f,aj);}R em(a*h,a M)q{h[0]=be;h[1]=M-be;h[2]=bq/(bu+.01f);h[3]=M-h[2];h[4]=fe/(bu+.75f);h[5]=bu;h[6]=X;h[7]=dN;}};T gj{ae<cO>M;ae<c>cx;ae<gh>cf;R en(q bD*ay,c A,q cO*aI,q fc*st,c G,a af,a ah,q a*cU,c aE){cf cp;M aq A)z A<1)t;cx aq A);a aa=1/af,al=1/ah;G=H A,G);cO be,ax{},s{};be.fill(-1000.f);dh{dD{a o=(aI[i][n]-st[n].mu)*st[n].aM;dd=o;be[n]=D o,be[n]);ax[n]+=o;s[n]+=o*o;}}dD{ax[n]/=A;s[n]=bc D.01f,s[n]/A-ax[n]*ax[n]));}bV ar;b++){an iota(cx by,cx ca,0);v gk=[&](c g,c e){t M[g]at>M[e]at;};fS(cx by,cx by+G,cx ca,gk);ab P=0;P<G;P++){c i=cx[P];a L=M[i]at;v e=ay[i];a aK=e aw;q v&l=st at;cf ej);v&aN=cf.back();aN.fd=i;aN av=b;a*h=aN.h;a N=-20,ba=-20,cy=0,dp=0;c dq=0;aB ar;n++ad n==Q aV N=D N,dd);ba=D ba,be[n]);cy+=dd;dp+=sq(dd);dq+=dd>L;}h[0]=L;h[1]=L-be at;h[2]=P;h[3]=L-N;h[4]=N;h[5]=cy;h[6]=dp;h[7]=L-ba;h[8]=dq;h[9]=ax at;h[10]=s at;h[11]=(L-ax at)/s at;h[12]=aI[i]at;h[13]=be at;h[14]=L-ax at;h[15]=e.gc;a dO=e.j()/(e.j()+e.m()),V=bc aK*aa*al);a bf=(e.k+e.y)*al-1,gl=(e.f+e.x)*aa-1;h[16]=V;h[17]=dO;h[18]=(dO-l.dn)*l.gd;h[19]=Y h[18]);h[20]=Y gl);h[21]=bf;h[22]=Y bf);h[23]=Y bf-l.gg);h[24]=l.gf;h[25]=(V-l.bE)*l.ge;h[26]=e.j()*aa;h[27]=e.m()*al;h[28]=(e.f<=.01f)+(e.x>=af-.01f)+(e.k<=.01f)+(e.y>=ah-.01f);h[29]=D h[26],h[27]);h[30]=l.bE;h[31]=l.dn;gi eo,bm,dP;a p=0,dQ=0,ff=0,fg=0,fh=0;a bn=-10.f;el i==n)aV v g=ay[n];a S=dM(g,e);a w=M[n]at z S<.02f*aK){bn=D bn,w);aV}a d=S/(aK+g aw-S)z d<.055f)aV a W=S/H aK,g aw)z W>.57f ad g aw<aK)eo.add(w,W*d,L,ai;else bm.add(w,W*d,L,ai;}if(d>.18f){dP.add(w,d*d,L,ai;a j=sq(D.0f,w-.15f))*d*d;p+=j;dQ+=j*((g.f+g.x)-(e.f+e.x));ff+=j*((g.k+g.y)-(e.k+e.y));fg+=j*g.j();fh+=j*g.m(aT eo.em(h+32,L);bm.em(h+40,L);dP.em(h+48,L);h[56]=eo.be-bm.be;h[57]=h[34]-h[42];h[58]=Y dQ)dw j());h[59]=Y ff)dw m());h[60]=fg dw j());h[61]=fh dw m());h[62]=p;h[63]=L-bn z cU){aH gm[]={9,10,11,12,19,26,33,40,41,42,43,44,45,46};aB 14 bd h[64+n]=cU[aE*i+gm[n]];}h[78]=L+2.f*V-.35f*be at;h[79]=L+.75f*(h[36]-h[44]aT}};T dR{ak dy;dR()=default;dR ef:x0(ak(f)),y0(ak(k)),x1(ak(x)),y1(ak(y)){}cJ bi(aZ{dy};}c aK(aZ bi(*this)aw;}};T cu:dR{a K;};T ep{c af=0,ah=0,fi=-1;ae<dR>ay;ae<an pair<c,c>>bF;R en(c j,c m,c bh ad j==af&&m==ah&&bh==fi)t;af=j;ah=m;fi=bh;ay cp;bz bT a s[]={.564f,.740f,.944f,1.217f,1.545f,1.927f};bF cp;a w=bh>0?4.75f:6.25f;a bE=bh>0?1.314f:1.375f aD a L=w;L<1.25f*bc a(j*m));L*=bE){for(a g:s){c x=c(L*g+aG,y=c(L/g+aG z x>j*1.17f||y>m*1.17f||x<3||y<3)aV bF ej H j,x),H m,y)aT bF ej j,m);cv(bF by,bF ca);bF.erase(an unique(bF by,bF ca),bF ca);a ac=bh>1?.165f:bh==1?.215f:.245f aD v[x,y]:bF){q bM=D 1,c(x*ac+aG),p=D 1,c(y*ac+aG);bl=(j-x+l-1)/l,d=(m-y+p-1)/p;ab n=0;n<=d bd{c k=(n*(m-y)+d/2)/D 1,ai;ab i=0;i<=b au{c f=(i*(j-x)+b/2)/D 1,Q;ay cZ({f,k,f+x,k+y}aT}}};aH aO=48;aJ R fj bZ,bi e,a*Q{c f=e.x0,k=e.y0,x=e.x1,y=e.y1;c j=x-f,m=y-k;aS=(j+5)/8,l=(m+5)/8;c U=H f,ai,u=H B.j-x,ai,P=H k,l),r=H B.m-y,l);aL ba=aY cs;a aK=a(j*m),bf=Z/aK;a ax=ba.bt()*bf;a aM=Z/(ax+5.f);a w=a(j)/B.j,G=a(m)/B.m;a bm=a(j)/(j+m);b[0]=w;b[1]=G;b[2]=w*G;b[3]=Y w-G);b[4]=Y a(x+f)/B.j-Z);b[5]=a(y+k)/B.m-Z;b[6]=Y b[5]);b[7]=bm;b[8]=Y bm-aG;b[9]=aM;b[10]=ax;b[11]=ba.f*bf*aM;a N=aj,S=aj,aa=10.f;v aU=[&](c p,aL g,aL bn,aL dO,a dP,a al,az aN){a h=Z/dP;a A=(aN?g.f:g.k)*h,C=(aN?g.k:g.f)*h;a s=al>0?dO.bt()/al:ax;a dp=(aN?bn.f:bn.k)*h;a dq=A/(2.f+dp*aC+C*.75f+ax*.25f);a dQ=(A-aC*s)/(5.f+s*aC+ax)cr 0]=A*aM cr 1]=C*aM cr 2]=dp*aM cr 3]=s*aM cr 4]=dq cr 5]=dQ cr 6]=al==0;N+=A;S+=s;aa=H aa,dq);};aU(12,aY,k,f+d,y),aY+d,k,f+2*d,y),aY-U,k,f,y),d*m,U*m,bB);aU(19,B.bq(x-d cs,B.bq(x-2*d,k,x-d,y),B.bq(x,k,x+u,y),d*m,u*m,bB);aU(26,aY,k,x,k+l),aY,k+l,x,k+2*l),aY,k-P,x,k),l*j,P*j,cl);aU(33,aY,y-l,x,y),aY,y-2*l,x,y-l),aY,y,x,y+r),l*j,r*j,cl);b[40]=N*aM;b[41]=S*aM;b[42]=aa;b[43]=(N+4.f)/(S+12.f);b[44]=aY+d,k+l,x-d,y-l).bt()/((j-2*ai*(m-2*l))*aM;b[45]=Y b[12]-b[19])+Y b[26]-b[33]);b[46]=H b[17],b[24])+H b[31],b[38]);b[47]=Z;}aH fk=96;T aR{a g[8];aR cJ+(q aR&e)ee+e.g[i];t u;}aR cJ-(q aR&e)ee-e.g[i];t u;}aR er(a Q ee*b;t u;}a bg(c Q q{t D aj,g[b+4]-sq(g at));}a cV(q aR&C aZ Y g[0]-C.g[0])+.75f*(Y g[1]-C.g[1])+Y g[2]-C.g[2])aT;T fl{c j=0,m=0;ae<aR>ii;R bw bZ){j=B.j;m=B.m;eP 1,aR{});cK m;k++){aR es{};ii[(k+1)bY]={};cL j;f++){v g=B.dL cq;a ce=0 aD a r:B.ce cq.dj)ce+=r*(Z/16.f);es=es+aR{{g.U,g.W,g.r,ce,sq(g.U),sq(g.W),sq(g.r),sq(ce)}};ii[(k+1)bY+f+1]=ii[k bY+f+1]+es;}}}aR aK eR);}aR ax ef q{t aK(f cs.er(Z/((y-k)*(x-f)));}R gn bZ,bi w,a*h)q{fj(B,w,h);c f=w.x0,k=w.y0,x=w.x1,y=w.y1;c p=(x-f+5)/8,s=(y-k+5)/8;c g=D 0,f-p*2),e=D 0,k-s*2);c G=H j,x+p*2),N=H m,y+s*2);v r=aK(f cs;v b=r.er(Z/w aw);v l=(aK(g,e,G,N)-r).er(Z/D 1,(G-g)*(N-e)-w aw));v bm=bJ+p,k+s,x-p,y-s);a S=bc b.bg(0)+aC*J.bg(1)+b.bg(2))+100.f);h[48]=b.bg(0);h[49]=b.bg(1)+b.bg(2);h[50]=b.bg(3)/sq(5+b.bK);h[51]=b.cV(l)/S;h[52]=cP 0]-l.g[0]);h[53]=cP 1]-l.g[1])+cP 2]-l.g[2]);h[54]=b.cV(bm)/S;h[55]=J.bK+3.f)/(l.bK+5.f);h[56]=J.bg(0)+200)/(l.bg(0)+400);h[57]=J.bg(3)+36)/(l.bg(3)+36);h[58]=cP 1])+cP 2]);h[59]=cP 0]-128);a aa=10.f,aN=aj,ba=aj,bf=aj;v dS=[&](aS,q aR&in,q aR&am,q aR&go){a al=in.cV(am);a bn=b.cV(am);a U=bc 100+in.bg(0)+am.bg(0));bk]=al/S;bk+1]=al/U;bk+2]=(bn-b.cV(in))/S;bk+3]=al/(go.cV(in)+10.f);bk+4]=Y in.g[0]-am.g[0])/(in.bK+am.bK+10);bk+5]=Y in.g[1]-am.g[1])+Y in.g[2]-am.g[2]);bk+6]=Y in.bK-am.bK)/J.bK+5);bk+7]=bc in.bg(3)+1)/(in.bK+5);aa=H aa,bk]);aN+=bk];ba+=bk+3];bf+=bk+2];};dS(60,bJ,k,f+p,y),f>g?ax(g,k,f,y):l,bJ+p,k,f+2*p,y));dS(68,ax(x-p cs,G>x?ax(x,k,G,y):l,ax(x-2*p,k,x-p,y));dS(76,bJ,k,x,k+s),k>e?bJ,e,x,k):l,bJ,k+s,x,k+2*s));dS(84,bJ,y-s,x,y),N>y?bJ,y,x,N):l,bJ,y-2*s,x,y-s));h[92]=aa;h[93]=aN;h[94]=ba;h[95]=bf;}};T gp{a dr[aO]{};a K bZ,bi u)q{c f=u.x0,k=u.y0,x=u.x1,y=u.y1;c j=x-f,m=y-k,b=(j+5)/8,d=(m+5)/8;aL s=aY cs;aL U=aY,k,f+b,y),g=B.bq(x-b cs;aL P=aY,k,x,k+ai,e=aY,y-d,x,y);a l=j/a(B.j),p=m/a(B.m);a N=(f+x)/a(B.j)-Z,w=(k+y)/a(B.m)-Z;a dn=a(j)/(j+m);v o=dr;a L=o[0]*l+o[1]*p+o[2]*l*p+o[3]*Y l-p)+o[4]*Y N)+o[5]*w+o[6]*Y w)+o[7]*dn+o[8]*Y dn-aG+o[47];a G=s.bt(),S=Z/(G+5.f*j*m);a aa=(U.f*(o[12]+o[40])+g.f*(o[19]+o[40])+U.k*o[13]+g.k*o[20]+o[45]*Y U.f-g.f))*j/b;a al=(P.k*(o[26]+o[40])+e.k*(o[33]+o[40])+P.f*o[27]+e.f*o[34]+o[45]*Y P.k-e.k))*m/d;t L+o[10]*G/(j*m)+(o[9]*j*m+o[11]*s.f+aa+al)*S;}R gq bZ,q ep&g,c A,ae<cu>&am)q{am cp;am.reserve(g.ay.V())aD v u:g.ay)am cZ({u,K(B,u)})z c(am.V())>A){fT(am by,am by+A,am eL.K;});am aq A aT};template<c gr>T fm{c bN=0,cg=0;a ch=0;ae<ak>et;aF fn,fo;dv dT>az dU(dT&u ad bN<1||bN>6||cg<1||cg>2048 ao ch=u.aW();et aq cg*bN)aD v&h:et){h=u.bO()z h>=gr ao}u.bP(fn,cg*bN);t u.bQ(fo,cg,1<<bN);}a fp(q a*h)q{a r=ch;ab i=0,n=0;i<cg au{bl=0;ab m=0;m<bN;m++,n++)b|=(h[et[n]]>fn[n])<<m;r+=fo[(i<<bN)+b];}t r*2.f;}a K(q a*h aZ Z/(Z+an exp(cT(-fp(h),-40.f,40.f))aT;T gs{gp fq;fm<fk>bR;a ch=aj,dm=aj;R K bZ,q ep&g,c bo,fl&dV,ae<cu>&fr)q{fq.gq(B,g,bo,fr);dV.bw(B)aD v&e:fr){a h[fk];dV.gn(B,e,h);e.K=bR.fp(h)+ch*(h[0]+h[1])+dm*e.K;}}bz R gt(ae<cu>&eu,ae<cu>&am,c A,a aP){am cp;cv(eu by,eu eL.K;})aD v&b:eu){c aK=b aw;az d=bB aD v&l:am ad eU J,l)*(1+aP)>aP*(aK+l aw)){d=cE co if(ai{am cZ J)z c(am.V())==A)co}};aH bx=24;aH cz=8*8*bx+aO;aH cW=(cz-aO)/2;T dW{a h[bx];};T ev{c j=0,m=0,ac=1;ae<dW>cX;ae<dW>ew;R bw bZ,c aE){ac=aE;j=(B.j+ac-1)/ac;m=(B.m+ac-1)/ac;ew aq 2*j);cX aq j*m);cK m;++k){cL j;++f){v&g=cX cq;g={};c A=0;ab n=k*ac;n<H(k+1)*ac,B.m);++n)ab i=f*ac;i<H(f+1)*ac,B.j);++i){v&W=B.ce[n*B.j+i];v p=B.dL[n*B.j+i];bV 8;++Q{g bj+=W.dj at;g.h[8+b]+=W.dH at;}g.h[16]+=p.U;g.h[17]+=p.W;g.h[18]+=p.r;g.h[19]+=p.fW;++A;}a M=Z/A;bV 20;++Q g bj*=M;bV 8;++Q g.h[20]+=g bj;}}cK m;k++){v*w=cX O+k*j;v*d=ew O+(k%2)*j;bX(w,j,ai;q v*N=k?ew O+((k+1)%2)*j:d,*S=k+1<m?w+j:d;cL j;f++){c U=f?f-1:f,u=f+1<j?f+1:f;a*h=w[f].h;v&o=d[f];v cy=[&](c Q{t(N[f]bj+S[f]bj+d[U]bj+d[u]bj)*.25f;};a bt=cy(20),s=o.h[20];a aM=Z/(.57f*s+.43f*bt+37.f);a l[16];bV 8;b++){a W=(.68f*o bj+.32f*cy J))*aM;a G=(.68f*o.h[b+8]+.32f*cy J+8))*aM;h at=bc H.50f,W)*.50f);l at=W+G;l[b+8]=W-G;}bV 8;b++){a r=(l[2*b]*2.f+l[2*b+1]+l[(2*b+15)&15])*.25f;h[b+8]=bc cT(r,0,aG*aG;}h[16]=(o.h[16]-128.f)*(Z/290.f);h[17]=cT(o.h[17]/137.f,-aC,aG;h[18]=cT(o.h[18]/137.f,-aC,aG;h[19]=H aC,o.h[19]/190.f);h[20]=s/(s+225.f)*aC;h[21]=cT((o.h[16]-cy(16))*.0065f,-aC,aG;h[22]=(s-bt)*aM*.22f;h[23]=.25f;}}}R ex(bi p,a*ai q{q a w=p.j()/(6.f*ac),G=p.m()/(6.f*ac);a x0=a(p.x0)/ac-aC-aC*w,y0=a(p.y0)/ac-aC-aC*G;c s[8],N[8];a S[8];as 8;++i){a f=x0+w*i;ei f));s[i]=cc(n,j-1);N[i]=cc(n+1,j-1);S[i]=f-n z f<-.55f||f>j-.45f)s[i]=-1;}as 8;++i){a k=y0+G*i z k<-.55f||k>m-.45f){da(d,bx*8,aj);d+=8*bx;aV}ei k));v o=cX O+cc(n,m-1)*j,aa=cX O+cc(n+1,m-1)*j;a h=k-n;ab l=0;l<8;++l,d+=bx){c U=s[l],u=N[l];a g=S[l]z U<0){da(d,bx,aj);aV}a W=(1-g)*(1-h),r=g*(1-h),P=(1-g)*h,L=g*h;bV bx;++Q d at=W*o[U]bj+r*o[u]bj+P*aa[U]bj+L*aa[u]bj;}}}};T fs{dc ev,4>ey;R bw bZ){as 4 au ey[i].bw(B,1<<i);}R ex(q dx&ds,bi e,a*Q q{c g=e aw;aS=(g>=100)+(g>=400)+(g>=1600);ey[d].ex(e,Q;fj(ds,e,b+8*8*bx aT;cF cF aH ft=4;aH cA=bx*ft*ft;aH ag=32;aJ c gu(c n){t n<8?(-n&7):(n<16?8+((4-n)&7):n cb R gv(q ev&dt,c f,c k,a*Q{ab n=-1;n<=2;++n){q v*o=dt.cX O+cc(k+n,dt.m-1)*dt.j z f>=1&&f+2<dt.j){dC J,o+f-1,4*cR(dW));}else{ab i=-1;i<=2 au dC J+(i+1)*bx,o+cc(f+i,dt.j-1),cR(dW));}b+=4*bx;}}T dX{c X=0;aF ez;aF eA,fu,eB;R set(q a*o,q a*d,q a*L,c Q{X=b;bM=cA+1;ez.df(o,o+l*ag);eA.df(d,d+b*ag);fu.df(L,L+b*ag);eB aq Q;aB b bd{a M=0 cM M+=sq(d[n*ag+i]);eB[n]=-aC*M;}}R gw(q a*d,a*Q q{bX(ez O,ag,Q;v*dr=ez O+ag;as cA;i++,dr+=ag){a f=d[i];aB ag bd br+=f*dr[n];}gx J);}bz R gx(a*Q{a d=aj cM d+=aQ*aQ;a bE=bc ag/(d+Z))cM aQ*=bE;}c gy(q a*r)q{v*C=eA O;a b=-1.e10f;aS=0;aB X;n++,C+=ag){a K=0 cM K+=r[i]*C[i];K+=eB[n]z K>Q{d=n;b=K;}}t d;}c bS(aZ X*ag*6;}};aJ R fv(a*r,c A){a bq=0;dh bq+=Y r[i]);a C=bc Z/(bq+1.e-6f));dh r[i]=an copysign(bc Y r[i]))*C,r[i]);}T fw{a first[ag];};T gz{c j,m,ac;ae<fw>bA;ae<uint16_t>eC;R bw(q ev&U,q dX&dY){j=D 0,U.j-1);m=D 0,U.m-1);ac=U.ac;bA aq j*m);eC aq j*m);a bu=a(ac);aH dF=1;cK m;k++){alignas(64)a l[dF][ag];cL j;f++){v r=l[f%dF];{alignas(64)a d[cA];gv(U,f,k,ai;dY.gw(d,r);}bl=dY.gy(r);eC cq=b*ag;v*ax=dY.eA O+b*ag,*p=dY.fu O+b*ag;fw&gA=bA cq cM{a g=(r[i]-ax[i])*p[i];gA dB=bu*g;}}}}R accumulate(bi e,bl,a*r)q{c U=e.x0/ac,P=e.y0/ac;c u=H j,(e.x1-1)/ac),d=H m,(e.y1-1)/ac);bM=(e.x0+e.x1)/(2*ac),p=(e.y0+e.y1)/(2*ac);q a aM=Z/ac z U>=u||P>=ai t;ab k=P;k<d;k++){ab f=U;f<u;f++){c s=eC cq;c w=2+(f>=l)+2*(k>=p);a*h=r+s,*L=h+b,*G=h+w*b;v&W=bA cq cM{h[i]+=W dB;a g=W dB*aM;L[i]+=ac*(g*g-Z);G[i]+=W dB;}}}}};T gB{dc gz,3>fx;R bw(q fs&ap,q dX&dZ){aB 3 bd fx[n].bw(ap.ey[n],dZ);}R bo(bi u,q dX&dZ,a*Q q{aS=dZ.X*ag;da J,dZ.bS(),aj)aD v&C:fx ad u aw>=C.ac*C.ac*12)C.accumulate(u,d,Q;}fv J,d*2);fv J+2*d,d*4 aT;cF static_assert(cR(a)==4&&an numeric_limits<a>::is_iec559,"32-bit IEEE floats required");T dT{q ak*o,*end;az cQ=bB;ak bO(ad o==end ek t*o++;}bH cI(ad end-o<4 ek bH g=bH(o[0])|(bH(o[1])<<8)|(bH(o[2])<<16)|(bH(o[3])<<24);o+=4;t g;}a aW(){aX W=bO();W|=aX(bO())<<8;t fy(W);}a fy(aX W){aX b=(W>>10)&31U,C=W&1023U z b==31U ek if(!Q t a(C)*((W&32768u)?-0x1p-24f:0x1p-24f);bH d=((W&32768u)<<16)|(J+112u)<<23)|(C<<13);a f;dC(&f,&d,4);t f;}R bP(a*r,c A){as A;++i)r[i]=aW();}R bP(aF&r,c A){r aq A);bP(r O,A);}az fz(ae<ak>&am,c A,c p ad p<1||p>8 ao aX C=1u<<p,d[257]{};ak s[4096]aD aX i=0;i<C au{aX X=4096-d[i]z i+1<C){X=bO();X+=aX(bO())<<8;}if(!X||X>4096-d[i]ao da(s+d[i],X,ak(i));d[i+1]=d[i]+X;}bT aX l=1u<<23;aX b=cI()z b<l||b>=(l<<8)ao am aq A)aD ak&r:am){aX P=b&4095;r=s[P];b=J>>12)*(d[r+1]-d[r])+P-d[r];while J<l ad o==end ao b=J<<8)|*o++;}}t cQ&&b==l;}az fA(aF&fB,bl,bM,aS,az s ad d<2||d>8 ao aF bE J);ae<ak>ea z s){c w=bO();c af=bO()z!fz(ea,b,af)ao as b au{aX m=ea[i]+w z m>=124 ao bE[i]=fy(bO()|(m<<8)aT else bP(bE O,Q z!fz(ea,b*l,ai ao fB aq b*l);as b*l au{c p=ea[i]-(1<<(d-1));fB[i]=(d==2?2*p+1:p)*bE[i/l];}t cQ;}az bQ(aF&r,bl,aS ad end-o<b*(2+ai ao aF h;bP(h,Q;r aq b*ai;as b*d au r[i]=h[i/d]*(bO()-128);t cQ;}};aJ c eb(c i,c aU,az Q{c o=i/24,f=o%(aU/2),k=o/(aU/2);aS=i%24;t 24*(aU*k+J?aU-1-f:f))+J?gu(ai:ai;}aJ a fC(a r,c i){t(i&16)?-r:r;}aJ az gC(dT&u,aF&o,aF&eD,aF&L,aF&gD,bl,aS,bM ad b%2||b<2||b>512 ao aF M;u.bP(o O,16)z!u.fA(M,ag,cA/2,d,cl)ao as cA/2 au aB ag bd{a r=M[n*(cA/2)+i];o[(eb(i,4,cl)+1)*ag+n]=r;o[(eb(i,4,bB)+1)*ag+n]=fC(r,n);}c aW=b*ag/2 z!u.bQ(M,b,ag)ao eD aq 2*aW);L aq 2*aW);as aW au{eD[i]=M[i];eD[i+aW]=fC(M[i],i);L[i]=L[i+aW]=M[i+aW];}t u.fA(gD,ar*(cW+6*aW)/64,64,l,bB cb R gE(q a*aI,a*b,aS){as cW au aQ=aI[eb(i,8,cl)]+aI[eb(i,8,bB)];bX(aI+cz-aO,aO,b+cW);aI+=cz;b+=cW+aO;c m=d*ag/2;ab P=0;P<6;P++){bM=P<2?P:P^1;v g=aI+P*(2*m);v e=aI+(l*2+1)*m;as m;i+=ag){aB 16 bd b bI=g bI+e bI z P==1)eQ+e bI;else eQ-e bI;}b+=m;}}T eN{gs cB;dX ci;aF aA;a ch[ar]{};fc fD[ar]{};fm<fb>bR;c bS=0;a fE[18]{};aF eE;az dU(q R*bA,cS bQ ad!bA||bQ<36||bQ>32u*1024*1024||an memcmp(bA,"SBX",3)!=0 ao v aI=static_cast<q ak*>(bA)z aI[3]!='7' ao dT u{aI+4,aI+bQ}z u.cI()!=bQ-12 ao v S=u.cI();bH d=2166136261U aD v l=u.o;l!=u.end;l++)d=(d^*l)*16777619U z d!=S||u.cI()!=(dg?1u:80u)ao bl cH,aa cH;bR.cg cH;bR.bN cH;aX p=u.cI()z(p&~143U)!=112U ao c s=c(p&15)z s<4||s>8||b<1||b>512 ao u.bP(cB.fq.dr,aO);cB.bR.cg cH;cB.bR.bN cH;cB.ch=u.aW()z!cB.bR.dU(u)ao aF o((cA+1)*ag),G,N,L z!gC(u,o,N,L,G,b,s,aa)ao ci.set(o O,N O,L O,Q;c cC=(cz-aO+ci.bS())/2;bS=cC+aO;v gF=[&](a*w){aF fF z!u.bQ(fF,aO,ar)){u.cQ=cE t;}bX(fF O,aO*ar,w);};{aA aq bS*ar);as cC au{a*w=aA O+(i<cW?i:i+aO)*ar;dD w[n]=G[n*cC+i];}gF(aA O+cW*ar);}u.bP(ch,ar)aD v&al:fD){al={eI),eI)};}if(!bR.dU(u)ao if(p&128){u.bP(fE,18)z!u.bQ(eE,dg?29:9,ar)ao}t u.cQ&&u.o==u.end;}};aJ bT v eF=[](bL&g,bL&e){t g.K>e.K;};aJ a du(bL&e){t(e.x1-e.x0)*(e.y1-e.y0 cb a fG(bL&o,bL&Q{t D aj,H o.x1,b.x1)-D o.x0,b.x0))*D aj,H o.y1,b.y1)-D o.y0,b.y0)cb a eG(bL&o,bL&Q{a d=fG(o,Q;t d/(du(o)+du J)-d+1.e-8f cb c gG(bL*ay,c X,a aP,bb*l){c A=0;as X au{v e=ay[i];a d=.7f;aB X bd{q v&b=ay[n]z b av==e av&&b.K>e.K)d=D d,fG(e,Q/H du(e),du J)));}e.K*=Z-1.5f*(d-.7f)z e.K>=aP)l[A++]=e;}t A;}T fH{dc bb,160>ay;c A,cw;};aJ c fI(q fH*G,c p,bb*cf,c bm,a aP,a nms,c aU,ae<bb>&bo){q az S=p>3;q a bn=aU?.60f:S?.65f:.83f;bo cp;bo.reserve(p*G[0].ay.V());ab r=0;r<p;r++){as G[r].A au{v b=G[r].ay[i];a V=aU?bc du J))/aU:0;a dN=aU?H.61f,.49f+.32f*V):S?.59f:.35f;a d=0,aa=0,f=0,k=0,x=0,y=0;ab n=-1;n<p;n++ad r==n)aV q v&al=G[n<0?r:n];a N=aU?H Z,V*al.cw/120.f):Z;aa+=N;a s=n<0?b.K:aj;bL*l=n<0?&b:db ab aN=0;n>=0&&aN<al.A;aN++){q v&w=al.ay[aN]z w.K<=s)break z w av!=b av)aV a ba=eG J,w)z ba<=dN)aV a g=w.K*H Z,ba*2.2f)z g>s){s=g;l=&w;}}if(l ad aU){N*=1+s;aa+=aC*N;}a j=s*N;d+=j;f+=l->x0*j;k+=l->y0*j;x+=l->x1*j;y+=l->y1*j;}}a K=S?d/aa:.32f*b.K+.68f*d/p;K=K/(K+(Z-K)*bn)z K>=aP&&d>aj)bo cZ({f/d,k/d,x/d,y/d,K,b av}aT cv(bo by,bo ca,eF);c A=0 aD v&b:bo){az bf=bB;el b av==cf[n]av&&eG J,cf[n])>nms){bf=cE co if(bf){cf[A++]=b z A>=bm)co t A;}cF aH cY=4;bz aJ R gH eM a cD[cY][ar];aB cY;++n)bX(C.ch,ar,cD[n]);bM=C.bS;bV l;++Q{q a*o=C.aA O+b*ar;aB cY;++n){a f=bA[n*l+b];ab d=0;d<ar;++ai cD[n][d]+=f*o[d];}}aB A;++n)bX(cD[n],ar,eO[n]O);}bz R gI eM gH(C,bA,eO,A);}T gJ{eN C;c ec=0;c ed[cG][2]{};dx B;fs ap;fl dV;gB fJ;gj fK;ep fL;aF aI,cC,cU;ae<cu>fM,eH;ae<bD>ay;ae<cO>cD;ae<bb>cj;c fN(q ak*bf,cm c aE,c format,q bU&s,bb*b,c bm,az aa=cl){B.bw(bf,af,ah,aE,3+(format>>1),format&1,s.V,aa);ed[ec][0]=B.aA;ed[ec++][1]=B.cd;ct;fL.en(B.j,B.m,s.bh);c bo=H 5600,D 360,10*s ck-150));C.cB.K(B,fL,bo,dV,fM);C.cB.gt(fM,eH,s ck,.55f);c A=c(eH.V())z!A)t 0;ct;ap.bw(B);fJ.bw(ap,C.ci);ct;ay aq A);cD aq A);cU aq A*aO);cC aq cY*C.bS);aI aq cz+C.ci.bS());as A;i+=cY){c al=H cY,A-i);aB al bd{v u=eH bI;ay bI={u.x0*B.sx,u.y0*B.sy,u.x1*B.sx,u.y1*B.sy,u.K};a*f=aI O;ap.ex(B,u,f);bX(f+cz-aO,aO,cU O+(i+n)*aO);fJ.bo(u,C.ci,f+cz);gE(f,cC O+n*C.bS,C.ci.X);}gI(C,cC O,cD O+i,al);}ct;fK.en(ay O,A,cD O,C.fD,gb,a(af),a(ah),cU O,aO);ct;cj cp aD v&N:fK.cf){a bn=C.bR.K(N.h);v e=ay[N.fd];cj cZ({e.f,e.k,H a(af),e.x),H a(ah),e.y),bn,N av});}ct;cv(cj by,cj ca,eF);c X=0 aD v&e:cj ad e.K<s.aP)break;az aN=bB;bD g{e.x0,e.y0,e.x1,e.y1,aj};as X au{v&w=aQ z w av!=e av)aV bD M{w.x0,w.y0,w.x1,w.y1,aj}z dM(g,M)*(Z+s.nms)>s.nms*(g aw+M aw)){aN=cE co if(aN){b[X++]=e z X==bm)co as X au{v&l=aQ;bD g{l.x0,l.y0,l.x1,l.y1,aj};a f=0,k=0,x=0,y=0,p=0 aD v&d:cj ad d av!=l av)aV bD e{d.x0,d.y0,d.x1,d.y1,aj}z dM(g,e)*1.31f<=.31f*(g aw+e aw))aV a j=d.K*bc d.K);p+=j;f+=d.x0*j;k+=d.y0*j;x+=d.x1*j;y+=d.y1*j;}if(p>1.e-18f){l.x0=f/p;l.y0=k/p;l.x1=H a(af),x/p);l.y1=H a(ah),y/p aT c G=0;as X au{bD g{aQ.x0,aQ.y0,aQ.x1,aQ.y1,0};az ba=cE aB G;n++ad br av!=aQ av)aV bD e{br.x0,br.y0,br.x1,br.y1,0};a S=dM(g,e),p=g aw+e aw z S*1.52f>.52f*p||(S>.94f*H g aw,e aw)&&S*1.30f>.30f*p)){ba=bB;co if(!ba)b[G++]=aQ;}ct z aa)aB G bd{a U=br.x0;br.x0=af-br.x1;br.x1=af-U;}t G;}c gK(bb*b,c A,cm q bU&N,bb*S,c aa){c X=0;dc bb,160>fO;cO fP{};if bT(dg)dh{v&r=fP[aQ av];r=D r,aQ.K);}dh{v e=aQ;a L=e.K;a j=(e.x1-e.x0)/af,m=(e.y1-e.y0)/ah,u=bc j*m),g=j/(j+m);a f=Y(e.x0+e.x1)*aC/af-aG,k=(e.y0+e.y1)*aC/ah;a d=0,G=0,p=0,s=0;el n==i)aV q v&l=br z l av==e av)d=D d,l.K);else{G=D G,l.K);p=D p,eG(e,l)*l.K);}s+=l.K;}a h[]={1,j,m,u,g,f,k,Y k-aG,j*m,Y g-aG,d,G,p,s,p/(L+.04f),s/(1+s),d/(L+.04f),a(L>ai};a al[]={1,u,g,k,f,p,s,d,L};a w=0;aB 18 bd w+=C.fE[n]*h[n];v M=C.eE O aD a r:al){w+=M[e av]*r;M+=ar;}if bT(dg)dD if(n!=e av)w+=M[e av*ar+n]*fP[n];e.K=L/(L+(1-L)*an exp(cT(-w,-16.f,16.f)))z e.K>=N.aP)fO[X++]=e;}X=gG(fO O,X,N.aP,Q;cv J,b+X,eF);X=H X,aa);bX J,X,S);t X;}c gL(q ak*G,c j,c m,c aE,c N,q bU&b,bb*p,c s){ec=0 z cn==1)t fN(G,j,m,aE,N,b,p,s);fH w[cG]{};as cn au{bU d=b;d.aP=.001f;d.nms=.37f;az S=i==1 z cn>3){bz bT uint16_t l[cG][3]={{352,210,0},{293,183,1},{488,354,0},{248,165,0},{392,260,1},{576,400,1},{324,200,2},{224,160,1},{496,360,1},{312,200,0},{408,272,0},{536,370,0},{640,440,0},{298,190,3},{704,510,1},{748,560,0},{304,385,4},{272,280,0}};d.V=an clamp J.V*l[i][0]/352,64,768);d ck=an clamp J ck*l[i][1]/210,1,1024);S=(l[i][2]&1)!=0;d.bh=D b.bh,l[i][2]>>1);bW i==1){d.V=D 64,b.V*5/6);d ck=D 1,bs*7/8);bW i==2){d.V=H 768,b.V*25/18);d ck=H 1024,bs*27/16);}v&r=w[i];r.cw=d.V;r.A=fN(G,j,m,aE,N,d,r.ay O,c(r.ay.V()),S);}if J.passes>3&&!C.eE.empty()){bb aa[160];q c A=fI(w,cn,aa,160,.003f,b.nms,D j,m),cj);t gK(aa,A,j,m,b,p,s);}t fI(w,cn,p,s,b.aP,b.nms,0,cj aT;}T bp:sb::gJ{};extern "C"{bG c sb_resolution(cm c V,c*j,c*m ad!j||!m eK V<64||V>768)t-1;sb::dx ds;ds.fa(af,ah,V);*j=ds.aA;*m=ds.cd;t 0;}bG c sb_last_resolution(q bp*m,bl,c*j,c*ah ad!m||!j||!ah||b<0||b>=m->ec)t-1;*j=m->ed at[0];*ah=m->ed at[1];t 0;}bG bp*sb_create(q R*gM,cS A){try{an unique_ptr<bp>m(new bp)z!m->C.dU(gM,A))t db t m.release();}catch(...){t db}}bG R sb_destroy(bp*m){delete m;}bG q char*sb_backend(q bp*m ad!m)t db t "portable";}bG q char*sb_label(c i){bz q char*q b[]={"aeroplane","bicycle","bird","boat","bottle","bus","car","cat","chair","cow","diningtable","dog","horse","motorbike","person","pottedplant","sheep","sofa","train","tvmonitor"};static_assert(cR J)/cR J[0])==sb::ar,"check label list");t i>=0&&i<sb::ar?aQ:db}bG bU sb_defaults(c Q{switch J){case de:t{192,72,0,.28f,.37f,1};case SB_QUALITY:t{352,210,0,.28f,.45f,cG};case dA:t{288,160,0,.28f,.38f,3};default:t{288,160,0,.28f,.37f,1};}}bG bU sb_settings(q bp*m,aS){v b=sb_defaults(ai z!m)t b;if bT(sb::dg ad m->C.ci.X<=8 ad d==de cN 160;bs=48;bW d==dz cN 208;bs=84;bW d==dA cN 240;bs=112;}bW m->C.ci.X<=16 ad d==de){bs=64;bW d==dz cN 240;bs=112;}bW d==de cN 224;bs=80;bW d==dA cN 352;bs=210;}}t b;}bG c sb_detect(bp*m,q aX char*l,cm c aE,aS,q bU*p,bb*s,c w ad!m||!l||!s||w<1 eK d<0||d>3||aE<af*(3+d/2)||cS(aE)>SIZE_MAX/cS(ah))t-1;v b=p?*p:sb_settings(m,dz);v fQ=[](a f){bH A=0;dC(&A,&f,cR(f));t(A&0x7f800000u)!=0x7f800000u;}z!fQ J.nms)||!fQ J.aP)||b.V<64||b.V>768||bs<1||bs>1024||b.bh<0||b.bh>2||cn<1||cn>cG||!J.nms>aj&&b.nms<=Z)||!J.aP>=aj&&b.aP<=Z))t-1;try{t m->gL(l,af,ah,aE,d,b,s,w);}catch(...){t-2;}}}
+#define bh i[d
+#define dz SB_DETAIL
+#define dA .first[e]
+#define bn b ch
+#define cK sizeof
+#define cL size_t
+#define cZ M[e][l]
+#define da nullptr
+#define db SB_FAST
+#define ek ;O(h,j){
+#define eS fQ[w]-o[w])-G[h]-o[h]
+#define by true
+#define bz data
+#define bA c b
+#define aD az)
+#define aE bP c
+#define dB al memcpy
+#define dC bx e=0;e
+#define eT *int64_t G)/(4*an),
+#define bI av(h
+#define bJ g[3]
+#define bK c m
+#define bL q aZ
+#define dc assign
+#define dd as==20
+#define el {de=aH;t 0;
+#define em O(k,n)
+#define eU eg,It end,eK dD){al
+extern "C"{typedef S bl bl;typedef S{a dx;a K;c label;}aZ;typedef S{c U;c candidates;c be;a aM;a nms;c passes;}bR;enum sb_format{SB_BGR=0,SB_RGB=1,SB_BGRA=2,SB_RGBA=3};enum sb_preset{db=0,dy=1,dz=2,SB_QUALITY=3};enum{cB=18};cA ef fR eU partial_sort(g,f,end,dD);}ef cq eg,eK dD){al sort(g,f,dD);}ef fS eU nth_element(g,f,end,dD);}dt It>ax R cq eg){cq(g,f,[](z W,z s){t W<s;});}cA dt dE>using ad=al vector<dE>;using ai=aV char;aE df=4;aE fT=320;ax c bY(c h,c aa{t D 0,J h,aa cX cM(a h,a b,a an{t D b,J d,h)cX sq(a h){t h*h;}S bf{c dx;c j(aX x1-x0;}c n(aX y1-y0;}c aI(aX j()*n(aR;ax c eV(bf g,bf f){t D 0,J g.x1,f.x1)-D g.x0,f.x0))*D 0,J g.y1,f.y1)-D g.y0,f.y0)cX gM(bf g,bf f){c e=eV(g,f);t a(e)/D 1,g au+f au-e);}S dF{ai f,B,u,T;};S eW{c g,f,i;};ax eW eX(c e,bA,aQ am b>2*an{t{c((4*e+1)eT c((4*e+3)eT 128};}a o=(e+aD*a G)/d-az;eh o));t{bY(l,b-1),bY(l+1,b-1),c((o-l)*256+aD};}S fU{a T,W,s,fV;};S fW{a dg[8],dG[8];};S aJ{a h,k;aJ cG+(aJ g aX{h+g.h,k+g.k};}aJ cG-(aJ g aX{h-g.h,k-g.k};}a bo(aX h+k;}};S eY{S eZ{a h,k,g,f;ai e,l;int8_t L,V;};bv aE bB=64,dH=2*bB+1;c dI[511]{};eZ fa[dH*dH]{};bv c dJ(bA am b<=24)t b x b<=40)t 24+G-24)*2 x b<=56)t 56+G-40)*4;t 120+G-56)*17;}eY(){bQ s=0;s<=255;s++){c e=0;while(e<bB&&2*s>dJ(e)+dJ(e+1))e++;dI[255+s]=bB+e;dI[255-s]=bB-e;}bQ k=-bB;k<=bB;k++)bQ h=-bB;h<=bB;h++){bK=dJ(X h)),p=dJ(X k));c r=D m,p),v=J m,p);a M=a(v)/D 1,r);a b=M*(2.54f-.54f*M)x p>m)b=4.f-b x(h<0)!=(k<0))b=8.f-b x k<0)b+=8.f;a bo=r+.375f*v;a bp=r<3?ah:Y/(Y+.005f*bo);aQ=c G);a f=bo*bp*G-an;fa[(k+bB)*dH+h+bB]={m*bp,p*bp,bo*bp-f,f,ai(d&7),ai((d+1)&7),int8_t((d&8)?-1:1),int8_t(((d+1)&8)?-1:1)};}}q eZ&cG()(c h,c k aX fa[dI[k+255]*dH+dI[h+255]];}};S dv{c j=0,n=0;c ay=0,bZ=0,bq=4;a sx=0,sy=0;ad<dF>dh;ad<eW>di;ad<aJ>ii;ad<fW>ca;ad<fU>dK;R fb(ci c U){bA=D af,ag);j=D 16,c(a(U)*af/(df*aa+aD);n=D 16,c(a(U)*ag/(df*aa+aD);aQ=J j,n);bq=D df,(fT+d-1)/an;sx=a(af)/j;sy=a(ag)/n;ay=j*bq;bZ=n*bq;}R resize(q ai*d,ci c aC,bK,aA p,c U){fb(af,ag,U);dh aq ay*bZ);di aq ay);aG(h,ay){di[h]=eX(h,af,ay);di[h].g*=m;di[h].f*=m;}aG(k,bZ){z s=eX(k,ag,bZ);q ai*g=d+cL(s.g)*aC,*f=d+cL(s.f)*aC;dF*fX=dh P+k*ay;aG(h,ay){z V=di[h];z dj=[&](c aa{c o=g[V.g+b]*(256-V.i)+g[V.f+b]*V.i;c N=f[V.g+b]*(256-V.i)+f[V.f+b]*V.i;t ai((o*(256-s.i)+N*s.i+32768)>>16);};ai r=dj(p?2:0),v=dj(1),H=dj(p?0:2);fX[h]={r,v,H,ai((H+2*v+r+2)>>2)};}}}R fY(){bv q eY fZ;ca.dc(j*n,{});dK.dc(j*n,{});eQ 1,aJ{});c cr=D 1,bq/df);O(d,n){aJ r{};ii[(d+1)bU]={};O(m,j){c N=d*j+m;z&B=ca[N];c T=0,W=0,s=0,Q=0;aJ p{};O(v,bq){c k=d*bq+v;q dF*o=dh P+k*ay;q dF*V=o-J k,cr)*ay,*f=o+J bZ-1-k,cr)*ay;O(H,bq){c h=m*bq+H;z C=o[h];T+=C.T;W+=C.u-C.B;s+=C.f-C.B;Q+=D C.u,D C.f,C.B))-J C.u,J C.B,C.f));c Z=c(o[J ay-1,h+cr)].T)-o[D 0,h-cr)].T;c aj=c(f[h].T)-V[h].T;q z&b=fZ(Z,aj);p.h+=b.h;p.k+=b.k;B.dg[b.e]+=b.g;B.dg[b.l]+=b.f;B.dG[b.e]+=b.g*b.L;B.dG[b.l]+=b.f*b.V;}}a M=Y/(bq*bq)x bq!=df)O(l,8){B.dg[l]*=16*M;B.dG[l]*=16*M;}dK[N]={T*M,W*M,s*M,Q*M};r=r+aJ{p.h*M,p.k*M};ii[(d+1)bU+m+1]=ii[d bU+m+1]+r;}}}R br(q ai*b,ci c aC,aQ,aA m,c U,aA p=aH){resize G,af,ag,aC,d,m,U)x p)O(k,bZ)al reverse(dh P+k*ay,dh P+(k+1)*ay);fY();}aJ bm eS aR;aE as=20;aE ga=8;aE gN=8;aE fc=80;S bC{a h,k,w,y,gb;a j(aX w-h;}a n(aX y-k;}a aI(aX j()*n(aR;ax a dL(bC g,bC f){t D ah,J g.w,f.w)-D g.h,f.h))*D ah,J g.y,f.y)-D g.k,f.k));}S fd{a mu,aK,dk,gc,bD,gd,ge,gf;};using cI=cY a,as>;S gg{c fe,label;a i[fc];};S gh{a bm=0,bp=0,bb=-8,ab=0,ff=0,dM=0;R add(a M,a j,a aF,a aa{a g=M*j;bm+=g;bp+=j x M>bb){bb=M;dM=b;}if(M>aF)ab++;ff+=j*D M-.6f,ah);}R en(a*i,a M)q{i[0]=bb;i[1]=M-bb;i[2]=bm/(bp+.01f);i[3]=M-i[2];i[4]=ff/(bp+.75f);i[5]=bp;i[6]=ab;i[7]=dM;}};S gi{ad<cI>M;ad<c>cs;ad<gg>cb;R eo(q bC*aw,c A,q cI*aF,q fd*st,c H,a af,a ag,q a*cN,c aC){cb ck;M aq A)x A<1)t;cs aq A);a Z=1/af,aj=1/ag;H=J A,H);cI bb,av{},r{};bb.fill(-1000.f);cU{cT{a o=(aF[e][l]-st[l].mu)*st[l].aK;cZ=o;bb[l]=D o,bb[l]);av[l]+=o;r[l]+=o*o;}}cT{av[l]/=A;r[l]=ba D.01f,r[l]/A-av[l]*av[l]));}O(b,as){al iota(cs bu,cs bW,0);z gj=[&](c g,c f){t M[g]ar>M[f]ar;};fR(cs bu,cs bu+H,cs bW,gj);O(V,H){c e=cs[V];a L=M[e]ar;z f=aw[e];a aI=f au;q z&m=st ar;cb ej);z&aB=cb.back();aB.fe=e;aB at=b;a*i=aB.i;a N=-20,aY=-20,ct=0,dl=0;c dm=0;cT{if(l==aa aT N=D N,cZ);aY=D aY,bb[l]);ct+=cZ;dl+=sq(cZ);dm+=cZ>L;}i[0]=L;i[1]=L-bb ar;i[2]=V;i[3]=L-N;i[4]=N;i[5]=ct;i[6]=dl;i[7]=L-aY;i[8]=dm;i[9]=av ar;i[10]=r ar;i[11]=(L-av ar)/r ar;i[12]=aF[e]ar;i[13]=bb ar;i[14]=L-av ar;i[15]=f.gb;a dN=f.j()/(f.j()+f.n()),U=ba aI*Z*aj);a bc=(f.k+f.y)*aj-1,gk=(f.h+f.w)*Z-1;i[16]=U;i[17]=dN;i[18]=(dN-m.dk)*m.gc;i[19]=X i[18]);i[20]=X gk);i[21]=bc;i[22]=X bc);i[23]=X bc-m.gf);i[24]=m.ge;i[25]=(U-m.bD)*m.gd;i[26]=f.j()*Z;i[27]=f.n()*aj;i[28]=(f.h<=.01f)+(f.w>=af-.01f)+(f.k<=.01f)+(f.y>=ag-.01f);i[29]=D i[26],i[27]);i[30]=m.bD;i[31]=m.dk;gh ep,bi,dO;a p=0,dP=0,fg=0,fh=0,fi=0;a bj=-10.f ei(e==l)aT z g=aw[l];a Q=dL(g,f);a v=M[l]ar x Q<.02f*aI){bj=D bj,v);aT}a d=Q/(aI+g au-Q)x d<.055f)aT a W=Q/J aI,g au)x W>.57f am g au<aI)ep.add(v,W*d,L,an;else bi.add(v,W*d,L,an;}if(d>.18f){dO.add(v,d*d,L,an;a j=sq(D.0f,v-.15f))*d*d;p+=j;dP+=j*((g.h+g.w)-(f.h+f.w));fg+=j*((g.k+g.y)-(f.k+f.y));fh+=j*g.j();fi+=j*g.n(aR ep.en(i+32,L);bi.en(i+40,L);dO.en(i+48,L);i[56]=ep.bb-bi.bb;i[57]=i[34]-i[42];i[58]=X dP)du j());i[59]=X fg)du n());i[60]=fh du j());i[61]=fi du n());i[62]=p;i[63]=L-bj x cN){aE gl[]={9,10,11,12,19,26,33,40,41,42,43,44,45,46};O(l,14)i[64+l]=cN[aC*e+gl[l]];}i[78]=L+2.f*U-.35f*bb ar;i[79]=L+.75f*(i[36]-i[44]aR}};S dQ{ai dx;dQ()=default;dQ ee:x0(ai(h)),y0(ai(k)),x1(ai(w)),y1(ai(y)){}cG bf(aX{dx};}c aI(aX bf(*this)au;}};S cp:dQ{a K;};S er{c af=0,ag=0,fj=-1;ad<dQ>aw;ad<al pair<c,c>>bE;R eo(c j,c n,c be am j==af&&n==ag&&be==fj)t;af=j;ag=n;fj=be;aw ck;bv bP a r[]={.564f,.740f,.944f,1.217f,1.545f,1.927f};bE ck;a v=be>0?4.75f:6.25f;a bD=be>0?1.314f:1.375f bt a L=v;L<1.25f*ba a(j*n));L*=bD){for(a g:r){c w=c(L*g+aD,y=c(L/g+aD x w>j*1.17f||y>n*1.17f||w<3||y<3)aT bE ej J j,w),J n,y)aR bE ej j,n);cq(bE bu,bE bW);bE.erase(al unique(bE bu,bE bW),bE bW);a ac=be>1?.165f:be==1?.215f:.245f bt z[w,y]:bE){q bK=D 1,c(w*ac+aD),p=D 1,c(y*ac+aD);bA=(j-w+m-1)/m,d=(n-y+p-1)/p bx l=0;l<=d;l++){c k=(l*(n-y)+d/2)/D 1,an dC<=b;e++){c h=(e*(j-w)+b/2)/D 1,aa;aw cV({h,k,h+w,k+y}aR}}};aE aL=48;ax R fk bV,bf f,a*aa{c h=f.x0,k=f.y0,w=f.x1,y=f.y1;c j=w-h,n=y-k;aQ=(j+5)/8,m=(n+5)/8;c T=J h,an,u=J B.j-w,an,V=J k,m),s=J B.n-y,m);aJ aY=aW cn;a aI=a(j*n),bc=Y/aI;a av=aY.bo()*bc;a aK=Y/(av+5.f);a v=a(j)/B.j,H=a(n)/B.n;a bi=a(j)/(j+n);b[0]=v;b[1]=H;b[2]=v*H;b[3]=X v-H);b[4]=X a(w+h)/B.j-Y);b[5]=a(y+k)/B.n-Y;b[6]=X b[5]);b[7]=bi;b[8]=X bi-aD;b[9]=aK;b[10]=av;b[11]=aY.h*bc*aK;a N=ah,Q=ah,Z=10.f;z aS=[&](c p,aJ g,aJ bj,aJ dN,a dO,a aj,aA aB){a i=Y/dO;a A=(aB?g.h:g.k)*i,C=(aB?g.k:g.h)*i;a r=aj>0?dN.bo()/aj:av;a dl=(aB?bj.h:bj.k)*i;a dm=A/(2.f+dl*az+C*.75f+av*.25f);a dP=(A-az*r)/(5.f+r*az+av)cm 0]=A*aK cm 1]=C*aK cm 2]=dl*aK cm 3]=r*aK cm 4]=dm cm 5]=dP cm 6]=aj==0;N+=A;Q+=r;Z=J Z,dm);};aS(12,aW,k,h+d,y),aW+d,k,h+2*d,y),aW-T,k,h,y),d*n,T*n,by);aS(19,B.bm(w-d cn,B.bm(w-2*d,k,w-d,y),B.bm(w,k,w+u,y),d*n,u*n,by);aS(26,aW,k,w,k+m),aW,k+m,w,k+2*m),aW,k-V,w,k),m*j,V*j,aH);aS(33,aW,y-m,w,y),aW,y-2*m,w,y-m),aW,y,w,y+s),m*j,s*j,aH);b[40]=N*aK;b[41]=Q*aK;b[42]=Z;b[43]=(N+4.f)/(Q+12.f);b[44]=aW+d,k+m,w-d,y-m).bo()/((j-2*an*(n-2*m))*aK;b[45]=X b[12]-b[19])+X b[26]-b[33]);b[46]=J b[17],b[24])+J b[31],b[38]);b[47]=Y;}aE fl=96;S aN{a g[8];aN cG+(q aN&f ed+f.g[e];t u;}aN cG-(q aN&f ed-f.g[e];t u;}aN es(a b ed*b;t u;}a bd(c aa q{t D ah,g[b+4]-sq(g ar));}a cO(q aN&C aX X g[0]-C.g[0])+.75f*(X g[1]-C.g[1])+X g[2]-C.g[2])aR;S fm{c j=0,n=0;ad<aN>ii;R br bV){j=B.j;n=B.n;eQ 1,aN{});em{aN et{};ii[(k+1)bU]={}ek z g=B.dK cl;a ca=0 bt a s:B.ca cl.dg)ca+=s*(Y/16.f);et=et+aN{{g.T,g.W,g.s,ca,sq(g.T),sq(g.W),sq(g.s),sq(ca)}};ii[(k+1)bU+h+1]=ii[k bU+h+1]+et;}}}aN aI eS);}aN av ee q{t aI(h cn.es(Y/((y-k)*(w-h)));}R gm bV,bf v,a*i)q{fk(B,v,i);c h=v.x0,k=v.y0,w=v.x1,y=v.y1;c p=(w-h+5)/8,r=(y-k+5)/8;c g=D 0,h-p*2),f=D 0,k-r*2);c H=J j,w+p*2),N=J n,y+r*2);z s=aI(h cn;z b=s.es(Y/v au);z m=(aI(g,f,H,N)-s).es(Y/D 1,(H-g)*(N-f)-v au));z bi=bI+p,k+r,w-p,y-r);a Q=ba b.bd(0)+az*G.bd(1)+b.bd(2))+100.f);i[48]=b.bd(0);i[49]=b.bd(1)+b.bd(2);i[50]=b.bd(3)/sq(5+b.bJ);i[51]=b.cO(m)/Q;i[52]=cJ 0]-m.g[0]);i[53]=cJ 1]-m.g[1])+cJ 2]-m.g[2]);i[54]=b.cO(bi)/Q;i[55]=G.bJ+3.f)/(m.bJ+5.f);i[56]=G.bd(0)+200)/(m.bd(0)+400);i[57]=G.bd(3)+36)/(m.bd(3)+36);i[58]=cJ 1])+cJ 2]);i[59]=cJ 0]-128);a Z=10.f,aB=ah,aY=ah,bc=ah;z dR=[&](aQ,q aN&in,q aN&ak,q aN&gn){a aj=in.cO(ak);a bj=b.cO(ak);a T=ba 100+in.bd(0)+ak.bd(0));bh]=aj/Q;bh+1]=aj/T;bh+2]=(bj-b.cO(in))/Q;bh+3]=aj/(gn.cO(in)+10.f);bh+4]=X in.g[0]-ak.g[0])/(in.bJ+ak.bJ+10);bh+5]=X in.g[1]-ak.g[1])+X in.g[2]-ak.g[2]);bh+6]=X in.bJ-ak.bJ)/G.bJ+5);bh+7]=ba in.bd(3)+1)/(in.bJ+5);Z=J Z,bh]);aB+=bh];aY+=bh+3];bc+=bh+2];};dR(60,bI,k,h+p,y),h>g?av(g,k,h,y):m,bI+p,k,h+2*p,y));dR(68,av(w-p cn,H>w?av(w,k,H,y):m,av(w-2*p,k,w-p,y));dR(76,bI,k,w,k+r),k>f?bI,f,w,k):m,bI,k+r,w,k+2*r));dR(84,bI,y-r,w,y),N>y?bI,y,w,N):m,bI,y-2*r,w,y-r));i[92]=Z;i[93]=aB;i[94]=aY;i[95]=bc;}};S go{a dn[aL]{};a K bV,bf u)q{c h=u.x0,k=u.y0,w=u.x1,y=u.y1;c j=w-h,n=y-k,b=(j+5)/8,d=(n+5)/8;aJ r=aW cn;aJ T=aW,k,h+b,y),g=B.bm(w-b cn;aJ V=aW,k,w,k+an,f=aW,y-d,w,y);a m=j/a(B.j),p=n/a(B.n);a N=(h+w)/a(B.j)-Y,v=(k+y)/a(B.n)-Y;a dk=a(j)/(j+n);z o=dn;a L=o[0]*m+o[1]*p+o[2]*m*p+o[3]*X m-p)+o[4]*X N)+o[5]*v+o[6]*X v)+o[7]*dk+o[8]*X dk-aD+o[47];a H=r.bo(),Q=Y/(H+5.f*j*n);a Z=(T.h*(o[12]+o[40])+g.h*(o[19]+o[40])+T.k*o[13]+g.k*o[20]+o[45]*X T.h-g.h))*j/b;a aj=(V.k*(o[26]+o[40])+f.k*(o[33]+o[40])+V.h*o[27]+f.h*o[34]+o[45]*X V.k-f.k))*n/d;t L+o[10]*H/(j*n)+(o[9]*j*n+o[11]*r.h+Z+aj)*Q;}R gp bV,q er&g,c A,ad<cp>&ak)q{ak ck;ak.reserve(g.aw.U())bt z u:g.aw)ak cV({u,K(B,u)})x c(ak.U())>A){fS(ak bu,ak bu+A,ak eM.K;});ak aq A aR};template<c gq>S fn{c bM=0,cc=0;a cd=0;ad<ai>eu;aO fo,fp;dt dS>aA dT(dS&u am bM<1||bM>6||cc<1||cc>2048 ao cd=u.aU();eu aq cc*bM)bw i:eu){i=u.ce()x i>=gq ao}u.cf(fo,cc*bM);t u.cP(fp,cc,1<<bM,6,aH);}a fq(q a*i)q{a s=cd bx e=0,l=0;e<cc;e++){bA=0 bx n=0;n<bM;n++,l++)b|=(i[eu[l]]>fo[l])<<n;s+=fp[(e<<bM)+b];}t s*2.f;}a K(q a*i aX Y/(Y+al exp(cM(-fq(i),-40.f,40.f))aR;S gr{go fr;fn<fl>bN;a cd=ah,dj=ah;R K bV,q er&g,c bk,fm&dU,ad<cp>&fs)q{fr.gp(B,g,bk,fs);dU.br(B)bw f:fs){a i[fl];dU.gm(B,f,i);f.K=bN.fq(i)+cd*(i[0]+i[1])+dj*f.K;}}bv R gs(ad<cp>&ev,ad<cp>&ak,c A,a aM){ak ck;cq(ev bu,ev eM.K;})bw b:ev){c aI=b au;aA d=by bw m:ak am eV G,m)*(1+aM)>aM*(aI+m au)){d=aH;cj if(an{ak cV G)x c(ak.U())==A)cj}};aE bs=24;aE cu=8*8*bs+aL;aE cQ=(cu-aL)/2;S dV{a i[bs];};S ew{c j=0,n=0,ac=1;ad<dV>cR;ad<dV>ex;R br bV,c aC){ac=aC;j=(B.j+ac-1)/ac;n=(B.n+ac-1)/ac;ex aq 2*j);cR aq j*n);aG(k,n){aG(h,j){z&g=cR cl;g={};c A=0 bx l=k*ac;l<J(k+1)*ac,B.n);++l)bQ e=h*ac;e<J(h+1)*ac,B.j);++e){z&W=B.ca[l*B.j+e];z p=B.dK[l*B.j+e];aG(b,8){g bg+=W.dg ar;g.i[8+b]+=W.dG ar;}g.i[16]+=p.T;g.i[17]+=p.W;g.i[18]+=p.s;g.i[19]+=p.fV;++A;}a M=Y/A;aG(b,20)g bg*=M;aG(b,8)g.i[20]+=g bg;}}em{z*v=cR P+k*j;z*d=ex P+(k%2)*j;bT(v,j,an;q z*N=k?ex P+((k+1)%2)*j:d,*Q=k+1<n?v+j:d ek c T=h?h-1:h,u=h+1<j?h+1:h;a*i=v[h].i;z&o=d[h];z ct=[&](c aa{t(N[h]bg+Q[h]bg+d[T]bg+d[u]bg)*.25f;};a bo=ct(20),r=o.i[20];a aK=Y/(.57f*r+.43f*bo+37.f);a m[16];O(b,8){a W=(.68f*o bg+.32f*ct G))*aK;a H=(.68f*o.i[b+8]+.32f*ct G+8))*aK;i ar=ba J.50f,W)*.50f);m ar=W+H;m[b+8]=W-H;}O(b,8){a s=(m[2*b]*2.f+m[2*b+1]+m[(2*b+15)&15])*.25f;i[b+8]=ba cM(s,0,aD*aD;}i[16]=(o.i[16]-128.f)*(Y/290.f);i[17]=cM(o.i[17]/137.f,-az,aD;i[18]=cM(o.i[18]/137.f,-az,aD;i[19]=J az,o.i[19]/190.f);i[20]=r/(r+225.f)*az;i[21]=cM((o.i[16]-ct(16))*.0065f,-az,aD;i[22]=(r-bo)*aK*.22f;i[23]=.25f;}}}R ey(bf p,a*an q{q a v=p.j()/(6.f*ac),H=p.n()/(6.f*ac);a x0=a(p.x0)/ac-az-az*v,y0=a(p.y0)/ac-az-az*H;c r[8],N[8];a Q[8];aG(e,8){a h=x0+v*e;eh h));r[e]=bY(l,j-1);N[e]=bY(l+1,j-1);Q[e]=h-l x h<-.55f||h>j-.45f)r[e]=-1;}aG(e,8){a k=y0+H*e x k<-.55f||k>n-.45f){cW(d,bs*8,ah);d+=8*bs;aT}eh k));z o=cR P+bY(l,n-1)*j,Z=cR P+bY(l+1,n-1)*j;a i=k-l bx m=0;m<8;++m,d+=bs){c T=r[m],u=N[m];a g=Q[m]x T<0){cW(d,bs,ah);aT}a W=(1-g)*(1-i),s=g*(1-i),V=(1-g)*i,L=g*i;aG(b,bs)d ar=W*o[T]bg+s*o[u]bg+V*Z[T]bg+L*Z[u]bg;}}}};S ft{cY ew,4>ez;R br bV){O(e,4)ez[e].br(B,1<<e);}R ey(q dv&dp,bf f,a*aa q{c g=f au;aQ=(g>=100)+(g>=400)+(g>=1600);ez[d].ey(f,aa;fk(dp,f,b+8*8*bs aR;cA cA aE fu=4;aE cv=bs*fu*fu;aE ae=32;ax c gt(c l){t l<8?(-l&7):(l<16?8+((4-l)&7):l);}ax R gu(q ew&dq,c h,c k,a*aa{bQ l=-1;l<=2;++l){q z*o=dq.cR P+bY(k+l,dq.n-1)*dq.j x h>=1&&h+2<dq.j){dB G,o+h-1,4*cK(dV));}else{bQ e=-1;e<=2;e++)dB G+(e+1)*bs,o+bY(h+e,dq.j-1),cK(dV));}b+=4*bs;}}S dW{c ab=0;aO eA;aO eB,fv,eC;R set(q a*o,q a*d,q a*L,c aa{ab=b;bK=cv+1;eA.dc(o,o+m*ae);eB.dc(d,d+b*ae);fv.dc(L,L+b*ae);eC aq aa;O(l,b){a M=0 cC M+=sq(d[l*ae+e]);eC[l]=-az*M;}}R gv(q a*d,a*aa q{bT(eA P,ae,aa;z*dn=eA P+ae dC<cv;e++,dn+=ae){a h=d[e];O(l,ae)b[l]+=h*dn[l];}gw G);}bv R gw(a*aa{a d=ah cC d+=aP*aP;a bD=ba ae/(d+Y))cC aP*=bD;}c gx(q a*s)q{z*C=eB P;a b=-1.e10f;aQ=0 bx l=0;l<ab;l++,C+=ae){a K=0 cC K+=s[e]*C[e];K+=eC[l]x K>aa{d=l;b=K;}}t d;}c bO(aX ab*ae*6;}};ax R fw(a*s,c A){a bm=0;cU bm+=X s[e]);a C=ba Y/(bm+1.e-6f));cU s[e]=al copysign(ba X s[e]))*C,s[e]);}S fx{a first[ae];};S gy{c j,n,ac;ad<fx>bz;ad<uint16_t>eD;R br(q ew&T,q dW&dX){j=D 0,T.j-1);n=D 0,T.n-1);ac=T.ac;bz aq j*n);eD aq j*n);a bp=a(ac);aE dE=1;em{alignas(64)a m[dE][ae]ek z s=m[h%dE];{alignas(64)a d[cv];gu(T,h,k,an;dX.gv(d,s);}bA=dX.gx(s);eD cl=b*ae;z*av=dX.eB P+b*ae,*p=dX.fv P+b*ae;fx&gz=bz cl cC{a g=(s[e]-av[e])*p[e];gz dA=bp*g;}}}}R accumulate(bf f,bA,a*s)q{c T=f.x0/ac,V=f.y0/ac;c u=J j,(f.x1-1)/ac),d=J n,(f.y1-1)/ac);bK=(f.x0+f.x1)/(2*ac),p=(f.y0+f.y1)/(2*ac);q a aK=Y/ac x T>=u||V>=an t bx k=V;k<d;k++){bQ h=T;h<u;h++){c r=eD cl;c v=2+(h>=m)+2*(k>=p);a*i=s+r,*L=i+b,*H=i+v*b;z&W=bz cl cC{i[e]+=W dA;a g=W dA*aK;L[e]+=ac*(g*g-Y);H[e]+=W dA;}}}}};S gA{cY gy,3>fy;R br(q ft&ap,q dW&dY){O(l,3)fy[l].br(ap.ez[l],dY);}R bk(bf u,q dW&dY,a*aa q{aQ=dY.ab*ae;cW G,dY.bO(),ah)bw C:fy am u au>=C.ac*C.ac*12)C.accumulate(u,d,aa;}fw G,d*2);fw G+2*d,d*4 aR;cA static_assert(cK(a)==4&&al numeric_limits<a>::is_iec559,"32-bit IEEE floats required");S dS{q ai*o,*end;aA de=by;ai ce(am o==end)el}t*o++;}bG cE(am end-o<4)el}bG g=bG(o[0])|(bG(o[1])<<8)|(bG(o[2])<<16)|(bG(o[3])<<24);o+=4;t g;}a aU(){aV W=ce();W|=aV(ce())<<8;t fz(W);}a fz(aV W){aV b=(W>>10)&31U,C=W&1023U x b==31U)el}if(!aa t a(C)*((W&32768u)?-0x1p-24f:0x1p-24f);bG d=((W&32768u)<<16)|(G+112u)<<23)|(C<<13);a h;dB(&h,&d,4);t h;}R cf(a*s,c A){aG(e,A)s[e]=aU();}R cf(aO&s,c A){s aq A);cf(s P,A);}aA fA(ad<ai>&ak,c A,c p am p<1||p>8 ao aV C=1u<<p,d[257]{};ai r[4096]bt aV e=0;e<C;e++){aV ab=4096-d[e]x e+1<C){ab=ce();ab+=aV(ce())<<8;}if(!ab||ab>4096-d[e]ao cW(r+d[e],ab,ai(e));d[e+1]=d[e]+ab;}bP aV m=1u<<23;aV b=cE()x b<m||b>=(m<<8)ao ak aq A)bt ai&s:ak){aV V=b&4095;s=r[V];b=G>>12)*(d[s+1]-d[s])+V-d[s];while G<m am o==end ao b=G<<8)|*o++;}}t de&&b==m;}aA cP(aO&fB,bA,bK,aQ,aA r am d<2||d>8 ao aO bD G);ad<ai>dZ x r){c v=ce();c af=ce()x!fA(dZ,b,af)ao O(e,b){aV n=dZ[e]+v x n>=124 ao bD[e]=fz(ce()|(n<<8)aR else cf(bD P,aa x!fA(dZ,b*m,an ao fB aq b*m);O(e,b*m){c p=dZ[e]-(1<<(d-1));fB[e]=(d==2?2*p+1:p)*bD[e/m];}t de;}};ax c ea(c e,c aS,aA aa{c o=e/24,h=o%(aS/2),k=o/(aS/2);aQ=e%24;t 24*(aS*k+G?aS-1-h:h))+G?gt(an:an;}ax a fC(a s,c e){t(e&16)?-s:s;}ax aA gB(dS&u,aO&o,aO&eE,aO&L,aO&gC,bA,aQ,bK am b%2||b<2||b>512 ao aO M;u.cf(o P,16)x!u.cP(M,ae,cv/2,d,aH)ao O(e,cv/2)O(l,ae){a s=M[l*(cv/2)+e];o[(ea(e,4,aH)+1)*ae+l]=s;o[(ea(e,4,by)+1)*ae+l]=fC(s,l);}c aU=b*ae/2 x!u.cP(M,b,ae,6,aH)ao eE aq 2*aU);L aq 2*aU);O(e,aU){eE[e]=M[e];eE[e+aU]=fC(M[e],e);L[e]=L[e+aU]=M[e+aU];}t u.cP(gC,as*(cQ+6*aU)/64,64,m,by);}ax R gD(q a*aF,a*b,aQ){O(e,cQ)aP=aF[ea(e,8,aH)]+aF[ea(e,8,by)];bT(aF+cu-aL,aL,b+cQ);aF+=cu;b+=cQ+aL;c n=d*ae/2;O(V,6){bK=V<2?V:V^1;z g=aF+V*(2*n);z f=aF+(m*2+1)*n dC<n;e+=ae){O(l,16)b bH=g bH+f bH x V==1)eR+f bH;else eR-f bH;}b+=n;}}S eO{gr cw;dW cx;aO ay;a cd[as]{};fd fD[as]{};fn<fc>bN;c bO=0;a fE[18]{};aO eF;aA dT(q R*bz,cL b am!bz||b<36||b>32u*1024*1024||al memcmp(bz,"SBX",3)!=0 ao z aF=static_cast<q ai*>(bz)x aF[3]!='8' ao dS u{aF+4,aF+b}x u.cE()!=b-12 ao z Z=u.cE();bG m=2166136261U bt z p=u.o;p!=u.end;p++)m=(m^*p)*16777619U x m!=Z||u.cE()!=(dd?1u:80u)ao aQ cD,aj cD;bN.cc cD;bN.bM cD;aV r=u.cE()x(r&~143U)!=112U ao c v=c(r&15)x v<4||v>8||d<1||d>512 ao u.cf(cw.fr.dn,aL);cw.bN.cc cD;cw.bN.bM cD;cw.cd=u.aU()x!cw.bN.dT(u)ao aO o((cv+1)*ae),N,Q,L x!gB(u,o,Q,L,N,d,v,aj)ao cx.set(o P,Q P,L P,an;c cy=(cu-aL+cx.bO())/2;bO=cy+aL;z gE=[&](a*H){aO fF x!u.cP(fF,aL,as,6,aH)){u.de=aH;t;}bT(fF P,aL*as,H);};{ay aq bO*as);O(e,cy){a*H=ay P+(e<cQ?e:e+aL)*as;cT H[l]=N[l*cy+e];}gE(ay P+cQ*as);}u.cf(cd,as)bw aB:fD){aB={eJ),eJ)};}if(!bN.dT(u)ao if(r&128){u.cf(fE,18)x!u.cP(eF,dd?29:9,as,6,aH)ao}t u.de&&u.o==u.end;}};ax bP z eG=[](bL&g,bL&f){t g.K>f.K;};ax a dr(bL&f){t(f.x1-f.x0)*(f.y1-f.y0 cX fG(bL&o,bL&aa{t D ah,J o.x1,b.x1)-D o.x0,b.x0))*D ah,J o.y1,b.y1)-D o.y0,b.y0)cX eH(bL&o,bL&aa{a d=fG(o,aa;t d/(dr(o)+dr G)-d+1.e-8f);}ax c gF(bL*aw,c ab,a aM,aZ*m){c A=0;dw z f=aw[e];a d=.7f;O(l,ab){q z&b=aw[l]x b at==f at&&b.K>f.K)d=D d,fG(f,aa/J dr(f),dr G)));}f.K*=Y-1.5f*(d-.7f)x f.K>=aM)m[A++]=f;}t A;}S fH{cY aZ,160>aw;c A,cr;};ax c fI(q fH*H,c p,aZ*cb,c bi,a aM,a nms,c aS,ad<aZ>&bk){q aA Q=p>3;q a bj=aS?.60f:Q?.65f:.83f;bk ck;bk.reserve(p*H[0].aw.U());O(s,p){O(e,H[s].A){z b=H[s].aw[e];a U=aS?ba dr G))/aS:0;a dM=aS?J.61f,.49f+.32f*U):Q?.59f:.35f;a d=0,Z=0,h=0,k=0,w=0,y=0 bx l=-1;l<p;l++am s==l)aT q z&aj=H[l<0?s:l];a N=aS?J Y,U*aj.cr/120.f):Y;Z+=N;a r=l<0?b.K:ah;bL*m=l<0?&b:da bx aB=0;l>=0&&aB<aj.A;aB++){q z&v=aj.aw[aB]x v.K<=r)break x v at!=b at)aT a aY=eH G,v)x aY<=dM)aT a g=v.K*J Y,aY*2.2f)x g>r){r=g;m=&v;}}if(m am aS){N*=1+r;Z+=az*N;}a j=r*N;d+=j;h+=m->x0*j;k+=m->y0*j;w+=m->x1*j;y+=m->y1*j;}}a K=Q?d/Z:.32f*b.K+.68f*d/p;K=K/(K+(Y-K)*bj)x K>=aM&&d>ah)bk cV({h/d,k/d,w/d,y/d,K,b at}aR cq(bk bu,bk bW,eG);c A=0 bw b:bk){aA bc=by ei G at==cb[l]at&&eH G,cb[l])>nms){bc=aH;cj if(bc){cb[A++]=b x A>=bi)cj t A;}cA aE cS=4;bv ax R gG eN a cz[cS][as];aG(l,cS)bT(C.cd,as,cz[l]);bK=C.bO;aG(b,m){q a*o=C.ay P+b*as;aG(l,cS){a h=bz[l*m+b];aG(d,as)cz[l][d]+=h*o[d];}}aG(l,A)bT(cz[l],as,eP[l]P);}bv R gH eN gG(C,bz,eP,A);}S gI{eO C;c eb=0;c ec[cB][2]{};dv B;ft ap;fm dU;gA ds;gi fJ;er fK;aO aF,cy,cN;ad<cp>fL,eI;ad<bC>aw;ad<cI>cz;ad<aZ>cg;c fM(q ai*bc,ci c aC,c format,q bR&r,aZ*b,c bi,aA Z=aH){B.br(bc,af,ag,aC,3+(format>>1),format&1,r.U,Z);ec[eb][0]=B.ay;ec[eb++][1]=B.bZ;co;fK.eo(B.j,B.n,r.be);c bk=J 5600,D 360,10*r ch-150));C.cw.K(B,fK,bk,dU,fL);C.cw.gs(fL,eI,r ch,.55f);c A=c(eI.U())x!A)t 0;co;ap.br(B);ds.br(ap,C.cx);co;aw aq A);cz aq A);cN aq A*aL);cy aq cS*C.bO);aF aq cu+C.cx.bO())dC<A;e+=cS){c aj=J cS,A-e);O(l,aj){z u=eI bH;aw bH={u.x0*B.sx,u.y0*B.sy,u.x1*B.sx,u.y1*B.sy,u.K};a*h=aF P;ap.ey(B,u,h);bT(h+cu-aL,aL,cN P+(e+l)*aL);ds.bk(u,C.cx,h+cu);gD(h,cy P+l*C.bO,C.cx.ab);}gH(C,cy P,cz P+e,aj);}co;fJ.eo(aw P,A,cz P,C.fD,ga,a(af),a(ag),cN P,aL);co;cg ck bw N:fJ.cb){a bj=C.bN.K(N.i);z f=aw[N.fe];cg cV({f.h,f.k,J a(af),f.w),J a(ag),f.y),bj,N at});}co;cq(cg bu,cg bW,eG);c ab=0 bw f:cg am f.K<r.aM)break;aA aB=by;bC g{f.x0,f.y0,f.x1,f.y1,ah};dw z&v=aP x v at!=f at)aT bC M{v.x0,v.y0,v.x1,v.y1,ah}x dL(g,M)*(Y+r.nms)>r.nms*(g au+M au)){aB=aH;cj if(aB){b[ab++]=f x ab==bi)cj dw z&m=aP;bC g{m.x0,m.y0,m.x1,m.y1,ah};a h=0,k=0,w=0,y=0,p=0 bw d:cg am d at!=m at)aT bC f{d.x0,d.y0,d.x1,d.y1,ah}x dL(g,f)*1.31f<=.31f*(g au+f au))aT a j=d.K*ba d.K);p+=j;h+=d.x0*j;k+=d.y0*j;w+=d.x1*j;y+=d.y1*j;}if(p>1.e-18f){m.x0=h/p;m.y0=k/p;m.x1=J a(af),w/p);m.y1=J a(ag),y/p aR c H=0;dw bC g{aP.x0,aP.y0,aP.x1,aP.y1,0};aA aY=aH;O(l,H){if G[l]at!=aP at)aT bC f{bX x0,bX y0,bX x1,bX y1,0};a Q=dL(g,f),p=g au+f au x Q*1.52f>.52f*p||(Q>.94f*J g au,f au)&&Q*1.30f>.30f*p)){aY=by;cj if(!aY)b[H++]=aP;}co x Z)O(l,H){a T=bX x0;bX x0=af-bX x1;bX x1=af-T;}t H;}c gJ(aZ*b,c A,ci q bR&N,aZ*Q,c Z){c ab=0;cY aZ,160>fN;cI fO{};if bP(dd)cU{z&s=fO[aP at];s=D s,aP.K);}cU{z f=aP;a L=f.K;a j=(f.x1-f.x0)/af,n=(f.y1-f.y0)/ag,u=ba j*n),g=j/(j+n);a h=X(f.x0+f.x1)*az/af-aD,k=(f.y0+f.y1)*az/ag;a d=0,H=0,p=0,r=0 ei(l==e)aT q z&m=b[l]x m at==f at)d=D d,m.K);else{H=D H,m.K);p=D p,eH(f,m)*m.K);}r+=m.K;}a i[]={1,j,n,u,g,h,k,X k-aD,j*n,X g-aD,d,H,p,r,p/(L+.04f),r/(1+r),d/(L+.04f),a(L>an};a aj[]={1,u,g,k,h,p,r,d,L};a v=0;O(l,18)v+=C.fE[l]*i[l];z M=C.eF P bt a s:aj){v+=M[f at]*s;M+=as;}if bP(dd)cT if(l!=f at)v+=M[f at*as+l]*fO[l];f.K=L/(L+(1-L)*al exp(cM(-v,-16.f,16.f)))x f.K>=N.aM)fN[ab++]=f;}ab=gF(fN P,ab,N.aM,aa;cq G,b+ab,eG);ab=J ab,Z);bT G,ab,Q);t ab;}c gK(q ai*H,c j,c n,c aC,c N,q bR&b,aZ*p,c r){eb=0 x cF==1)t fM(H,j,n,aC,N,b,p,r);fH v[cB]{};O(e,b.passes){bR d=b;d.aM=.001f;d.nms=.37f;aA Q=e==1 x cF>3){bv bP uint16_t m[cB][3]={{352,210,0},{293,183,1},{488,354,0},{248,165,0},{392,260,1},{576,400,1},{324,200,2},{224,160,1},{496,360,1},{312,200,0},{408,272,0},{536,370,0},{640,440,0},{298,190,3},{704,510,1},{748,560,0},{304,385,4},{272,280,0}};d.U=al clamp G.U*m[e][0]/352,64,768);d ch=al clamp G ch*m[e][1]/210,1,1024);Q=(m[e][2]&1)!=0;d.be=D b.be,m[e][2]>>1);bS e==1){d.U=D 64,b.U*5/6);d ch=D 1,bn*7/8);bS e==2){d.U=J 768,b.U*25/18);d ch=J 1024,bn*27/16);}z&s=v[e];s.cr=d.U;s.A=fM(H,j,n,aC,N,d,s.aw P,c(s.aw.U()),Q);}if G.passes>3&&!C.eF.empty()){aZ Z[160];q c A=fI(v,cF,Z,160,.003f,b.nms,D j,n),cg);t gJ(Z,A,j,n,b,p,r);}t fI(v,cF,p,r,b.aM,b.nms,0,cg aR;}S bl:sb::gI{};extern "C"{bF c sb_resolution(ci c U,c*j,c*n am!j||!n eL U<64||U>768)t-1;sb::dv dp;dp.fb(af,ag,U);*j=dp.ay;*n=dp.bZ;t 0;}bF c sb_last_resolution(q bl*n,bA,c*j,c*ag am!n||!j||!ag||b<0||b>=n->eb)t-1;*j=n->ec ar[0];*ag=n->ec ar[1];t 0;}bF bl*sb_create(q R*gL,cL A){try{al unique_ptr<bl>n(new bl)x!n->C.dT(gL,A))t da;t n.release();}catch(...){t da;}}bF R sb_destroy(bl*n){delete n;}bF q char*sb_backend(q bl*n am!n)t da;t "portable";}bF q char*sb_label(c e){bv q char*q b[]={"aeroplane","bicycle","bird","boat","bottle","bus","car","cat","chair","cow","diningtable","dog","horse","motorbike","person","pottedplant","sheep","sofa","train","tvmonitor"};static_assert(cK G)/cK G[0])==sb::as,"check label list");t e>=0&&e<sb::as?aP:da;}bF bR sb_defaults(c aa{switch G){case db:t{192,72,0,.28f,.37f,1};case SB_QUALITY:t{352,210,0,.28f,.45f,cB};case dz:t{288,160,0,.28f,.38f,3};default:t{288,160,0,.28f,.37f,1};}}bF bR sb_settings(q bl*n,aQ){z b=sb_defaults(an x!n)t b;if bP(sb::dd){c ds=n->C.cx.ab x ds<=8 am d==db cH 160;bn=48;bS d==dy cH 208;bn=84;bS d==dz cH 240;bn=112;}bS ds<=16 am d==db){bn=64;bS d==dy cH 240;bn=112;}bS d==db cH 224;bn=80;bS d==dz cH 352;bn=210;}}t b;}bF c sb_detect(bl*n,q aV char*m,ci c aC,aQ,q bR*p,aZ*r,c v am!n||!m||!r||v<1 eL d<0||d>3||aC<af*(3+d/2)||cL(aC)>SIZE_MAX/cL(ag))t-1;z b=p?*p:sb_settings(n,dy);z fP=[](a h){bG A=0;dB(&A,&h,cK(h));t(A&0x7f800000u)!=0x7f800000u;}x!fP G.nms)||!fP G.aM)||b.U<64||b.U>768||bn<1||bn>1024||b.be<0||b.be>2||cF<1||cF>cB||!G.nms>ah&&b.nms<=Y)||!G.aM>=ah&&b.aM<=Y))t-1;try{t n->gK(m,af,ag,aC,d,b,r,v);}catch(...){t-2;}}}

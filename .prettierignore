@@ -15,6 +15,7 @@ _data/citations.yml
 assets/js/three/**
 
 # SwiftBox self-contained byte-counted builds
+swiftbox/c100.html
 swiftbox/pin.html
 swiftbox/seed.html
 swiftbox/weave.html
