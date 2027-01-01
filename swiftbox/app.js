@@ -1058,7 +1058,7 @@ function createMaskEditor() {
   }
   function paintMasks(force) {
     if (!enabled) return false;
-    for (let i = items.length; i--; ) {
+    for (let i = items.length - 1; i >= 0; i--) {
       if (!force && chosen === items[i]) continue;
       drawMask(items[i], i, force);
     }
