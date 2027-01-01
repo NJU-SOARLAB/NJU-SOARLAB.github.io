@@ -794,6 +794,123 @@ const overview = {
     mask: { size: 13141381, cpu: 28.656376, web: 119.3499999046, voc07: 0.6950085314, coco: 0.2596320684, ade: 0.4239619122 },
   },
 };
+const photos = [
+  {
+    id: "cyclist",
+    zh: "骑行者",
+    en: "Cyclist",
+    author: "Clem Onojeghuo",
+    commons: "Man riding bicycle (Unsplash).jpg",
+    url: "./cyclist.webp?v=1c88aae40c80",
+  },
+  {
+    id: "tabby",
+    zh: "虎斑猫",
+    en: "Tabby",
+    author: "Sarah Dorweiler",
+    commons: "Tabby cat on a chair (Unsplash).jpg",
+    url: "./samples/tabby.webp?v=95371a553a05",
+  },
+  {
+    id: "car",
+    zh: "老爷车",
+    en: "Car",
+    author: "John-Mark Kuznietsov",
+    commons: "Yellow vintage car (Unsplash).jpg",
+    url: "./samples/car.webp?v=f07556c47737",
+  },
+  {
+    id: "sheep",
+    zh: "羊群",
+    en: "Sheep",
+    author: "Ariana Prestes",
+    commons: "Sheep in field (Unsplash).jpg",
+    url: "./samples/sheep.webp?v=476fe577e692",
+  },
+  {
+    id: "plane",
+    zh: "飞机",
+    en: "Plane",
+    author: "Rob Schreckhise",
+    commons: "Old propeller plane midair (Unsplash).jpg",
+    url: "./samples/plane.webp?v=5afad5e2d2c5",
+  },
+  {
+    id: "bird",
+    zh: "翠鸟",
+    en: "Bird",
+    author: "Vincent van Zalinge",
+    commons: "Perched blue and orange bird (Unsplash).jpg",
+    url: "./samples/bird.webp?v=c289837b3664",
+  },
+  {
+    id: "motorbike",
+    zh: "摩托车",
+    en: "Motorbike",
+    author: "Simson Petrol",
+    commons: "Yellow motorcycle parked (Unsplash).jpg",
+    url: "./samples/motorbike.webp?v=1ba7dc6f4ebe",
+  },
+  {
+    id: "dog",
+    zh: "草地小狗",
+    en: "Dog",
+    author: "Rodion Kutsaev",
+    commons: "Earnest dog in the grass (Unsplash).jpg",
+    url: "./samples/dog.webp?v=518dbabae99e",
+  },
+  {
+    id: "train",
+    zh: "旧车厢",
+    en: "Train",
+    author: "Ryan Hafey",
+    commons: "Derelict train carriage (Unsplash).jpg",
+    url: "./samples/train.webp?v=d9f9c7339e3b",
+  },
+  { id: "horse", zh: "小马", en: "Horse", author: "Henry Chuy", commons: "Horse (Unsplash).jpg", url: "./samples/horse.webp?v=525de571c4c3" },
+  {
+    id: "station",
+    zh: "站台",
+    en: "Platform",
+    author: "Mike Kotsch",
+    commons: "Your train is arriving (Unsplash).jpg",
+    url: "./samples/station.webp?v=2011c7da3f79",
+  },
+  {
+    id: "plants",
+    zh: "窗边绿植",
+    en: "Plants",
+    author: "Brina Blum",
+    commons: "Green living room corner (Unsplash).jpg",
+    url: "./samples/plants.webp?v=e543f52b4749",
+  },
+  { id: "boat", zh: "湖上小船", en: "Boat", author: "Alex Lesik", commons: "Lonely boat (Unsplash).jpg", url: "./samples/boat.webp?v=dc31ce197700" },
+  {
+    id: "cow",
+    zh: "牧场",
+    en: "Pasture",
+    author: "mike anderson",
+    commons: "Cow In The Pasture (Unsplash).jpg",
+    url: "./samples/cow.webp?v=1458b1b7dabe",
+  },
+  {
+    id: "blue-eyes",
+    zh: "蓝眼猫",
+    en: "Blue eyes",
+    author: "Mikhail Vasilyev",
+    commons: "Startled blue-eyed cat (Unsplash).jpg",
+    url: "./samples/blue-eyes.webp?v=7c63e78dddea",
+  },
+  {
+    id: "tv",
+    zh: "老电视",
+    en: "TV",
+    author: "Adam Birkett",
+    commons: "Old television on bus (Unsplash).jpg",
+    url: "./samples/tv.webp?v=946c828fc32a",
+  },
+];
+const thumbnails = "./samples/thumbs.webp?v=b6db042e4943";
 async function startEngine(bytes, model) {
   let wasm;
   if (model.compact) {
@@ -1922,6 +2039,114 @@ const updateOverview = (() => {
   };
 })();
 
+function createGallery() {
+  const bar = document.createElement("fieldset");
+  bar.id = "samples";
+  bar.disabled = true;
+  const track = document.createElement("div");
+  track.id = "sampleStrip";
+  track.style.setProperty("--photos", 'url("' + thumbnails + '")');
+  const selected = options.get("sample");
+  const initial = photos.find((photo) => photo.id === selected) || photos[0];
+  let pending = null;
+
+  function step(delta) {
+    const index = photos.indexOf(pending || state.example);
+    const from = index < 0 ? (delta > 0 ? -1 : 0) : index;
+    return (from + delta + photos.length) % photos.length;
+  }
+  function arrow(delta) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "sample-arrow";
+    button.innerHTML = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+    button.onclick = () => chooseSample(photos[step(delta)]);
+    return button;
+  }
+  const prev = arrow(-1),
+    next = arrow(1);
+  const buttons = photos.map((photo, i) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.sample = photo.id;
+    button.setAttribute("aria-pressed", "false");
+    button.style.backgroundPosition = ((i % 4) * 100) / 3 + "% " + (Math.floor(i / 4) * 100) / 3 + "%";
+    button.append(document.createElement("span"));
+    button.onclick = () => chooseSample(photo);
+    track.append(button);
+    return button;
+  });
+  bar.append(prev, track, next);
+  byId("stage").before(bar);
+
+  function translate() {
+    bar.setAttribute("aria-label", t("示例照片", "Example photos"));
+    prev.title = t("上一张示例", "Previous example");
+    next.title = t("下一张示例", "Next example");
+    prev.setAttribute("aria-label", prev.title);
+    next.setAttribute("aria-label", next.title);
+    for (const [i, button] of buttons.entries()) {
+      const name = t(photos[i].zh, photos[i].en);
+      button.firstChild.textContent = name;
+      button.setAttribute("aria-label", i + 1 + " / " + photos.length + " · " + name);
+    }
+  }
+  function title(photo) {
+    return t(photo.zh, photo.en) + " · " + (photos.indexOf(photo) + 1) + " / " + photos.length;
+  }
+  function loading(photo) {
+    pending = photo;
+    const button = buttons[photos.indexOf(photo)];
+    button.setAttribute("aria-busy", "true");
+    reveal(button);
+  }
+  function reveal(button) {
+    // Scroll just the thumbnail strip. Keep the user's view of the photo in place.
+    const b = button.getBoundingClientRect(),
+      r = track.getBoundingClientRect();
+    if (b.left < r.left || b.right > r.right) track.scrollLeft += (b.left + b.right - r.left - r.right) / 2;
+  }
+  if (window.ResizeObserver)
+    new ResizeObserver(() => {
+      const button = buttons[photos.indexOf(pending || state.example)];
+      if (button) reveal(button);
+    }).observe(track);
+  function cancel() {
+    if (pending) buttons[photos.indexOf(pending)].removeAttribute("aria-busy");
+    pending = null;
+  }
+  function sync(photo) {
+    cancel();
+    buttons.forEach((b, i) => b.setAttribute("aria-pressed", String(photos[i] === photo)));
+    if (photo) {
+      byId("photoAuthor").textContent = photo.author;
+      byId("photoLink").href = "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(photo.commons.replaceAll(" ", "_"));
+    }
+    const url = new URL(location.href);
+    if (photo && photo !== photos[0]) url.searchParams.set("sample", photo.id);
+    else url.searchParams.delete("sample");
+    if (location.href !== url.href) {
+      try {
+        history.replaceState(history.state, "", url);
+      } catch {
+        /* Embedded preview. */
+      }
+    }
+  }
+  track.onkeydown = (event) => {
+    const index = buttons.indexOf(event.target);
+    if (index === -1) return;
+    const size = buttons.length;
+    const keys = { ArrowLeft: (index + size - 1) % size, ArrowRight: (index + 1) % size, Home: 0, End: size - 1 };
+    if (!Object.hasOwn(keys, event.key)) return;
+    event.preventDefault();
+    const target = buttons[keys[event.key]];
+    target.focus({ preventScroll: true });
+    target.click();
+  };
+  return { bar, first: photos[0], initial, loading, cancel, sync, translate, title };
+}
+
 const byId = (id) => document.getElementById(id);
 const fmt = (b) => b.toLocaleString(en ? "en-US" : "zh-CN");
 const canvas = byId("canvas"),
@@ -1985,7 +2210,7 @@ function error(msg = "", canCapture = false) {
   byId("cameraFallback").hidden = !canCapture;
 }
 function title() {
-  if (state.example) return t("骑行者 · 示例照片", "Cyclist · Example");
+  if (state.example) return gallery ? gallery.title(state.example) : t("骑行者 · 示例照片", "Cyclist · Example");
   if (state.kind === "camera") return t("实时相机", "Live camera");
   if (state.still) return t("相机快照", "Camera still");
   return state.title || t("准备画面…", "Preparing…");
@@ -2121,6 +2346,7 @@ function showBytes(v) {
   }
 }
 function labels() {
+  gallery?.translate();
   document.documentElement.lang = en ? "en" : "zh-CN";
   document.title = t("HeurSwiftBox · 本地检测与分割", "HeurSwiftBox · Detection and segmentation") + " | SOARLAB";
   byId("language").textContent = t("EN", "中文");
@@ -2316,6 +2542,7 @@ function updateRaster() {
   byId("raster").title = sizes.join(" / ");
 }
 function control() {
+  if (gallery) gallery.bar.disabled = !engine || state.loading;
   const cam = state.kind === "camera",
     clip = state.kind === "video";
   byId("media").hidden = !cam && !clip;
@@ -2456,6 +2683,7 @@ function changeLanguage(english) {
 byId("language").onclick = () => changeLanguage(!en);
 window.addEventListener("languagechange", () => changeLanguage(systemEnglish()));
 function stop() {
+  gallery?.cancel();
   state.token++;
   state.rerun = false;
   state.hover = -1;
@@ -2699,6 +2927,8 @@ function imageSource(src, name, example = false) {
     if (token !== state.token) return;
     state.kind = "image";
     state.example = example;
+    gallery?.sync(example);
+    byId("photoCredit").hidden = !example;
     setSize(img.naturalWidth, img.naturalHeight, name);
     sourceCtx.fillStyle = "#ffffff";
     sourceCtx.fillRect(0, 0, source.width, source.height);
@@ -2707,7 +2937,13 @@ function imageSource(src, name, example = false) {
     infer();
   };
   img.onerror = () => {
-    if (token === state.token) error(t("无法读取图片，请尝试 JPG 或 PNG。", "The browser could not read this image. Try JPEG or PNG."));
+    if (token !== state.token) return;
+    gallery?.cancel();
+    error(
+      example
+        ? t("示例加载失败，请重试或切换照片。", "Could not load this example. Retry or pick another photo.")
+        : t("无法读取图片，请尝试 JPG 或 PNG。", "The browser could not read this image. Try JPEG or PNG.")
+    );
   };
   img.src = src;
 }
@@ -2758,6 +2994,8 @@ function videoSource(src, name, isCamera = false) {
   state.lastTime = -1;
   state.example = false;
   state.title = name;
+  gallery?.sync(false);
+  byId("photoCredit").hidden = true;
   control();
   video.onloadeddata = () => {
     if (state.token !== token) return;
@@ -2800,10 +3038,11 @@ function openFile(file) {
   if (clip) videoSource(state.url, file.name);
   else imageSource(state.url, file.name);
 }
-function chooseSample() {
+function chooseSample(photo = gallery?.first) {
   error();
   stop();
-  imageSource(sample, "Cyclist", true);
+  gallery?.loading(photo);
+  imageSource(photo?.url || sample, photo?.en || "Cyclist", photo || true);
 }
 async function camera(facing) {
   error();
@@ -2947,7 +3186,7 @@ async function start() {
   labels();
   try {
     await switchModel(initial);
-    chooseSample();
+    chooseSample(gallery?.initial);
   } catch (e) {
     error(
       t(
@@ -2958,6 +3197,7 @@ async function start() {
     control();
   }
 }
+const gallery = remote ? createGallery() : null;
 const maskEditor = createMaskEditor();
 // Re-size captions when the phone rotates, without running inference again.
 if ("ResizeObserver" in window)

@@ -2101,3 +2101,116 @@ header .actions > * {
     display: none;
   }
 }
+
+#samples {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0 9px 10px;
+  border: 0;
+  scroll-margin-block: 12px;
+}
+#sampleStrip {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+#sampleStrip::-webkit-scrollbar {
+  display: none;
+}
+#samples button {
+  padding: 0;
+  touch-action: manipulation;
+}
+#samples .sample-arrow {
+  width: 32px;
+  min-height: 46px;
+  flex: none;
+  background: var(--quiet);
+  border: 0;
+}
+#samples .sample-arrow:hover {
+  background: var(--hover);
+}
+#samples .sample-arrow:first-child svg {
+  transform: rotate(180deg);
+}
+#sampleStrip button {
+  flex: none;
+  width: 100px;
+  height: 64px;
+  display: flex;
+  align-items: end;
+  overflow: hidden;
+  background-color: var(--ink);
+  background-image: var(--photos);
+  background-size: 400% 400%;
+  background-repeat: no-repeat;
+  border: 0;
+  color: white;
+  font-size: 12px;
+  position: relative;
+}
+#sampleStrip button span {
+  display: block;
+  width: 100%;
+  padding: 12px 2px 4px;
+  background: linear-gradient(transparent, #07182adc);
+  text-shadow: 0 1px 2px #081421;
+  line-height: 1.4;
+  font-weight: 600;
+}
+#sampleStrip button:is(:hover, :focus-visible) {
+  outline: 2px solid var(--strong);
+  outline-offset: -2px;
+}
+#sampleStrip button[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow:
+    inset 0 0 0 3px var(--strong),
+    inset 0 0 0 4px var(--paper);
+}
+#sampleStrip button[aria-busy="true"]::before {
+  content: "…";
+  font: bold 14px/16px sans-serif;
+  position: absolute;
+  top: 4px;
+  right: 5px;
+  border-radius: 9px;
+  background: #0c2335da;
+  padding: 0 4px 3px;
+}
+@media (max-width: 600px) {
+  #samples {
+    padding: 0 6px 8px;
+    gap: 4px;
+  }
+  #sampleStrip {
+    gap: 6px;
+  }
+  #sampleStrip button {
+    width: 82px;
+    height: 52px;
+    font-size: 11px;
+  }
+  #samples .sample-arrow {
+    width: 29px;
+    min-height: 44px;
+  }
+}
+@media (max-width: 365px) {
+  .mediaTitle strong {
+    display: block;
+    max-width: 86px;
+  }
+}
