@@ -53,7 +53,7 @@
         <div class="parts"><span id="byteDetails"></span><button id="quick" class="text" hidden></button></div>
         <div id="maskCost" hidden>
           <div id="combined">
-            <b>SwiftMask</b><span id="maskCodeBytes"></span><span id="maskEngineBytes"></span> <b data-en="Total">检测＋分割</b
+            <b id="maskPart">SwiftMask</b><span id="maskCodeBytes"></span><span id="maskEngineBytes"></span> <b data-en="Total">检测＋分割</b
             ><span id="totalCodeBytes"></span><span id="totalEngineBytes"></span>
           </div>
         </div>
@@ -64,10 +64,10 @@
           </div>
           <div id="compareRows"></div>
           <p
-            data-en="Choose a row to run it. Both sizes include all parameters. Accuracy is native C or C++ on all 4,952 VOC 2007 test images, 11-point AP. Multi-mode detectors use Max. The 80-class detector is evaluated separately on COCO."
+            data-en="Choose a row to try it. Both sizes include all parameters. Duo also includes masks. Box accuracy uses native C or C++ on all 4,952 VOC 2007 test images with 11-point AP. Multi-mode detectors use Max. The 80-class detector is evaluated separately on COCO."
           >
-            点选一行即可试用。两种大小都含全部参数。精度按 C 或 C++ 原生版在 VOC 2007 测试集全部 4,952 张图上的 11 点法计算，多档模型取高精度档。80
-            类版使用 COCO 单独评测。
+            点选一行即可试用。两种大小都含全部参数，Duo 还含分割。框精度按 C 或 C++ 原生版在 VOC 2007 测试集全部 4,952 张图上的 11
+            点法计算，多档模型取高精度档。80 类版使用 COCO 单独评测。
           </p>
         </details>
       </section>
@@ -195,7 +195,7 @@
             >相机、界面和检测器装进一个文件。实验版容易漏检。</small
           >
         </div>
-        <a id="c100Page"></a><a id="pinPage"></a><a id="seedPage"></a><a id="weavePage"></a><a id="s10Page"></a>
+        <a id="c100Page"></a><a id="pinPage"></a><a id="seedPage"></a><a id="weavePage"></a><a id="s10Page"></a><a id="duoPage"></a>
       </section>
       <details id="about">
         <summary id="categoryCount" data-en="Categories and method">类别与检测原理</summary>
@@ -229,6 +229,6 @@
       </footer>
       <noscript>请启用 JavaScript 来运行检测器。Enable JavaScript to run the detector.</noscript>
     </main>
-    <script src="./app.js?v=68a3d1c6952f" defer></script>
+    <script src="./app.js?v=43f56f2268f7" defer></script>
   </body>
 </html>

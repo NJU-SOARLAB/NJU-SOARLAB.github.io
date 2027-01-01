@@ -228,32 +228,80 @@ const variants = {
     en: "S10",
     count: 20,
     compact: true,
+    cut: 0.2,
     fixed: 512,
     height: 384,
     slots: 3,
-    pbytes: 4402,
-    cbytes: 9828,
-    wbytes: 9993,
-    wasm: "./s10.wasm?v=20d7a63e0eaf",
-    code: "./s10.c?v=f0722c98f57e",
+    pbytes: 4462,
+    cbytes: 9782,
+    wbytes: 9789,
+    wasm: "./s10.wasm?v=127d52859f22",
+    code: "./s10.c?v=0295461d242a",
     metric: [
-      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
-      "VOC 2007 test · mAP@50 (11 pt) 25.04% · P 50.9% / R 18.3% @ 0.28",
+      "VOC 2007 test · mAP@50 (11 pt) 26.25% · P 41.4% / R 23.6% @ 0.20",
+      "VOC 2007 test · mAP@50 (11 pt) 26.25% · P 41.4% / R 23.6% @ 0.20",
+      "VOC 2007 test · mAP@50 (11 pt) 26.25% · P 41.4% / R 23.6% @ 0.20",
+      "VOC 2007 test · mAP@50 (11 pt) 26.25% · P 41.4% / R 23.6% @ 0.20",
+    ],
+    curve: [
+      94, 410, 123, 393, 151, 376, 177, 360, 203, 345, 228, 332, 252, 319, 273, 307, 294, 296, 312, 284, 331, 274, 348, 266, 365, 258, 381, 250, 398,
+      243, 414, 236, 429, 231, 441, 223, 451, 215, 464, 210, 476, 204, 489, 199, 501, 193, 514, 188, 523, 184, 532, 179, 541, 176, 549, 172, 560, 167,
+      570, 163, 577, 158, 587, 155, 596, 151, 604, 147, 614, 143, 621, 140, 624, 135, 630, 132, 637, 129, 642, 125, 646, 122, 656, 119, 661, 116, 670,
+      114, 679, 111, 681, 107, 687, 104, 692, 101, 695, 98, 698, 94, 703, 92, 708, 89, 711, 86, 712, 83, 724, 80, 729, 78, 739, 75, 746, 72, 753, 70,
+      752, 66, 754, 62, 754, 60, 758, 58, 770, 55, 782, 54, 792, 52, 797, 48, 804, 46, 807, 42, 812, 39, 820, 36, 825, 34, 837, 32, 852, 30, 857, 27,
+      882, 25, 879, 23, 893, 20, 898, 18, 915, 15, 933, 14, 946, 12, 938, 10, 958, 8, 958, 6, 939, 4,
     ],
     work: 4194304,
-    tiny: "./s10.html?v=1c24d66f7f2d",
-    pageSize: 16686,
-    ap: 25.0429,
-    maskAP: ["18.98%", "6.93%"],
-    webShared: "AP50 8.98% · AP50:95 3.67%",
+    scalar: "./s10-scalar.wasm?v=afbaa62c2ff2",
+    tiny: "./s10.html?v=711b65e8c096",
+    pageSize: 16419,
+    ap: 26.2482,
+    maskAP: ["20.60%", "7.43%"],
+    webShared: "AP50 9.75% · AP50:95 3.87%",
+  },
+  duo: {
+    title: "Duo",
+    en: "Duo",
+    count: 20,
+    compact: true,
+    cut: 0.21,
+    fixed: 512,
+    height: 384,
+    slots: 3,
+    pbytes: 2662,
+    cbytes: 8913,
+    wbytes: 9730,
+    wasm: "./duomask.wasm?v=7479973cd518",
+    code: "./duomask.c?v=01a3a04db5b4",
+    metric: [
+      "VOC 2007 test · mAP@50 (11 pt) 24.22% · P 41.2% / R 20.9% @ 0.21",
+      "VOC 2007 test · mAP@50 (11 pt) 24.22% · P 41.2% / R 20.9% @ 0.21",
+      "VOC 2007 test · mAP@50 (11 pt) 24.22% · P 41.2% / R 20.9% @ 0.21",
+      "VOC 2007 test · mAP@50 (11 pt) 24.22% · P 41.2% / R 20.9% @ 0.21",
+    ],
+    curve: [
+      91, 398, 117, 377, 145, 360, 171, 344, 195, 327, 218, 312, 239, 297, 261, 286, 281, 275, 299, 264, 317, 253, 334, 245, 348, 237, 367, 230, 384,
+      223, 399, 216, 412, 209, 425, 202, 436, 195, 452, 189, 464, 185, 474, 179, 487, 174, 496, 169, 509, 165, 519, 160, 527, 155, 537, 150, 546, 147,
+      556, 142, 564, 138, 574, 134, 582, 130, 594, 127, 603, 124, 613, 122, 622, 119, 632, 115, 641, 112, 649, 108, 656, 105, 665, 102, 668, 99, 676,
+      96, 684, 94, 690, 90, 695, 88, 700, 85, 706, 82, 713, 79, 723, 76, 731, 74, 732, 71, 740, 68, 745, 65, 748, 62, 752, 59, 763, 57, 762, 54, 766,
+      51, 781, 49, 787, 47, 791, 45, 797, 43, 798, 40, 810, 37, 829, 35, 843, 32, 846, 31, 860, 29, 866, 26, 870, 24, 884, 22, 885, 20, 895, 18, 889,
+      17, 906, 14, 899, 13, 925, 11, 927, 9, 927, 7, 938, 6, 925, 5, 945, 4, 939, 4, 963, 2,
+    ],
+    work: 4194304,
+    scalar: "./duomask-scalar.wasm?v=31800b9edd9e",
+    bundled: true,
+    tiny: "./duo.html?v=81636b7c001c",
+    pageSize: 16996,
+    ap: 24.2158,
+    maskAP: ["18.06%", "6.21%"],
+    webShared: "AP50 8.46% · AP50:95 3.25%",
   },
   c100: {
     title: "C100",
     en: "C100",
     count: 20,
     compact: true,
+    cut: 0.9,
     fixed: 512,
     height: 320,
     slots: 1,
@@ -271,8 +319,8 @@ const variants = {
     measured: "1.27%",
     shuffled: "1.37%",
     repeats: 1000,
-    tiny: "./c100.html?v=a32c87ec526d",
-    pageSize: 3808,
+    tiny: "./c100.html?v=09501d63b1d5",
+    pageSize: 3873,
     ap: 1.2661,
   },
   pin: {
@@ -280,6 +328,7 @@ const variants = {
     en: "Pin",
     count: 20,
     compact: true,
+    cut: 0.6,
     fixed: 512,
     height: 512,
     slots: 1,
@@ -298,8 +347,8 @@ const variants = {
     abytes: 1067,
     native: "./pin-x64.bin?v=6fde3146fac3",
     x64: 100,
-    tiny: "./pin.html?v=8e4861de2b70",
-    pageSize: 3856,
+    tiny: "./pin.html?v=4fc4ca0da947",
+    pageSize: 3921,
     ap: 2.2204,
   },
   seed: {
@@ -307,6 +356,7 @@ const variants = {
     en: "Seed",
     count: 20,
     compact: true,
+    cut: 0.6,
     fixed: 576,
     height: 320,
     slots: 1,
@@ -325,8 +375,8 @@ const variants = {
     abytes: 1903,
     native: "./seed-x64.bin?v=2ed84670c36e",
     x64: 255,
-    tiny: "./seed.html?v=62860493a5a4",
-    pageSize: 4059,
+    tiny: "./seed.html?v=985811d1c5ef",
+    pageSize: 4124,
     ap: 2.2453,
   },
   c320: {
@@ -334,6 +384,7 @@ const variants = {
     en: "C 568",
     count: 20,
     compact: true,
+    cut: 0.6,
     fixed: 568,
     height: 320,
     slots: 1,
@@ -355,6 +406,7 @@ const variants = {
     en: "Byte",
     count: 20,
     compact: true,
+    cut: 0.6,
     fixed: null,
     height: 320,
     slots: 1,
@@ -376,6 +428,7 @@ const variants = {
     en: "Grain",
     count: 20,
     compact: true,
+    cut: 0.28,
     fixed: 576,
     height: 320,
     slots: 1,
@@ -397,6 +450,7 @@ const variants = {
     en: "Fold",
     count: 20,
     compact: true,
+    cut: 0.28,
     fixed: 576,
     height: 320,
     slots: 1,
@@ -418,6 +472,7 @@ const variants = {
     en: "Trit",
     count: 20,
     compact: true,
+    cut: 0.28,
     fixed: null,
     height: 320,
     slots: 1,
@@ -439,6 +494,7 @@ const variants = {
     en: "Lite",
     count: 20,
     compact: true,
+    cut: 0.28,
     fixed: null,
     height: 320,
     slots: 1,
@@ -460,6 +516,7 @@ const variants = {
     en: "Sweep",
     count: 20,
     compact: true,
+    cut: 0.28,
     fixed: 576,
     height: 320,
     slots: 3,
@@ -481,6 +538,7 @@ const variants = {
     en: "Weave",
     count: 20,
     compact: true,
+    cut: 0.28,
     fixed: 576,
     height: 320,
     slots: 3,
@@ -495,9 +553,11 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 21.40% · P 38.6% / R 16.0% @ 0.28",
       "VOC 2007 test · mAP@50 (11 pt) 21.40% · P 38.6% / R 16.0% @ 0.28",
     ],
-    tiny: "./weave.html?v=17ce0e2e4527",
-    pageSize: 10960,
+    tiny: "./weave.html?v=0eb9c90b2b10",
+    pageSize: 11025,
     ap: 21.4003,
+    maskAP: ["13.98%", "4.14%"],
+    webShared: "AP50 5.15% · AP50:95 1.77%",
   },
 };
 const sample = "./cyclist.webp?v=1c88aae40c80";
@@ -869,6 +929,7 @@ function createMaskEditor() {
     sent = -1,
     ms = 0,
     runner,
+    loaded,
     pending = null,
     revision = 0;
   const isLive = () => state.kind === "camera" || (state.kind === "video" && !video.paused);
@@ -876,7 +937,8 @@ function createMaskEditor() {
   const title = (b) => (b.manual ? t("手动框", "Manual box") : names[b.label]);
   const color = (i) => palette[i % palette.length];
   function info() {
-    $("maskBadge").textContent = "+" + unit(maskProgram.cbytes);
+    const bundled = !!variants[modelName]?.bundled;
+    $("maskBadge").textContent = bundled ? t("内嵌", "Built in") : "+" + unit(maskProgram.cbytes);
     for (const [id, file, url, n] of [
       ["maskSource", "swiftmask.c", maskProgram.code, maskProgram.cbytes],
       ["maskWasm", "swiftmask.wasm", maskProgram.wasm, maskProgram.wbytes],
@@ -894,7 +956,7 @@ function createMaskEditor() {
     if (modelName) {
       const a = variants[modelName];
       const score = $("maskScore");
-      score.hidden = !a.maskAP || engine.scalar || (!a.compact && state.mode !== 3);
+      score.hidden = !a.maskAP || (!a.compact && (engine.scalar || state.mode !== 3));
       if (!score.hidden)
         score.textContent = t(
           "全自动实例分割，包含漏检和误检。VOC 2007 分割测试集 210 张图，掩码 mAP@50 为 " +
@@ -910,8 +972,9 @@ function createMaskEditor() {
         );
       $("maskCodeBytes").textContent = "C " + unit(maskProgram.cbytes);
       $("maskEngineBytes").textContent = "Wasm " + unit(maskProgram.wbytes);
-      $("totalCodeBytes").textContent = t("源码 ", "Source ") + unit((a.cbytes || a.source) + maskProgram.cbytes);
-      $("totalEngineBytes").textContent = "Wasm " + unit(engine.paramBytes + engine.codeBytes + maskProgram.wbytes);
+      for (const id of ["maskPart", "maskCodeBytes", "maskEngineBytes"]) $(id).hidden = bundled;
+      $("totalCodeBytes").textContent = t("源码 ", "Source ") + unit((a.cbytes || a.source) + (bundled ? 0 : maskProgram.cbytes));
+      $("totalEngineBytes").textContent = "Wasm " + unit(engine.paramBytes + engine.codeBytes + (bundled ? 0 : maskProgram.wbytes));
     }
     canvas.setAttribute(
       "aria-label",
@@ -937,7 +1000,9 @@ function createMaskEditor() {
   function renderControls() {
     masks.setAttribute("aria-pressed", String(enabled));
     boxes.setAttribute("aria-pressed", String(!enabled));
-    $("maskTools").hidden = $("maskCost").hidden = !enabled;
+    $("maskTools").hidden = !enabled;
+    // The Duo header already reports the complete program, including masks.
+    $("maskCost").hidden = !enabled || !!variants[modelName]?.bundled;
     const ready = state.ready && !state.loading;
     const edit = enabled && ready && !isLive();
     const current = !!chosen?.mask;
@@ -1004,8 +1069,14 @@ function createMaskEditor() {
     return { width, height, rgba: inputCtx.getImageData(0, 0, width, height).data };
   }
   async function process() {
-    if (!runner) runner = await connectMasks(await bytes(maskProgram.wasm));
     while (enabled && state.ready) {
+      if (!runner || loaded !== engine.maskAsset) {
+        runner?.close();
+        loaded = engine.maskAsset;
+        runner = await connectMasks(await bytes(loaded));
+        sent = -1;
+        continue;
+      }
       const active = items.filter((b) => !b.mask);
       if (!active.length) return;
       const generation = revision,
@@ -1064,6 +1135,7 @@ function createMaskEditor() {
         history.replaceState(null, "", u);
       } catch {}
     }
+    if (modelName) showBytes(variants[modelName]);
     info();
     update();
     if (state.width) paint();
@@ -1419,6 +1491,10 @@ function showComparisons() {
     })
   );
 }
+function quickModel() {
+  if (maskEditor.enabled && variants.duo && modelName !== "duo") return "duo";
+  return variants[modelName]?.compact ? "swiftbox" : "s10";
+}
 function showBytes(v) {
   const compact = !!v.compact;
   const size = (n) => n.toLocaleString(en ? "en-US" : "zh-CN") + " B";
@@ -1480,14 +1556,20 @@ function showBytes(v) {
   const link = byId("quick");
   link.hidden = !variants.s10;
   link.disabled = state.loading && !engine;
-  if (variants.s10) link.textContent = compact ? t("返回标准版 →", "Try Standard →") : "S10 · C " + size(variants.s10.cbytes) + " →";
+  if (variants.s10) {
+    const target = quickModel(),
+      m = variants[target];
+    link.textContent = target === "swiftbox" ? t("返回标准版 →", "Try Standard →") : m.en + " · C " + size(m.cbytes) + " →";
+  }
+  if (v.bundled) byId("byteDetails").textContent = t("Duo · 检测＋分割", "Duo · Boxes + masks");
+  else if (v.work) byId("byteDetails").textContent = t("S10 · 20 类检测", "S10 · 20 classes");
   if (modelName === "c100") byId("byteDetails").textContent = t("压缩实验 · 误检率很高", "Size experiment · Many false alarms");
   if (variants.c100?.tiny && variants.pin?.tiny && variants.seed?.tiny && variants.weave?.tiny) {
     byId("tinyPages").hidden = false;
     byId("tinyTitle").textContent = remote
       ? t("极简相机 · 整页大小", "Mini camera · Full page size")
       : t("下载极简相机 · 整页大小", "Download mini camera · Full page size");
-    for (const key of ["c100", "pin", "seed", "weave", "s10"]) {
+    for (const key of ["c100", "pin", "seed", "weave", "s10", "duo"]) {
       const m = variants[key],
         a = byId(key + "Page");
       a.href = remote ? m.tiny : "data:application/octet-stream;base64," + m.tiny;
@@ -1518,7 +1600,7 @@ function labels() {
   small.label = t("极简 C 实验 · 含参数源码", "Single-file C · Experimental");
   for (const [id, m] of Object.entries(variants)) {
     const text = t(m.title, m.en) + " · " + (m.compact ? m.cbytes + " B" : m.count + t(" 类", " classes") + " · " + m.kib + " KiB");
-    (m.compact && id !== "s10" ? small : standard).appendChild(new Option(text, id));
+    (m.compact && !m.work ? small : standard).appendChild(new Option(text, id));
   }
   variant.appendChild(standard);
   if (small.children.length) variant.appendChild(small);
@@ -1557,18 +1639,19 @@ function labels() {
               "20 类极限压缩实验。每类最多一个框，误检和漏检都较多。",
               "20 classes. One box per class at most. Expect false alarms and missed objects."
             );
-      if (modelName === "s10")
+      if (v.work)
         byId("compactNote").textContent = t(
           "20 类 · 512 × 384。每类最多三个框。照片中的小物体容易漏检，可切回标准版高精度档。",
           "20 classes at 512 × 384. Up to three boxes per class. Small objects are often missed. For higher accuracy, use Standard in Max mode."
         );
+      const name = v.bundled ? "duomask" : modelName;
       for (const [id, key, ext, label, total] of [
         ["downloadCode", "code", "c", t("下载 C", "C source"), v.cbytes],
-        ["downloadWasm", "wasm", "wasm", "Wasm", v.wbytes],
+        ["downloadWasm", engine.scalar ? "scalar" : "wasm", "wasm", "Wasm", engine.codeBytes],
       ]) {
         const link = byId(id);
         link.href = remote ? v[key] : "data:application/octet-stream;base64," + v[key];
-        link.download = modelName + "." + ext;
+        link.download = name + (key === "scalar" ? "-scalar" : "") + "." + ext;
         link.textContent = label + " · " + total + " B";
       }
       if (modelName === "c100")
@@ -1601,11 +1684,16 @@ function labels() {
           "C 源文件包含特征提取、分类参数和框解码，编译出的 WebAssembly 没有外部函数导入。",
           "Each C source includes feature extraction, classifier parameters and box decoding. The Wasm module has zero imports."
         ) + (v.fixed ? t(" 浏览器将画面缩放为 ", " The browser resizes each frame to ") + v.fixed + " × " + v.height + t(" RGBA。", " RGBA.") : "");
-    if (modelName === "s10")
-      byId("method").textContent = t(
-        "S10 在四种网格上测量梯度和局部纹理，用三值分类模板和邻近框投票做检测。C 文件内嵌可打印参数表，Wasm 把同一组值编码为二进制。两种形式都不需要外部模型。另有 4 MiB 可复用工作区。",
-        "S10 measures gradients and texture on four grids. Ternary templates score regions, then nearby boxes vote on their coordinates. C stores a printable table. Wasm packs the same values as binary. Neither needs external weights. A separate 4 MiB scratch buffer is reused."
-      );
+    if (v.work)
+      byId("method").textContent =
+        v.en +
+        t(
+          " 在五种网格上测量梯度和局部纹理，用三值模板为候选框打分。邻近框投票后，按类别校正边界。参数全部内嵌，检测时另用 4 MiB 可复用工作区。",
+          " measures gradients and texture on five grids. Ternary templates score regions. Nearby boxes vote on coordinates, then class-specific offsets refine the edges. All parameters are embedded. Detection reuses a 4 MiB scratch buffer."
+        ) +
+        (v.bundled
+          ? t(" Duo 用更稀疏的模板，给同一个程序里的分割器留出空间。", " Duo uses sparser templates to fit the mask function in the same program.")
+          : "");
     if (v.x64) {
       byId("measure").textContent += t(
         " x86-64 大小只计算含全部参数的机器码段，不含 ELF 容器。手机浏览器实际运行 Wasm。",
@@ -1627,7 +1715,7 @@ function labels() {
       : t("实验版本", "Experimental build");
     if (!v.compact && v.web && state.mode === 3 && !engine.scalar) byId("scores").textContent = t("本页 Wasm 实测，", "Wasm benchmark, ") + v.web;
     const shared = byId("sharedScore"),
-      webScore = !engine.scalar && v.webShared;
+      webScore = (!engine.scalar || v.compact) && v.webShared;
     shared.hidden = (!v.compact && state.mode !== 3) || !(webScore || v.shared);
     if (!shared.hidden)
       shared.textContent =
@@ -1664,7 +1752,7 @@ function labels() {
 function updateMetrics() {
   const point = byId("pr"),
     series = variants[modelName]?.curve;
-  point.hidden = !series || state.mode !== 3 || !!engine?.scalar;
+  point.hidden = !series || (!variants[modelName].compact && (state.mode !== 3 || !!engine?.scalar));
   if (point.hidden) return;
   const k = 2 * (Math.round(state.cut * 100) - 5);
   const val = (j) => (series[j] / 10).toFixed(1) + "%";
@@ -1733,16 +1821,24 @@ async function bytes(asset) {
 }
 // Thresholds are specific to each detector, which may use a different score scale.
 const cutByModel = new Map();
+// Validate a module with i8x16.splat before choosing which binary to fetch.
+// Older browsers only need the scalar file.
+function supportsSIMD() {
+  return WebAssembly.validate(Uint8Array.of(0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 8, 1, 6, 0, 65, 0, 253, 15, 11));
+}
 async function switchModel(id) {
   const m = variants[id],
     k = kernels[m.count];
   state.loading = true;
   control();
   try {
-    const [wasm, params] = m.compact
-      ? [
-          await bytes(m.wasm),
-          {
+    const program = m.compact ? m : k;
+    const scalar = !!program.scalar && !supportsSIMD();
+    const asset = scalar ? program.scalar : program.wasm;
+    const [runtime, params] = await Promise.all([
+      bytes(asset),
+      m.compact
+        ? {
             compact: true,
             margins: id === "c100",
             packed: id === "pin",
@@ -1751,24 +1847,23 @@ async function switchModel(id) {
             height: m.height,
             slots: m.slots,
             work: m.work,
-          },
-        ]
-      : await Promise.all([bytes(k.wasm), bytes(m.params)]);
-    let runtime = wasm;
-    if (!m.compact && k.scalar && !WebAssembly.validate(wasm)) runtime = await bytes(k.scalar);
+          }
+        : bytes(m.params),
+    ]);
     const next = await connectEngine(runtime, params);
     if (next.labels.length !== m.count) {
       next.close();
       throw new Error("Incompatible labels");
     }
-    next.scalar = runtime !== wasm;
+    next.scalar = scalar;
     next.codeBytes = runtime.byteLength;
+    next.maskAsset = m.bundled ? asset : maskProgram.wasm;
     next.paramBytes = m.compact ? 0 : params.byteLength;
     const prev = engine;
     engine = next;
     modelName = id;
     variant.value = id;
-    const fallback = id === "c100" ? 0.9 : ["c320", "byte", "seed", "pin"].includes(id) ? 0.6 : id === "swiftbox" ? 0.4 : 0.28;
+    const fallback = m.cut ?? (id === "swiftbox" ? 0.4 : 0.28);
     state.cut = cutByModel.get(id) ?? fallback;
     byId("cut").value = Math.round(state.cut * 100);
     byId("val").textContent = state.cut.toFixed(2);
@@ -1787,7 +1882,7 @@ async function switchModel(id) {
 }
 byId("quick").onclick = () => {
   if (state.loading) return;
-  variant.value = variants[modelName]?.compact ? "swiftbox" : "s10";
+  variant.value = quickModel();
   variant.dispatchEvent(new Event("change"));
 };
 variant.onchange = async () => {
