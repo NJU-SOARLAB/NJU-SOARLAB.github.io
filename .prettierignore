@@ -21,3 +21,5 @@ swiftbox/seed.html
 swiftbox/weave.html
 swiftbox/s10.html
 swiftbox/duo.html
+# Static benchmark page and byte-verified JSON/CSV downloads
+swiftbox/benchmarks/**

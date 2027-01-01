@@ -71,6 +71,7 @@ translation_url: /open-source/
       <a href="{{ '/swiftbox/' | relative_url }}?model=s10">S10 紧凑版</a>
       <a href="{{ '/swiftbox/' | relative_url }}?task=segment">实例分割</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=duo&amp;task=segment">Duo 检测与分割</a>
+      <a href="{{ '/swiftbox/benchmarks/' | relative_url }}">多数据集与神经网络对比</a>
       <a href="https://github.com/NJU-SOARLAB/HeurSwiftBox">GitHub 源码</a>
     </div>
   </article>

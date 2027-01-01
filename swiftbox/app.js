@@ -188,6 +188,9 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 39.81% · P 56.4% / R 35.1% @ 0.28",
     ],
     ap: 39.813,
+    webShared: "AP50 14.68% · AP50:95 5.16%",
+    web: "VOC 2007 test · mAP@50 (11 pt) 39.89%",
+    maskAP: ["30.53%", "11.29%"],
   },
   nano: {
     title: "Nano",
@@ -204,6 +207,9 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 36.12% · P 55.1% / R 30.9% @ 0.28",
     ],
     ap: 36.1176,
+    webShared: "AP50 13.04% · AP50:95 4.65%",
+    web: "VOC 2007 test · mAP@50 (11 pt) 35.97%",
+    maskAP: ["28.20%", "10.00%"],
   },
   coco80: {
     title: "扩展实验版",
@@ -222,6 +228,7 @@ const variants = {
     shared: "AP50 17.07% · AP50:95 6.27%",
     webShared: "AP50 16.95% · AP50:95 6.26%",
     web: "COCO val2017 · AP50 13.39% · AP50:95 5.38% · P 54.6% / R 11.7% @ 0.28",
+    maskAP: ["27.41%", "13.47%"],
   },
   s10: {
     title: "S10",
@@ -322,6 +329,8 @@ const variants = {
     tiny: "./c100.html?v=09501d63b1d5",
     pageSize: 3873,
     ap: 1.2661,
+    webShared: "AP50 0.26% · AP50:95 0.06%",
+    maskAP: ["1.69%", "0.09%"],
   },
   pin: {
     title: "Pin",
@@ -350,6 +359,8 @@ const variants = {
     tiny: "./pin.html?v=4fc4ca0da947",
     pageSize: 3921,
     ap: 2.2204,
+    webShared: "AP50 0.24% · AP50:95 0.07%",
+    maskAP: ["1.72%", "0.14%"],
   },
   seed: {
     title: "Seed",
@@ -378,6 +389,8 @@ const variants = {
     tiny: "./seed.html?v=985811d1c5ef",
     pageSize: 4124,
     ap: 2.2453,
+    webShared: "AP50 0.45% · AP50:95 0.15%",
+    maskAP: ["1.95%", "0.21%"],
   },
   c320: {
     title: "C 568",
@@ -400,6 +413,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 2.22% · P 6.1% / R 2.3% @ 0.60",
     ],
     ap: 2.2196,
+    webShared: "AP50 0.49% · AP50:95 0.12%",
+    maskAP: ["2.45%", "0.19%"],
   },
   byte: {
     title: "Byte",
@@ -422,6 +437,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 2.81% · P 5.0% / R 3.1% @ 0.60",
     ],
     ap: 2.8136,
+    webShared: "AP50 0.54% · AP50:95 0.12%",
+    maskAP: ["2.28%", "0.20%"],
   },
   grain: {
     title: "Grain",
@@ -444,6 +461,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 3.66% · P 13.4% / R 3.3% @ 0.28",
     ],
     ap: 3.661,
+    webShared: "AP50 0.59% · AP50:95 0.16%",
+    maskAP: ["3.36%", "0.27%"],
   },
   fold: {
     title: "Fold",
@@ -466,6 +485,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 10.94% · P 24.5% / R 8.5% @ 0.28",
     ],
     ap: 10.9351,
+    webShared: "AP50 1.52% · AP50:95 0.50%",
+    maskAP: ["8.31%", "0.97%"],
   },
   trit: {
     title: "Trit",
@@ -488,6 +509,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 7.23% · P 19.6% / R 7.2% @ 0.28",
     ],
     ap: 7.2341,
+    webShared: "AP50 1.09% · AP50:95 0.36%",
+    maskAP: ["5.54%", "0.83%"],
   },
   lite: {
     title: "Lite",
@@ -510,6 +533,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 8.62% · P 20.7% / R 8.3% @ 0.28",
     ],
     ap: 8.6186,
+    webShared: "AP50 1.14% · AP50:95 0.38%",
+    maskAP: ["7.09%", "0.95%"],
   },
   sweep: {
     title: "Sweep",
@@ -532,6 +557,8 @@ const variants = {
       "VOC 2007 test · mAP@50 (11 pt) 17.61% · P 34.7% / R 14.1% @ 0.28",
     ],
     ap: 17.6098,
+    webShared: "AP50 3.59% · AP50:95 1.18%",
+    maskAP: ["13.31%", "2.78%"],
   },
   weave: {
     title: "Weave",
@@ -1003,6 +1030,15 @@ function createMaskEditor() {
     $("maskTools").hidden = !enabled;
     // The Duo header already reports the complete program, including masks.
     $("maskCost").hidden = !enabled || !!variants[modelName]?.bundled;
+    const comparison = modelName === "swiftbox" ? "max" : modelName;
+    const report =
+      (remote ? "./benchmarks/" : "https://www.soar-lab.org/swiftbox/benchmarks/") +
+      "?task=" +
+      (enabled ? "mask" : "box") +
+      "&a=" +
+      comparison +
+      (comparison === "coco80" ? "&set=coco&scope=full" : "");
+    if ($("benchLink").getAttribute("href") !== report) $("benchLink").href = report;
     const ready = state.ready && !state.loading;
     const edit = enabled && ready && !isLive();
     const current = !!chosen?.mask;

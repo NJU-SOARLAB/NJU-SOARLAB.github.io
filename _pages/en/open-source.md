@@ -71,6 +71,7 @@ translation_url: /zh/open-source/
       <a href="{{ '/swiftbox/' | relative_url }}?model=s10">S10 compact</a>
       <a href="{{ '/swiftbox/' | relative_url }}?task=segment">Instance masks</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=duo&amp;task=segment">Duo boxes and masks</a>
+      <a href="{{ '/swiftbox/benchmarks/' | relative_url }}">Benchmarks vs. tiny neural nets</a>
       <a href="https://github.com/NJU-SOARLAB/HeurSwiftBox">Source on GitHub</a>
     </div>
   </article>
