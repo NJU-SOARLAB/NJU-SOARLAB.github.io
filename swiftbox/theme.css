@@ -89,7 +89,7 @@ small {
   gap: 7px;
   font-weight: 570;
   font-size: 13px;
-  margin-right: 6px;
+  margin: 0 6px 0 auto;
 }
 .status:before {
   content: "";
@@ -128,7 +128,8 @@ button:disabled {
 button:focus-visible,
 .choose:focus-within,
 input:focus-visible,
-select:focus-visible {
+select:focus-visible,
+#benchLink:focus-visible {
   outline: 3px solid #36a094;
   outline-offset: 2px;
 }
@@ -154,6 +155,7 @@ svg.icon {
   position: absolute;
   width: 1px;
   height: 1px;
+  overflow: hidden;
   opacity: 0;
 }
 .layout {
@@ -479,11 +481,6 @@ details a {
     display: block;
     font-size: 13px;
   }
-  header .status {
-    position: absolute;
-    right: 3%;
-    top: 20px;
-  }
   header .actions button,
   .choose {
     padding: 8px 11px;
@@ -751,10 +748,7 @@ footer a {
     font-size: 14px;
   }
   header .status {
-    position: absolute;
-    top: 17px;
-    right: 12px;
-    margin: 0;
+    margin-right: 0;
   }
   .status:before {
     width: 6px;
@@ -1026,47 +1020,49 @@ html[lang="en"] #stage.over::after {
   min-height: 36px;
   max-width: 100%;
 }
+header .actions > * {
+  min-height: 44px;
+}
 #benchLink {
   display: flex;
   align-items: center;
-  gap: 10px;
-  flex: 1 0 100%;
-  min-width: 0;
-  margin-top: 5px;
-  border-top: 1px solid var(--line);
-  padding: 10px 0 0;
-  min-height: 39px;
-  color: var(--strong);
-  font-size: 14px;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #6942b1;
+  color: white;
+  white-space: nowrap;
   font-weight: 650;
   text-decoration: none;
 }
-#benchLink span + span {
-  font-weight: 500;
-  color: var(--soft);
-  font-size: 13px;
+#benchLink:hover {
+  background: #543295;
 }
-#benchLink b {
-  margin-left: auto;
-  font-size: 17px;
-  line-height: 1;
+#benchLink small {
+  display: none;
+  color: inherit;
+  font-weight: 400;
 }
-#benchLink:hover span:first-of-type {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+@media (min-width: 601px) and (max-width: 1080px) {
+  header .actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
 }
-@media (max-width: 460px) {
+@media (max-width: 600px) {
   #benchLink {
-    gap: 7px;
-    font-size: 13px;
-    min-height: 41px;
+    grid-column: 1/-1;
+    padding: 8px 12px;
   }
-  #benchLink span + span {
-    font-size: 12px;
+  #benchLink small {
+    display: block;
+    margin-left: auto;
   }
 }
-@media (max-width: 358px) {
-  #benchLink .icon {
+@media (max-width: 379px) {
+  #benchLink small span + span {
     display: none;
   }
 }
