@@ -53,7 +53,7 @@ translation_url: /open-source/
     <p class="soar-open-card__tag">SOARLAB · 浏览器演示 · 计算机视觉</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox 在骑行照片中框出人和自行车" loading="lazy">
     <h3><a class="soar-open-card__title-link" href="{{ '/swiftbox/' | relative_url }}">SwiftBox</a></h3>
-    <p>标准版模型参数 38,082 字节，C++ 源码含参数共 64,802 字节。手机本地运行，无神经网络。默认高精度档综合 18 个视图。Pin 压缩实验仅用 196 字节 C 源码或 100 字节 x86-64 机器码。</p>
+    <p>标准版模型参数 37,588 字节，C++ 源码含参数共 63,409 字节。手机本地运行，无神经网络。默认高精度档综合 18 个视图。Pin 压缩实验仅用 196 字节 C 源码或 100 字节 x86-64 机器码。</p>
     <div class="soar-open-card__links">
       <a href="{{ '/swiftbox/' | relative_url }}">在浏览器中试用</a>
       <a href="{{ '/swiftbox/' | relative_url }}?model=pin">196 B 压缩实验</a>
