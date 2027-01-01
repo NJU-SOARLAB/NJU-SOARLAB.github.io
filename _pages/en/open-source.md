@@ -49,6 +49,18 @@ translation_url: /zh/open-source/
     </div>
   </article>
 
+  <article class="soar-open-card" data-card-href="{{ '/SoarFPV/' | relative_url }}">
+    <p class="soar-open-card__tag">SOARLAB · Flight simulator · GPLv3</p>
+    <img class="soar-open-card__image" src="{{ '/SoarFPV/art/cover.webp' | relative_url }}" alt="SoarFPV cover illustration of a quadcopter banking over a mountain valley" loading="lazy">
+    <h3><a class="soar-open-card__title-link" href="{{ '/SoarFPV/' | relative_url }}">SoarFPV</a></h3>
+    <p>Fly an indoor quad through hangar gates or take a turbine jet across the strait. Choose from nine aircraft and eight maps, calibrate a controller, practice solo or race and dogfight with friends. Requires a WebGPU browser.</p>
+    <div class="soar-open-card__links">
+      <a href="{{ '/SoarFPV/' | relative_url }}">Fly now</a>
+      <a href="https://github.com/NJU-SOARLAB/SoarFPV/blob/main/README.en.md" rel="external nofollow noopener" target="_blank">Flight guide</a>
+      <a href="https://github.com/NJU-SOARLAB/SoarFPV" rel="external nofollow noopener" target="_blank">GitHub</a>
+    </div>
+  </article>
+
   <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}">
     <p class="soar-open-card__tag">SOARLAB · Browser demo · Computer vision</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox detects a cyclist and a bicycle in a street photo" loading="lazy">

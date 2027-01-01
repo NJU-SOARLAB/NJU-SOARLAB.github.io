@@ -49,6 +49,18 @@ translation_url: /open-source/
     </div>
   </article>
 
+  <article class="soar-open-card" data-card-href="{{ '/SoarFPV/' | relative_url }}">
+    <p class="soar-open-card__tag">SOARLAB · 无人机飞行模拟器 · GPLv3</p>
+    <img class="soar-open-card__image" src="{{ '/SoarFPV/art/cover.webp' | relative_url }}" alt="SoarFPV 概念图，一架穿越机在山谷中飞行" loading="lazy">
+    <h3><a class="soar-open-card__title-link" href="{{ '/SoarFPV/' | relative_url }}">SoarFPV</a></h3>
+    <p>在浏览器里飞穿越机、固定翼和直升机。用 3 寸小机穿过机库赛门，或驾驶涡喷飞越海峡。9 款机型、8 张地图，支持手柄标定、飞行练习、联机竞速和空战。需要支持 WebGPU 的浏览器。</p>
+    <div class="soar-open-card__links">
+      <a href="{{ '/SoarFPV/' | relative_url }}">开始飞行</a>
+      <a href="https://github.com/NJU-SOARLAB/SoarFPV/blob/main/README.md" rel="external nofollow noopener" target="_blank">操作指南</a>
+      <a href="https://github.com/NJU-SOARLAB/SoarFPV" rel="external nofollow noopener" target="_blank">GitHub</a>
+    </div>
+  </article>
+
   <article class="soar-open-card" data-card-href="{{ '/swiftbox/' | relative_url }}">
     <p class="soar-open-card__tag">SOARLAB · 浏览器演示 · 计算机视觉</p>
     <img class="soar-open-card__image" src="{{ '/swiftbox/detected.jpg' | relative_url }}" alt="SwiftBox 在骑行照片中框出人和自行车" loading="lazy">
