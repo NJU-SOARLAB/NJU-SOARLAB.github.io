@@ -1,0 +1,1 @@
+void d(int*o,int*i){for(int j=163840;j--;)o[j>>13]+="fTVfOUTUNUJU]UWUNJUg"[j>>13]*7173u^(i[j]&128);}
